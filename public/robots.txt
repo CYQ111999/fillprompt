@@ -18,6 +18,17 @@ User-agent: Applebot-Extended
 User-agent: CCBot
 Allow: /
 
+# SEO-tool crawlers: their data serves the tool's customers, not people looking for prompts,
+# and Semrush alone made about a tenth of all requests. Semrush names each of its bots separately.
+User-agent: SemrushBot
+User-agent: SemrushBot-BA
+User-agent: SemrushBot-SI
+User-agent: SemrushBot-SWA
+User-agent: SemrushBot-CT
+User-agent: SemrushBot-BM
+User-agent: SplitSignalBot
+Disallow: /
+
 Sitemap: https://fillprompt.com/sitemap.xml
 # RSS: prompt of the day, packs and popular prompts
 # https://fillprompt.com/rss.xml
