@@ -183,7 +183,10 @@ test('get_prompt returns the full body for oversized text prompts', async () => 
 test('a browser opening the URL is sent to the setup page', async () => {
   const res = await GET(new Request('http://localhost/api/mcp', { headers: { accept: 'text/html' } }));
   assert.equal(res.status, 302);
-  assert.equal(res.headers.get('location'), 'https://fillprompt.com/mcp');
+  const location = res.headers.get('location');
+  // wrangler dev rewrites the site's own address (a custom domain in wrangler.jsonc) to the local one
+  if (remote) assert.equal(new URL(location).pathname, '/mcp');
+  else assert.equal(location, 'https://fillprompt.com/mcp');
 });
 
 test('CORS preflight is allowed', async () => {
