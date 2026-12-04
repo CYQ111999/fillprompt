@@ -4,7 +4,7 @@
     "by": "heygen-com",
     "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
     "license": "Apache-2.0",
-    "stars": 95105,
+    "stars": 95721,
     "topic": "motion",
     "url": "https://github.com/heygen-com/hyperframes"
   },
@@ -13,7 +13,7 @@
     "by": "Nutlope",
     "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
     "license": "MIT",
-    "stars": 65822,
+    "stars": 66756,
     "topic": "design",
     "url": "https://github.com/Nutlope/hallmark"
   },
@@ -22,7 +22,7 @@
     "by": "coreyhaines31",
     "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
     "license": "MIT",
-    "stars": 64111,
+    "stars": 64299,
     "topic": "more",
     "url": "https://github.com/coreyhaines31/marketingskills"
   },
@@ -31,7 +31,7 @@
     "by": "K-Dense-AI",
     "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
     "license": "MIT",
-    "stars": 59408,
+    "stars": 59552,
     "topic": "more",
     "url": "https://github.com/K-Dense-AI/scientific-agent-skills"
   },
@@ -40,7 +40,7 @@
     "by": "sickn33",
     "description": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
     "license": "MIT",
-    "stars": 50770,
+    "stars": 50827,
     "topic": "more",
     "url": "https://github.com/sickn33/agentic-awesome-skills"
   },
@@ -49,7 +49,7 @@
     "by": "github",
     "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
     "license": "MIT",
-    "stars": 41802,
+    "stars": 41830,
     "topic": "more",
     "url": "https://github.com/github/awesome-copilot"
   },
@@ -58,7 +58,7 @@
     "by": "VoltAgent",
     "description": "A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
     "license": "MIT",
-    "stars": 37742,
+    "stars": 37782,
     "topic": "more",
     "url": "https://github.com/VoltAgent/awesome-agent-skills"
   },
@@ -67,7 +67,7 @@
     "by": "Vincentwei1021",
     "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
     "license": "Apache-2.0",
-    "stars": 24475,
+    "stars": 24824,
     "topic": "motion",
     "url": "https://github.com/Vincentwei1021/video-shotcraft"
   },
@@ -76,7 +76,7 @@
     "by": "greensock",
     "description": "Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSock Animation Platform), including best practices, common animation patterns, and plugin usage.",
     "license": "MIT",
-    "stars": 19477,
+    "stars": 19533,
     "topic": "motion",
     "url": "https://github.com/greensock/gsap-skills"
   },
@@ -85,7 +85,7 @@
     "by": "google-labs-code",
     "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
     "license": "Apache-2.0",
-    "stars": 15944,
+    "stars": 16400,
     "topic": "design",
     "url": "https://github.com/google-labs-code/stitch-skills"
   },
@@ -94,7 +94,7 @@
     "by": "gamedev-skills",
     "description": "Make games with your AI coding agent: 79 game-dev skills and a router for Godot, Unity, Unreal, Roblox, three.js, Phaser and 6 more engines. Checked on the real engines.",
     "license": "Apache-2.0",
-    "stars": 13019,
+    "stars": 13232,
     "topic": "more",
     "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills"
   },
@@ -103,34 +103,34 @@
     "by": "mromidev",
     "description": "Free Claude skill: viral animated story shorts (2D characters in a 3D world) with three.js + Remotion",
     "license": "MIT",
-    "stars": 6038,
+    "stars": 6189,
     "topic": "motion",
     "url": "https://github.com/mromidev/claude-animated-shorts"
-  },
-  {
-    "name": "seedance2-skill",
-    "by": "dexhunter",
-    "description": "skill to create best prompts for generating videos with seedance2.0",
-    "license": "MIT",
-    "stars": 4631,
-    "topic": "motion",
-    "url": "https://github.com/dexhunter/seedance2-skill"
   },
   {
     "name": "blender-skills",
     "by": "EL4CTEO",
     "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
     "license": "MIT",
-    "stars": 4571,
+    "stars": 4783,
     "topic": "motion",
     "url": "https://github.com/EL4CTEO/blender-skills"
+  },
+  {
+    "name": "seedance2-skill",
+    "by": "dexhunter",
+    "description": "skill to create best prompts for generating videos with seedance2.0",
+    "license": "MIT",
+    "stars": 4638,
+    "topic": "motion",
+    "url": "https://github.com/dexhunter/seedance2-skill"
   },
   {
     "name": "davinci-resolve-mcp",
     "by": "samuelgursky",
     "description": "MCP server integration for DaVinci Resolve Studio",
     "license": "MIT",
-    "stars": 4569,
+    "stars": 4595,
     "topic": "motion",
     "url": "https://github.com/samuelgursky/davinci-resolve-mcp"
   },
@@ -139,7 +139,7 @@
     "by": "oil-oil",
     "description": "UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。",
     "license": "MIT",
-    "stars": 4229,
+    "stars": 4265,
     "topic": "design",
     "url": "https://github.com/oil-oil/oil-ui"
   },
@@ -148,7 +148,7 @@
     "by": "plugin87",
     "description": "Design-system skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: DTCG tokens, WCAG 2.2 AA to AAA, 2,144 design systems, 26 skills, any-framework code, and 52 gates that fail the build instead of taking the agent's word for it.",
     "license": "MIT",
-    "stars": 3273,
+    "stars": 3275,
     "topic": "design",
     "url": "https://github.com/plugin87/ux-ui-agent-skills"
   },
@@ -157,7 +157,7 @@
     "by": "NiazMorshed2007",
     "description": "A Claude Code skill that reverse-engineers any animation frame by frame, then proves the copy moves the same.",
     "license": "MIT",
-    "stars": 3138,
+    "stars": 3203,
     "topic": "motion",
     "url": "https://github.com/NiazMorshed2007/reanimate"
   },
@@ -166,7 +166,7 @@
     "by": "digitalsamba",
     "description": "Make videos with your coding agent: script, AI voiceover, music, video clips and render, on open-source models that cost cents",
     "license": "MIT",
-    "stars": 2944,
+    "stars": 2954,
     "topic": "motion",
     "url": "https://github.com/digitalsamba/agent-video-toolkit"
   },
@@ -175,34 +175,34 @@
     "by": "haidrrrry",
     "description": "Open-source Claude agent skill that teaches Claude Code, Claude Desktop & Claude AI to create and edit professional motion graphics videos with Remotion. AI video editing, B-roll, captions, sound design — from one prompt.",
     "license": "MIT",
-    "stars": 1527,
+    "stars": 1555,
     "topic": "motion",
     "url": "https://github.com/haidrrrry/claude-remotion-skill"
-  },
-  {
-    "name": "motion-video-kit",
-    "by": "echris6",
-    "description": "Claude Code skill kit for premium AI-assisted business videos: independent critic loop, motion principles from 28 launch films, quality bar, sound design, business offers, Three.js patterns, scripts",
-    "license": "MIT",
-    "stars": 1492,
-    "topic": "motion",
-    "url": "https://github.com/echris6/motion-video-kit"
   },
   {
     "name": "claudedesignskills",
     "by": "freshtechbro",
     "description": "A comprehensive collection of Claude Code skills for modern web development, specializing in 3D graphics, animation, and interactive web experiences.",
     "license": "MIT",
-    "stars": 1485,
+    "stars": 1494,
     "topic": "design",
     "url": "https://github.com/freshtechbro/claudedesignskills"
+  },
+  {
+    "name": "motion-video-kit",
+    "by": "echris6",
+    "description": "Claude Code skill kit for premium AI-assisted business videos: independent critic loop, motion principles from 28 launch films, quality bar, sound design, business offers, Three.js patterns, scripts",
+    "license": "MIT",
+    "stars": 1493,
+    "topic": "motion",
+    "url": "https://github.com/echris6/motion-video-kit"
   },
   {
     "name": "manim_skill",
     "by": "adithya-s-k",
     "description": "Agent skills for Manim to create 3Blue1Brown style animations.",
     "license": "MIT",
-    "stars": 1397,
+    "stars": 1403,
     "topic": "motion",
     "url": "https://github.com/adithya-s-k/manim_skill"
   },
@@ -220,7 +220,7 @@
     "by": "rossark0",
     "description": "Turn any SVG into a professional 60 fps animation. A Claude Code skill that brings anything drawn to life: live faces, full-body acting and whole scenes, in React Native and SwiftUI.",
     "license": "MIT",
-    "stars": 1001,
+    "stars": 1007,
     "topic": "motion",
     "url": "https://github.com/rossark0/rossark-motion-skill"
   },
@@ -229,7 +229,7 @@
     "by": "hetpatel-11",
     "description": "Adobe Premiere Pro MCP. Tools for AI-driven video editing via MCP, for Codex, Claude, and other MCP clients.",
     "license": "MIT",
-    "stars": 976,
+    "stars": 989,
     "topic": "motion",
     "url": "https://github.com/hetpatel-11/Adobe_Premiere_Pro_MCP"
   },
@@ -238,7 +238,7 @@
     "by": "Dakkshin",
     "description": "MCP Server for Adobe After Effects. Enables remote control (compositions, text, shapes, solids, properties) via the Model Context Protocol using ExtendScript.",
     "license": "MIT",
-    "stars": 975,
+    "stars": 977,
     "topic": "motion",
     "url": "https://github.com/Dakkshin/after-effects-mcp"
   },
@@ -247,7 +247,7 @@
     "by": "howseen-ai",
     "description": "A Claude Code skill to make motion design videos in pure code: HTML + Playwright + ffmpeg. No After Effects, no Remotion license.",
     "license": "MIT",
-    "stars": 922,
+    "stars": 927,
     "topic": "motion",
     "url": "https://github.com/howseen-ai/claude-motion-design"
   },
@@ -256,7 +256,7 @@
     "by": "leancoderkavy",
     "description": "Adobe Premiere Pro MCP — independent, local-first server for supported workflows. Connect Claude, Codex, or Cursor through a local CEP bridge.",
     "license": "MIT",
-    "stars": 623,
+    "stars": 626,
     "topic": "motion",
     "url": "https://github.com/leancoderkavy/premiere-pro-mcp"
   },
@@ -265,7 +265,7 @@
     "by": "Moessif",
     "description": "A pure-code beat-synced showcase-video Agent Skill: HTML/Canvas/SVG/Three.js frame-by-frame + Python numpy/scipy score + FFmpeg. No generative models.",
     "license": "MIT",
-    "stars": 606,
+    "stars": 609,
     "topic": "motion",
     "url": "https://github.com/Moessif/code-video-showcase"
   },
@@ -274,7 +274,7 @@
     "by": "jnMetaCode",
     "description": "Claude Code Skill that turns any idea into a cinematic, model-ready video prompt — Sora · Kling · Veo · Seedance. 21 genre templates, 5-stage structure, eval-tested. Distilled from the AI short Hollywood director PJ Ace called \"one of the best short films I've seen in years.\"",
     "license": "MIT",
-    "stars": 583,
+    "stars": 586,
     "topic": "motion",
     "url": "https://github.com/jnMetaCode/ai-shortfilm-prompts"
   },
@@ -292,7 +292,7 @@
     "by": "lovisdotio",
     "description": "Skills for coding agents: rebuild a motion design video as looping SVG + GSAP code, checked frame by frame against the source",
     "license": "MIT",
-    "stars": 373,
+    "stars": 375,
     "topic": "motion",
     "url": "https://github.com/lovisdotio/motion2code"
   },
@@ -310,7 +310,7 @@
     "by": "frankxai",
     "description": "Curated motion design agent skills: GSAP, Motion, Remotion, Lottie and Rive for web animation, programmatic video and motion QA. Installable in Claude Code, Codex, Copilot.",
     "license": "CC0-1.0",
-    "stars": 327,
+    "stars": 336,
     "topic": "motion",
     "url": "https://github.com/frankxai/awesome-motion-design-agent-skills"
   },
@@ -319,7 +319,7 @@
     "by": "KyaniteLabs",
     "description": "Guardrailed video editing MCP server for AI agents. FFmpeg, Hyperframes, repurposing tools, Python client, and CLI. Local, fast, free.",
     "license": "Apache-2.0",
-    "stars": 295,
+    "stars": 296,
     "topic": "motion",
     "url": "https://github.com/KyaniteLabs/kinocut"
   },
@@ -328,7 +328,7 @@
     "by": "Melvynx",
     "description": "Free Claude Code skills to script, research and edit short-form videos. Markdown only.",
     "license": "MIT",
-    "stars": 249,
+    "stars": 256,
     "topic": "motion",
     "url": "https://github.com/Melvynx/video-agent-skills"
   },
@@ -337,7 +337,7 @@
     "by": "Yusuke710",
     "description": "SKILL.md for creating animations with Manim.",
     "license": "MIT",
-    "stars": 230,
+    "stars": 231,
     "topic": "motion",
     "url": "https://github.com/Yusuke710/manim-skill"
   },
@@ -346,7 +346,7 @@
     "by": "Rylaispirit",
     "description": "AI video prompt cheat sheet & Claude Skill: cinematic camera angles, camera movement, lighting, composition, color grading for Veo 3, Kling, Sora, Runway, Midjourney. 700+ terms with Vietnamese explanations.",
     "license": "MIT",
-    "stars": 217,
+    "stars": 218,
     "topic": "motion",
     "url": "https://github.com/Rylaispirit/cinematic-video-prompt-skill"
   },
@@ -378,6 +378,15 @@
     "url": "https://github.com/video-creator/ffmpeg-mcp"
   },
   {
+    "name": "web-animation-skills",
+    "by": "iart-ai",
+    "description": "Web animation skills for Claude Code — GSAP, SVG, Lottie, micro-interactions, page transitions, and 60fps performance, installed straight into your agent.",
+    "license": "MIT",
+    "stars": 132,
+    "topic": "motion",
+    "url": "https://github.com/iart-ai/web-animation-skills"
+  },
+  {
     "name": "capcut-ai-editor",
     "by": "mrbuslov",
     "description": "AI Capcut MCP server for automated \"talking head\" video processing. Removes pauses, detects duplicate takes, adds subtitles — and exports to CapCut project.",
@@ -385,15 +394,6 @@
     "stars": 130,
     "topic": "motion",
     "url": "https://github.com/mrbuslov/capcut-ai-editor"
-  },
-  {
-    "name": "web-animation-skills",
-    "by": "iart-ai",
-    "description": "Web animation skills for Claude Code — GSAP, SVG, Lottie, micro-interactions, page transitions, and 60fps performance, installed straight into your agent.",
-    "license": "MIT",
-    "stars": 129,
-    "topic": "motion",
-    "url": "https://github.com/iart-ai/web-animation-skills"
   },
   {
     "name": "fpv-immersive-video-prompting",
@@ -409,7 +409,7 @@
     "by": "anymotion-agent",
     "description": "Anymotion is an open source AI motion graphics agent that turns product stories into polished SaaS explainers. Give it your idea or website, and let AI handle the branding, storyboard, keyframing, and animations.",
     "license": "MIT",
-    "stars": 88,
+    "stars": 87,
     "topic": "motion",
     "url": "https://github.com/anymotion-agent/anymotion"
   },

@@ -24,7 +24,20 @@ const YM_SKILL_CATS = [
   ['youtube-thumbnail.json', 'social-media'],
 ];
 
+// Atlas Cloud's per-model collections share one data layout; each is read by importAtlas.
+//   file in sources/, repository, English data file, kind, model shown on the site, source key, id prefix
+const ATLAS = [
+  ['atlas-wan3.json', 'AtlasCloudAI/awesome-wan-3.0-prompts', 'en.json', 'video', 'Wan 3.0', 'atlaswan3', 'w'],
+  ['atlas-h3.json', 'AtlasCloudAI/awesome-minimax-h3-prompts', 'en.json', 'video', 'MiniMax Hailuo 3', 'atlash3', 'm'],
+  ['atlas-seedance2.json', 'AtlasCloudAI/awesome-seedance-2-prompts', 'en.json', 'video', 'Seedance 2.0', 'atlasseedance2', 'd'],
+  ['atlas-seedance25.json', 'AtlasCloudAI/awesome-seedance-2.5-prompts-skills', 'en.json', 'video', 'Seedance 2.5', 'atlasseedance25', 'e'],
+  ['atlas-happyhorse.json', 'AtlasCloudAI/awesome-happy-horse-prompts', 'en-US.json', 'video', 'HappyHorse', 'atlashappyhorse', 'k'],
+  ['atlas-gptimage25.json', 'AtlasCloudAI/awesome-gpt-image-2.5-prompts', 'en.json', 'image', 'GPT Image 2.5', 'atlasgptimage25', 'q'],
+  ['atlas-seedream5.json', 'AtlasCloudAI/awesome-seedream-5-pro-prompts', 'en.json', 'image', 'Seedream 5.0 Pro', 'atlasseedream5', 'v'],
+];
+
 const FILES = {
+  ...Object.fromEntries(ATLAS.map(([file, repo, data]) => [file, `${RAW}/${repo}/main/data/prompts_by_locale/${data}`])),
   'promptschat.csv': `${RAW}/f/prompts.chat/main/prompts.csv`,
   'jau123.json': `${RAW}/jau123/nanobanana-trending-prompts/main/prompts/prompts.json`,
   'youmind.md': `${RAW}/YouMind-OpenLab/awesome-nano-banana-pro-prompts/main/README.md`,
@@ -232,6 +245,18 @@ export const SOURCES = {
     license: 'CC0 1.0',
     licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/',
   },
+  ...Object.fromEntries(
+    ATLAS.map(([, repo, , , model, source]) => [
+      source,
+      {
+        name: `Awesome ${model} Prompts`,
+        by: 'Atlas Cloud',
+        url: `https://github.com/${repo}`,
+        license: 'CC BY 4.0',
+        licenseUrl: 'https://creativecommons.org/licenses/by/4.0/',
+      },
+    ]),
+  ),
   promptschat: {
     name: 'prompts.chat',
     by: 'Fatih Kadir Akın & contributors',
@@ -693,6 +718,102 @@ function importAtlasOmni(raw) {
     .filter((x) => english(x.prompt) && english(x.title));
 }
 
+// What keeps an Atlas entry off the site:
+//  - categories that edit, restyle or follow media the user supplies;
+const ATLAS_EDIT_CAT = /reference|edit|remix|voice clon|transfer|retouch|restoration|multi-image|multi-asset|id photo|precision/i;
+//  - prompts that only work with the user's own image, clip or sketch;
+const ATLAS_USES_INPUT = new RegExp(
+  [
+    String.raw`<<<|@\s?(image|video|audio)\s?\d`,
+    String.raw`\b(attached|uploaded|reference (image|frame|video|photo|clip)s?|(image|video|audio|photo) ?[1-9]\b)`,
+    String.raw`\b(the|this|my|these) (sketch|image|photo|picture|selfie|clip|footage|keyframe)s?\b`,
+    String.raw`\bsupplied\b|\bprovided (image|photo|frame|video|clip)|\bin the same style\b`,
+    String.raw`^(please )?(modify|remove|change|replace|restore|transform|convert|edit|turn|keep|add|based on|using the|use the|refer)\b`,
+  ].join('|'),
+  'i',
+);
+//  - X post text around a prompt rather than the prompt (links, hashtags, mentions, emoji, model talk);
+const ATLAS_POST_TEXT = new RegExp(
+  [
+    String.raw`https?:\/\/|#\w|(^|\s)@\w|\bvs\.?\s`,
+    String.raw`[\u{1F300}-\u{1FAFF}\u{2300}-\u{23FF}\u{2600}-\u{27BF}\u{2B00}-\u{2BFF}]`,
+    String.raw`\b(seedance|happy ?horse|hailuo|minimax|seedream|wan ?[23]|kling|veo ?\d|sora|nano banana|gpt[- ]?image|midjourney)\b`,
+    String.raw`\b(i made|made (this|with|using)|created (on|with|using)|generated (on|with|by|using)|check (it )?out|link (below|in)|prompt ?(below|:)|test(ed|ing)? (it|this|the)|here'?s (a|the|my)|template|play around)\b`,
+    String.raw`^\d+[.)]\s`,
+    String.raw`(^|[.!?:]\s+)(i|i'm|i've|i'd|i am|my|we|we're|we've)\s|\bi[’']m (excited|watching|so)\b`,
+    String.raw`\bmy (new|first|latest) (series|video|film|short|clip)|\bis live\b|\bnotes:`,
+  ].join('|'),
+  'iu',
+);
+// Titles Atlas cut from the first words of a post end mid-sentence ("I Built A Little Short Scene For A").
+const ATLAS_CUT_TITLE = /\b(for|because|a|an|the|on|and|of|to|with|in|i|my|is|this|that|but|so)$/i;
+//  - prompts in another language written in Latin script (the shared english() only catches CJK).
+const ROMANCE = /\b(el|los|las|una|une|des|avec|pour|est|sur|dans|und|der|die|mit|uma|com|para|del|con)\b/gi;
+const ENGLISH = /\b(the|and|with|of|in|a|on|is)\b/gi;
+const latinEnglish = (s) => (s.match(ROMANCE) || []).length * 2 < Math.max(4, (s.match(ENGLISH) || []).length);
+const decodeEntities = (s) =>
+  s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
+
+function importAtlas(raw, { kind, model, source, prefix }) {
+  // Atlas Cloud collects prompts from X and from the model makers' own pages, each with what it made.
+  // An X entry credits its poster and links the post; the others credit the maker named in the data,
+  // or Atlas Cloud where the data names only an internal batch id ("hh_017_v8", "community").
+  const j = JSON.parse(raw);
+  const list = Array.isArray(j) ? j : j.prompts || Object.values(j).find(Array.isArray);
+  return list
+    .filter((x) => {
+      const media = kind === 'video' ? x.video_url : x.image_url;
+      if (!media || !x.prompt || !x.title || (x.reference_images?.length || 0) + (x.reference_videos?.length || 0)) return false;
+      const prompt = decodeEntities(x.prompt).trim();
+      return (
+        prompt.length >= 40 &&
+        !ATLAS_EDIT_CAT.test(x.category || '') &&
+        !ATLAS_USES_INPUT.test(prompt) &&
+        !ATLAS_POST_TEXT.test(prompt) &&
+        !ATLAS_CUT_TITLE.test(x.title.trim()) &&
+        english(prompt) &&
+        english(x.title) &&
+        latinEnglish(prompt)
+      );
+    })
+    .map((x) => {
+      const link = x.source_link || '';
+      const onX = /^https:\/\/(x|twitter)\.com\/[^/]+\/status\/\d+/.test(link);
+      const named = x.author_name && !/^(community|(hh|tw)_\d+(_v\d+)?)$/i.test(x.author_name.trim());
+      const author = onX || named ? x.author_name.trim() : 'Atlas Cloud';
+      const title = decodeEntities(x.title).replace(/\s+V\d+$/, '').trim();
+      const prompt = decodeEntities(x.prompt).trim();
+      const desc = decodeEntities(x.description || '').trim();
+      const common = {
+        id: `${prefix}${tweetId(link) || String(x.id).toLowerCase().replace(/[^a-z0-9]/g, '')}`,
+        title,
+        desc,
+        prompt,
+        model,
+        author,
+        authorUrl: onX ? link.replace(/\/status\/.*$/, '').replace('twitter.com', 'x.com') : author === 'Atlas Cloud' ? 'https://www.atlascloud.ai' : '',
+        sourceUrl: onX ? link : '',
+        date: '',
+        likes: 0,
+        source,
+      };
+      return kind === 'video'
+        ? { ...common, cats: [videoCatFor(title, desc, prompt)], poster: '', video: x.video_url }
+        : { ...common, cats: [catFor(`${x.category || ''} ${title}`)], images: [x.image_url] };
+    });
+}
+const ATLAS_SOURCES = new Set(ATLAS.map((a) => a[5]));
+const atlas = async (kind) =>
+  (
+    await Promise.all(
+      ATLAS.filter((a) => a[3] === kind).map(async ([file, , , , model, source, prefix]) =>
+        importAtlas(await read(file), { kind, model, source, prefix }),
+      ),
+    )
+  ).flat();
+// Sample media from the Atlas collections that no longer loads (checked when they were added).
+const ATLAS_DEAD = new Set(JSON.parse(await readFile(path.join(ROOT, 'scripts', 'atlas-dead-media.json'), 'utf8')));
+
 function importYoumindSkill(raw, cat) {
   // Community prompts collected by YouMind, each with the image it made. The data names no author or
   // model, so the collection is credited and the model is left open. Prompts that need the user's own
@@ -912,7 +1033,11 @@ async function fetchTextRepos() {
   for (const [dir, [repo, sparse]] of Object.entries(TEXT_REPOS)) {
     const dest = path.join(SRC, dir);
     if (await exists(dest)) {
-      if (FETCH) execFileSync('git', ['-C', dest, 'pull', '-q', '--depth', '1']);
+      if (FETCH) {
+        // fetch + reset, not pull: a shallow clone cannot merge when the upstream history was rewritten.
+        execFileSync('git', ['-C', dest, 'fetch', '-q', '--depth', '1', 'origin', 'HEAD']);
+        execFileSync('git', ['-C', dest, 'reset', '-q', '--hard', 'FETCH_HEAD']);
+      }
       continue;
     }
     const url = `https://github.com/${repo}.git`;
@@ -1340,6 +1465,7 @@ let images = [
   ...importDevanshug(await read('devanshug.md')),
   ...(await Promise.all(YM_SKILL_CATS.map(async ([file, cat]) => importYoumindSkill(await read(`youmind-skill-${file}`), cat)))).flat(),
   ...(await importSamux()),
+  ...(await atlas('image')),
 ];
 // Sample images that no longer load (checked by hand when the collection was added); those prompts are left out.
 const DEAD_IMAGES = new Set([
@@ -1359,12 +1485,12 @@ const seenKey = new Set();
 const promptKey = (p) => p.replace(/\s+/g, ' ').trim().slice(0, 300).toLowerCase();
 const seenPrompt = new Set();
 images = images.filter((x) => {
-  if (!x.prompt || x.prompt.length < 20 || !x.images.length || x.images.every((u) => DEAD_IMAGES.has(u))) return false;
+  if (!x.prompt || x.prompt.length < 20 || !x.images.length || x.images.every((u) => DEAD_IMAGES.has(u) || ATLAS_DEAD.has(u))) return false;
   if (BLOCK.test(x.prompt) || BLOCK.test(x.title)) return false;
   const key = tweetId(x.sourceUrl) || x.id;
   if (seenKey.has(key)) return false;
   const pk = promptKey(x.prompt);
-  if (x.source === 'youmindskill' && seenPrompt.has(pk)) return false;
+  if ((x.source === 'youmindskill' || ATLAS_SOURCES.has(x.source)) && seenPrompt.has(pk)) return false;
   seenKey.add(key);
   seenPrompt.add(pk);
   return true;
@@ -1421,6 +1547,7 @@ let videos = [
   }),
   ...importEvolinkVideos(await read('evolink-h3.md'), { model: 'MiniMax Hailuo 3', source: 'evolinkh3', prefix: 'h', only: /Text→Video/ }),
   ...importAtlasOmni(await read('atlas-omni.json')),
+  ...(await atlas('video')),
 ];
 // Clips that no longer load from the collection's server (checked by hand); their prompts are left out.
 const DEAD_CLIPS = new Set([
@@ -1429,13 +1556,19 @@ const DEAD_CLIPS = new Set([
 ]);
 const rawVideos = videos.length;
 const seenVideo = new Set();
+// Atlas Cloud re-runs one prompt on several models and repeats prompts from the collections above
+// without their post: an Atlas entry whose prompt is already listed is left out.
+const seenVideoPrompt = new Set();
 videos = videos.filter((x) => {
   // A video prompt is listed only when it has both a playable clip and its prompt.
-  if (!x.title || x.prompt.length < 20 || !x.video || DEAD_CLIPS.has(x.video)) return false;
+  if (!x.title || x.prompt.length < 20 || !x.video || DEAD_CLIPS.has(x.video) || ATLAS_DEAD.has(x.video)) return false;
   if (BLOCK.test(x.prompt) || BLOCK.test(x.title)) return false;
   const key = tweetId(x.sourceUrl) || x.id;
   if (seenVideo.has(key)) return false;
+  const pk = promptKey(x.prompt);
+  if (ATLAS_SOURCES.has(x.source) && seenVideoPrompt.has(pk)) return false;
   seenVideo.add(key);
+  seenVideoPrompt.add(pk);
   return true;
 });
 videos = finalize(videos, (x) => `${slugify(x.title) || 'video'}-${x.id.slice(-6)}`).map(({ id, ...x }) => x);
@@ -1480,7 +1613,8 @@ const syncMarketingCounts = async (imageN, videoN, textN) => {
       .replace(/about [\d,]+ pages/, `about ${pages} pages`),
   );
 
-  const bumpPlus = (s) => s.replace(/\b[\d,]+\+\b/g, plus);
+  // "12,800+": no \b after the "+", which is followed by a space (two non-word characters).
+  const bumpPlus = (s) => s.replace(/\b\d{1,3}(?:,\d{3})+\+/g, plus);
   for (const rel of [
     'server.json',
     'plugins/fillprompt/.claude-plugin/plugin.json',
