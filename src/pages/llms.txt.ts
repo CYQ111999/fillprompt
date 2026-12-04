@@ -24,8 +24,8 @@ Last updated: ${BUILD_DATE}
 
 ## What the site offers
 
-- Image prompts for Nano Banana, Nano Banana Pro, GPT Image 1.5, GPT Image 2 and Seedream 4.5, each shown with the image it produced.
-- Video prompts for Seedance, Gemini Omni, MiniMax Hailuo, Grok Imagine and other video models, each with its sample clip.
+- Image prompts for Nano Banana, Nano Banana Pro, GPT Image 1.5, GPT Image 2, GPT Image 2.5, Seedream 4.5 and Seedream 5.0 Pro, each shown with the image it produced.
+- Video prompts for Seedance, Wan 3.0, HappyHorse, Gemini Omni, MiniMax Hailuo, Grok Imagine and other video models, each with its sample clip.
 - Text prompts for ChatGPT, Claude, Gemini and other chat models.
 - Curated packs that group prompts by job (e-commerce, YouTube thumbnails, UI design, photography, 3D miniatures, writing workflows, agents, cinematic video).
 - A prompt of the day on the home page (${todayKey()}: [${daily.title}](${SITE}/prompt/${daily.slug})).

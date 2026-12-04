@@ -22,8 +22,8 @@ Pick one, fill in the blanks, paste it into ChatGPT, Gemini, Claude or your vide
 
 | | Count | Written for |
 |---|---:|---|
-| Image prompts | 5,714 | Nano Banana, Nano Banana Pro, GPT Image, GPT Image 1.5, GPT Image 2, Seedream 4.5 and any image model |
-| Video prompts | 1,012 | Seedance, Seedance 2.0 and 2.5, Gemini Omni, MiniMax Hailuo 3, Grok Imagine |
+| Image prompts | 5,822 | Nano Banana, Nano Banana Pro, GPT Image, GPT Image 1.5, GPT Image 2, GPT Image 2.5, Seedream 4.5, Seedream 5.0 Pro and any image model |
+| Video prompts | 1,851 | Seedance, Seedance 2.0 and 2.5, Wan 3.0, HappyHorse, Gemini Omni, MiniMax Hailuo 3, Grok Imagine |
 | Text prompts | 6,345 | ChatGPT, Claude, Gemini, any model (roles, system prompts, agents) |
 | Agent skills | 67 | Claude Code and other agents (links to their own repositories) |
 
@@ -31,7 +31,7 @@ Pick one, fill in the blanks, paste it into ChatGPT, Gemini, Claude or your vide
 - **Fill in the blanks.** Placeholders such as `[OBJECT]` or `{argument name="subject"}` become input fields, and the copy button gives the finished prompt.
 - **Credit on every prompt.** Each one names the collection it came from and its license, and its author and original post wherever the collection records them.
 - **Built for agents too.** A free MCP server and a Claude Code plugin let your AI assistant search the library and fill a prompt in for you.
-- **Fast and light.** A static site of about 13,000 pages, with a sitemap per content type and `llms.txt` for AI search.
+- **Fast and light.** A static site of about 14,000 pages, with a sitemap per content type and `llms.txt` for AI search.
 
 ## Use it from your AI assistant (MCP)
 
@@ -151,6 +151,13 @@ Defined in `scripts/import.mjs` (`SOURCES`) and listed on the site's Credits pag
 | [YouMind-OpenLab/awesome-grok-imagine-prompts](https://github.com/YouMind-OpenLab/awesome-grok-imagine-prompts) | CC BY 4.0 | video prompts |
 | [Evolink-AI/awesome-minimax-H3-prompts](https://github.com/Evolink-AI/awesome-minimax-H3-prompts) | CC BY 4.0 | video prompts (text to video only) |
 | [AtlasCloudAI/awesome-gemini-omni-prompts](https://github.com/AtlasCloudAI/awesome-gemini-omni-prompts) | CC0 1.0 | video prompts (its own text-to-video examples only) |
+| [AtlasCloudAI/awesome-wan-3.0-prompts](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts) | CC BY 4.0 | video prompts (Wan 3.0, text to video only) |
+| [AtlasCloudAI/awesome-minimax-h3-prompts](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts) | CC BY 4.0 | video prompts (MiniMax Hailuo 3, text to video only) |
+| [AtlasCloudAI/awesome-seedance-2-prompts](https://github.com/AtlasCloudAI/awesome-seedance-2-prompts) | CC BY 4.0 | video prompts (Seedance 2.0, text to video only) |
+| [AtlasCloudAI/awesome-seedance-2.5-prompts-skills](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills) | CC BY 4.0 | video prompts (Seedance 2.5, text to video only) |
+| [AtlasCloudAI/awesome-happy-horse-prompts](https://github.com/AtlasCloudAI/awesome-happy-horse-prompts) | CC BY 4.0 | video prompts (HappyHorse, text to video only) |
+| [AtlasCloudAI/awesome-gpt-image-2.5-prompts](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts) | CC BY 4.0 | image prompts (GPT Image 2.5, text to image only) |
+| [AtlasCloudAI/awesome-seedream-5-pro-prompts](https://github.com/AtlasCloudAI/awesome-seedream-5-pro-prompts) | CC BY 4.0 | image prompts (Seedream 5.0 Pro, text to image only) |
 | [f/prompts.chat](https://github.com/f/prompts.chat) | CC0 1.0 (prompts) | text prompts (ChatGPT) |
 | [mustvlad/ChatGPT-System-Prompts](https://github.com/mustvlad/ChatGPT-System-Prompts) | MIT | text prompts (ChatGPT) |
 | [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) | MIT | agent prompts (Claude) |

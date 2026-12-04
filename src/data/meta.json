@@ -112,6 +112,55 @@
       "license": "CC0 1.0",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
     },
+    "atlaswan3": {
+      "name": "Awesome Wan 3.0 Prompts",
+      "by": "Atlas Cloud",
+      "url": "https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "atlash3": {
+      "name": "Awesome MiniMax Hailuo 3 Prompts",
+      "by": "Atlas Cloud",
+      "url": "https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "atlasseedance2": {
+      "name": "Awesome Seedance 2.0 Prompts",
+      "by": "Atlas Cloud",
+      "url": "https://github.com/AtlasCloudAI/awesome-seedance-2-prompts",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "atlasseedance25": {
+      "name": "Awesome Seedance 2.5 Prompts",
+      "by": "Atlas Cloud",
+      "url": "https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "atlashappyhorse": {
+      "name": "Awesome HappyHorse Prompts",
+      "by": "Atlas Cloud",
+      "url": "https://github.com/AtlasCloudAI/awesome-happy-horse-prompts",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "atlasgptimage25": {
+      "name": "Awesome GPT Image 2.5 Prompts",
+      "by": "Atlas Cloud",
+      "url": "https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "atlasseedream5": {
+      "name": "Awesome Seedream 5.0 Pro Prompts",
+      "by": "Atlas Cloud",
+      "url": "https://github.com/AtlasCloudAI/awesome-seedream-5-pro-prompts",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
     "promptschat": {
       "name": "prompts.chat",
       "by": "Fatih Kadir Akın & contributors",

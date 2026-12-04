@@ -207,8 +207,8 @@ const en = {
   videos: {
     title: 'Video prompts',
     metaTitle: 'AI video prompts',
-    metaDesc: (c: number) => `${n(c)} free AI video prompts for Seedance, Grok Imagine and other video models, each with a sample clip.`,
-    lead: (c: number) => `${n(c)} prompts for Seedance, Grok Imagine and other video models, each with its sample clip. Open any one to copy its prompt.`,
+    metaDesc: (c: number) => `${n(c)} free AI video prompts for Seedance, Wan 3.0, HappyHorse and other video models, each with a sample clip.`,
+    lead: (c: number) => `${n(c)} prompts for Seedance, Wan 3.0, HappyHorse and other video models, each with its sample clip. Open any one to copy its prompt.`,
     detailMeta: (title: string, model: string) => `${title} · ${model} video prompt`,
     engagement: 'Engagement',
     watch: 'Watch on the original post ↗',
@@ -367,7 +367,7 @@ const en = {
       ],
       [
         'Which AI models do the prompts work with?',
-        'Image prompts are written for Nano Banana and Nano Banana Pro (Gemini), GPT Image 1.5 and GPT Image 2 (ChatGPT) and Seedream 4.5. Video prompts are written for Seedance, Gemini Omni, MiniMax Hailuo, Grok Imagine and similar video models. Text prompts work in ChatGPT, Claude, Gemini and most other chat models.',
+        'Image prompts are written for Nano Banana and Nano Banana Pro (Gemini), GPT Image 1.5, GPT Image 2 and GPT Image 2.5 (ChatGPT), and Seedream 4.5 and 5.0 Pro. Video prompts are written for Seedance, Wan 3.0, HappyHorse, Gemini Omni, MiniMax Hailuo, Grok Imagine and similar video models. Text prompts work in ChatGPT, Claude, Gemini and most other chat models.',
       ],
       [
         'How do I use a prompt?',
