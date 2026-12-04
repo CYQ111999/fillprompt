@@ -28,6 +28,7 @@
     "cf:build": "astro build && node cloudflare/build.mjs",
     "cf:preview": "wrangler dev",
     "cf:deploy": "npm run cf:build && wrangler deploy",
+    "cf:migrate": "wrangler d1 migrations apply fillprompt --remote",
     "test:cloudflare": "node scripts/cloudflare-test.mjs"
   },
   "dependencies": {

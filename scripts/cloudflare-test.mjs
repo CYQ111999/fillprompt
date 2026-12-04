@@ -1,13 +1,17 @@
 // npm run test:cloudflare: serves dist/ (after npm run cf:build) with wrangler dev, the runtime Cloudflare
 // uses, then runs the MCP tests and the site tests against it. Usage counting is off, so nothing is sent.
-import { spawn } from 'node:child_process';
+import { spawn, spawnSync } from 'node:child_process';
 import path from 'node:path';
 
 const port = 8791;
+const wranglerBin = path.resolve('node_modules/wrangler/bin/wrangler.js');
+// The counters' tables in wrangler's local copy of D1 (nothing touches the real database).
+const migrate = spawnSync(process.execPath, [wranglerBin, 'd1', 'migrations', 'apply', 'fillprompt', '--local'], { stdio: 'inherit' });
+if (migrate.status !== 0) throw new Error('local D1 migration failed');
 const base = `http://127.0.0.1:${port}`;
 const wrangler = spawn(
   process.execPath,
-  [path.resolve('node_modules/wrangler/bin/wrangler.js'), 'dev', '--port', String(port), '--ip', '127.0.0.1', '--var', 'MCP_USAGE:off', '--log-level', 'error'],
+  [wranglerBin, 'dev', '--port', String(port), '--ip', '127.0.0.1', '--var', 'MCP_USAGE:off', '--log-level', 'error'],
   { stdio: ['ignore', 'inherit', 'inherit'] },
 );
 try {

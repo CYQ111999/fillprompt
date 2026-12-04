@@ -62,8 +62,9 @@ const stats: [number, string, string][] = [
           <input type="search" name="q" placeholder={t.searchHint} aria-label={t.searchPrompts} class="field min-w-0 flex-1 border-r-0" />
           <button class="btn px-6 text-base">{t.search}</button>
         </form>
-        {/* Every number rolls in like an odometer. The last one is live: it is read from the copy counter. */}
-        <dl id="stats" class="mt-10 grid grid-cols-2 border-t border-ink sm:grid-cols-5" data-api={COUNTER.url} data-key={COUNTER.key}>
+        {/* Every number rolls in like an odometer. The last one is live: it is read from the copy counter,
+            and stays hidden until the total reaches COUNTER.homeMin. */}
+        <dl id="stats" class="mt-10 grid grid-cols-2 border-t border-ink sm:grid-cols-4" data-api={COUNTER.url} data-min={COUNTER.homeMin}>
           {
             stats.map(([n, label, path], i) => (
               <a href={href(lang, path)} class:list={['stat group block py-4', i > 0 && 'sm:pl-4', i % 2 === 1 && 'max-sm:pl-4']}>
@@ -74,7 +75,7 @@ const stats: [number, string, string][] = [
               </a>
             ))
           }
-          <div class="stat col-span-2 py-4 sm:col-span-1 sm:pl-4">
+          <div id="copied-stat" class="stat col-span-2 hidden py-4 sm:col-span-1 sm:pl-4">
             <dd class="display relative inline-block text-3xl sm:text-[1.6rem] xl:text-[2.1rem]">
               <span id="copied-odo" class="odo">0</span>
             </dd>
@@ -458,10 +459,12 @@ const stats: [number, string, string][] = [
       if (document.visibilityState !== 'visible' || performance.now() - last < 60000) return;
       last = performance.now();
       try {
-        const r = await fetch(statsEl.dataset.api + '/mt_copy_get', { headers: { apikey: statsEl.dataset.key } });
+        const r = await fetch(statsEl.dataset.api);
         const total = Number((await r.json()).total);
-        if (!Number.isFinite(total)) return;
+        if (!Number.isFinite(total) || total < Number(statsEl.dataset.min)) return;
         if (first) {
+          document.getElementById('copied-stat').classList.remove('hidden');
+          statsEl.classList.replace('sm:grid-cols-4', 'sm:grid-cols-5');
           first = false;
           shown = target = total;
           setLive(total, true, fixed.length * 140);

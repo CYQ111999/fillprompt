@@ -12,7 +12,7 @@ You should get a reply within seven days. Once a fix is live, you are welcome to
 
 fillprompt.com is a static site with no accounts and no user data. The parts most worth checking are:
 
-- `src/lib/counter.ts` and the two Supabase database functions it calls (`mt_copy_bump`, `mt_copy_get`). The Supabase key in that file is a publishable key and is meant to be public.
+- The Worker routes `/api/copies` and `/api/mcp-stats` (`cloudflare/counters.js`), which read and write the copy counts and MCP usage counts in Cloudflare D1.
 - Redirects and response headers in `vercel.json`.
 - Any place where data from the source collections is rendered into a page.
 

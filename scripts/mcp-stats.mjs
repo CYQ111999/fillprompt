@@ -8,15 +8,12 @@ const check = args.includes('--check');
 const asJson = args.includes('--json');
 const days = Number(args.find((a) => /^\d+$/.test(a))) || (check ? 7 : 30);
 
-const KEY = 'sb_publishable_Cj7wD5R2tYT2reySsZ3ubQ_A9eCyWO6';
-const res = await fetch('https://bckenxyvaavzysmdnepy.supabase.co/rest/v1/rpc/mt_mcp_stats', {
-  method: 'POST',
-  headers: { 'content-type': 'application/json', apikey: KEY, authorization: `Bearer ${KEY}` },
-  body: JSON.stringify({ days }),
-});
+// The counts live in Cloudflare D1 and are read through the Worker (cloudflare/counters.js).
+// STATS_URL points it at another copy of the site, such as wrangler dev.
+const site = process.env.STATS_URL || 'https://fillprompt.com';
+const res = await fetch(`${site}/api/mcp-stats?days=${days}`);
 if (!res.ok) {
   console.error(`Could not read stats (${res.status}): ${await res.text()}`);
-  console.error('Has supabase/mcp-usage.sql been run in the Supabase SQL editor?');
   process.exit(1);
 }
 const rows = await res.json();

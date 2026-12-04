@@ -24,7 +24,6 @@ const json = JSON.stringify(prompt).replace(/</g, '\\u003c');
   data-id={id}
   data-count={t.count}
   data-api={COUNTER.url}
-  data-key={COUNTER.key}
   data-min={COUNTER.minShown}
 >
   <div class="flex items-center justify-between gap-3 bg-ink py-2 pl-4 pr-2 text-paper">
@@ -106,15 +105,15 @@ const json = JSON.stringify(prompt).replace(/</g, '\\u003c');
     }
     render();
     // Copy counter: read the count on load, add one on the first copy of this prompt per browser session.
-    const { id, api, key } = box.dataset;
+    const { id, api } = box.dataset;
     const countEl = box.querySelector('.count');
     const showCount = (n) => {
       if (!(n >= Number(box.dataset.min))) return;
       countEl.textContent = box.dataset.count.replace('{n}', Number(n).toLocaleString('en-US'));
       countEl.classList.remove('hidden');
     };
-    const rpc = (fn, init) => fetch(api + '/' + fn, { ...init, headers: { apikey: key, 'Content-Type': 'application/json' } }).then((r) => (r.ok ? r.json() : null));
-    rpc('mt_copy_get?k=' + encodeURIComponent(id))
+    const call = (query, init) => fetch(api + query, { ...init, headers: { 'Content-Type': 'application/json' } }).then((r) => (r.ok ? r.json() : null));
+    call('?k=' + encodeURIComponent(id))
       .then((d) => d && showCount(d.n))
       .catch(() => {});
     const bump = () => {
@@ -122,8 +121,8 @@ const json = JSON.stringify(prompt).replace(/</g, '\\u003c');
         if (sessionStorage.getItem('copied:' + id)) return;
         sessionStorage.setItem('copied:' + id, '1');
       } catch {}
-      rpc('mt_copy_bump', { method: 'POST', body: JSON.stringify({ k: id }), keepalive: true })
-        .then(showCount)
+      call('', { method: 'POST', body: JSON.stringify({ k: id }), keepalive: true })
+        .then((d) => d && showCount(d.n))
         .catch(() => {});
     };
     const btn = box.querySelector('.copy');
