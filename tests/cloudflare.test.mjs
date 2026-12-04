@@ -77,12 +77,19 @@ test('the copy counter counts real prompts only, and adds to the total', { skip 
   assert.equal((await read(`?k=i:${slug}`)).n, before + 1);
   assert.equal((await read()).total, total + 1);
 
+  // Video and text prompts have their pages under /video/ and /text-prompt/
+  for (const [kind, page] of [['v', '/videos'], ['t', '/text']]) {
+    const other = (await (await get(page)).text()).match(new RegExp(`href="/${kind === 'v' ? 'video' : 'text-prompt'}/([a-z0-9-]+)"`))?.[1];
+    assert.ok(other, `${page} links a prompt`);
+    assert.equal((await post({ k: `${kind}:${other}` })).status, 200, `${kind}:${other}`);
+  }
+  assert.equal((await post({ k: `v:${slug}` })).status, 404, 'an image slug is not a video');
   assert.equal((await post({ k: 'i:no-such-prompt-anywhere' })).status, 404);
   assert.equal((await post({ k: 'x:' + slug })).status, 400);
   assert.equal((await post({ k: '*' })).status, 400);
   assert.equal((await get('/api/copies?k=../etc')).status, 400);
   assert.equal((await get('/api/copies', { method: 'DELETE' })).status, 405);
-  assert.equal((await read()).total, total + 1, 'refused copies leave the total alone');
+  assert.equal((await read()).total, total + 3, 'refused copies leave the total alone');
 
   const stats = await (await get('/api/mcp-stats?days=7')).json();
   assert.ok(Array.isArray(stats));

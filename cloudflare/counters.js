@@ -17,9 +17,12 @@ const json = (body, status = 200, cache = 'no-store') =>
 
 const count = async (db, k) => (await db.prepare('SELECT n FROM copies WHERE k = ?').bind(k).first('n')) ?? 0;
 
+// Where each kind of prompt has its page
+const PAGES = { i: '/prompt/', v: '/video/', t: '/text-prompt/' };
+
 /** A key counts only when its prompt page exists, so the table cannot fill with made-up keys. */
 async function promptExists(env, k) {
-  const res = await env.ASSETS.fetch(new Request(`https://assets.local/prompt/${k.slice(2)}`, { method: 'HEAD' }));
+  const res = await env.ASSETS.fetch(new Request(`https://assets.local${PAGES[k[0]]}${k.slice(2)}`, { method: 'HEAD' }));
   return res.status === 200;
 }
 
