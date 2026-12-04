@@ -60,3 +60,30 @@ test('every page counts visits with Cloudflare Web Analytics', { skip }, async (
     assert.equal(html.split(beacon).length, 2, `${path} carries the beacon once`);
   }
 });
+
+test('the copy counter counts real prompts only, and adds to the total', { skip }, async () => {
+  const home = await (await get('/')).text();
+  const slug = home.match(/href="\/prompt\/([a-z0-9-]+)"/)?.[1];
+  const read = async (q = '') => (await get('/api/copies' + q)).json();
+  const post = (body) =>
+    get('/api/copies', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
+
+  const { total } = await read();
+  assert.equal(typeof total, 'number');
+  const before = (await read(`?k=i:${slug}`)).n;
+  const res = await post({ k: `i:${slug}` });
+  assert.equal(res.status, 200);
+  assert.equal((await res.json()).n, before + 1);
+  assert.equal((await read(`?k=i:${slug}`)).n, before + 1);
+  assert.equal((await read()).total, total + 1);
+
+  assert.equal((await post({ k: 'i:no-such-prompt-anywhere' })).status, 404);
+  assert.equal((await post({ k: 'x:' + slug })).status, 400);
+  assert.equal((await post({ k: '*' })).status, 400);
+  assert.equal((await get('/api/copies?k=../etc')).status, 400);
+  assert.equal((await get('/api/copies', { method: 'DELETE' })).status, 405);
+  assert.equal((await read()).total, total + 1, 'refused copies leave the total alone');
+
+  const stats = await (await get('/api/mcp-stats?days=7')).json();
+  assert.ok(Array.isArray(stats));
+});

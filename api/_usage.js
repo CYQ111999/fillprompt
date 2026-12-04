@@ -1,24 +1,28 @@
-// Counts MCP tool calls per day, tool and prompt type in Supabase (see supabase/mcp-usage.sql).
-// Nothing about the caller or the query is sent. Counting never delays or breaks a tool call:
+// Counts MCP tool calls per day, tool and prompt type. Where they go is set by the host: on Cloudflare,
+// cloudflare/worker.js writes them to D1 (see cloudflare/counters.js); under plain Node nothing is kept.
+// Nothing about the caller or the query is recorded. Counting never delays or breaks a tool call:
 // it runs after the response through waitUntil, and every failure is ignored.
 import { waitUntil } from '@vercel/functions';
 
-// The same project and publishable key as the copy counter in src/lib/counter.ts.
-const RPC = 'https://bckenxyvaavzysmdnepy.supabase.co/rest/v1/rpc/mt_mcp_bump';
-const KEY = 'sb_publishable_Cj7wD5R2tYT2reySsZ3ubQ_A9eCyWO6';
+let sink = null;
+
+/** Set where calls are recorded: `record(tool, kind, zero)` returns a promise. */
+export function useUsage(record) {
+  sink = record;
+}
 
 /** Record one call of `tool`; `kind` is the prompt type asked for, `zero` marks a search with no results. */
 export function recordUsage(tool, kind = '', zero = false) {
-  if (process.env.MCP_USAGE === 'off') return;
-  const sent = fetch(RPC, {
-    method: 'POST',
-    headers: { 'content-type': 'application/json', apikey: KEY, authorization: `Bearer ${KEY}` },
-    body: JSON.stringify({ t: tool, k: kind || '', zero }),
-    signal: AbortSignal.timeout(3000),
-  }).catch(() => {});
+  if (!sink || process.env.MCP_USAGE === 'off') return;
+  let sent;
+  try {
+    sent = Promise.resolve(sink(tool, kind || '', zero)).catch(() => {});
+  } catch {
+    return;
+  }
   try {
     waitUntil(sent);
   } catch {
-    // Outside Vercel there is no request context; the fetch still runs on its own.
+    // No request context; the write still runs on its own.
   }
 }

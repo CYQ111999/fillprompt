@@ -65,15 +65,15 @@ Or install the plugin, which adds the server plus a `fillprompt` skill:
 
 <img src=".github/assets/mcp.jpg" alt="The fillprompt MCP setup page" width="100%">
 
-Tools: `search_prompts`, `get_prompt` (full text, fill-in slots, samples and author credit) `list_filters` and `random_prompt` (one prompt at random, with the same filters as the search). Usage is counted per day, tool and prompt type only (no queries or client details) in Supabase; `npm run stats:mcp` prints the last 30 days, and `supabase/mcp-usage.sql` creates the table. Setup for other clients: [fillprompt.com/mcp](https://fillprompt.com/mcp). The server lives in [`api/`](api) and the plugin in [`plugins/fillprompt`](plugins/fillprompt).
+Tools: `search_prompts`, `get_prompt` (full text, fill-in slots, samples and author credit) `list_filters` and `random_prompt` (one prompt at random, with the same filters as the search). Usage is counted per day, tool and prompt type only (no queries or client details) in Cloudflare D1; `npm run stats:mcp` prints the last 30 days. Setup for other clients: [fillprompt.com/mcp](https://fillprompt.com/mcp). The server lives in [`api/`](api) and the plugin in [`plugins/fillprompt`](plugins/fillprompt).
 
 ## Stack
 
 - [Astro](https://astro.build) static site
-- One Vercel Function for the MCP server ([`mcp-handler`](https://www.npmjs.com/package/mcp-handler) on the MCP SDK)
+- One Cloudflare Worker for `/api/*`: the MCP server ([`mcp-handler`](https://www.npmjs.com/package/mcp-handler) on the MCP SDK) and the counters
 - [Tailwind CSS](https://tailwindcss.com) v4
-- Hosted on [Vercel](https://vercel.com)
-- Copy counter backed by two Supabase database functions (optional, see below)
+- Hosted on [Cloudflare Workers](https://workers.cloudflare.com) (static assets plus the Worker)
+- Copy counter and MCP usage counts in [Cloudflare D1](https://developers.cloudflare.com/d1/) (optional, see below)
 
 ## Getting started
 
@@ -104,11 +104,11 @@ Scheduled GitHub Actions: **CI** on every push, **Media freshness** (weekly samp
 ## Project layout
 
 ```
-api/                  MCP server (Vercel Function) and the prompt search behind it
+api/                  MCP server and the prompt search behind it
 plugins/fillprompt/   Claude Code plugin: MCP config and the fillprompt skill
 .claude-plugin/       Marketplace file, so `/plugin marketplace add haritel97/fillprompt` works
 tests/                Data and MCP tests (node:test)
-supabase/             SQL for the MCP usage counts
+cloudflare/           Worker, build step for Cloudflare, counters and their D1 migrations
 scripts/import.mjs    Downloads the source collections and writes src/data/*.json
 scripts/og.mjs        Renders brand images
 src/data/             Generated prompt data (committed, so the site builds without an import)
@@ -174,7 +174,7 @@ The Skills page also links to community skill repositories; only their names, de
 
 ## Copy counter
 
-The "prompts copied" numbers come from two Supabase database functions, `mt_copy_bump` and `mt_copy_get`, called from the browser with a publishable key (`src/lib/counter.ts`). The key is meant to be public. To run your own copy of the site, point `COUNTER` at your own project or remove the counter; the rest of the site does not depend on it.
+The "prompts copied" numbers are kept in a Cloudflare D1 database and served by the Worker at `/api/copies` (`cloudflare/counters.js`; the page side is `src/lib/counter.ts`). A copy is counted only for a prompt page that exists, at most 30 a minute from one address. To run your own copy, create a D1 database, put its id in `wrangler.jsonc` and run `npm run cf:migrate`; without it the site works and simply shows no counts.
 
 ## Content removal
 

@@ -1,7 +1,9 @@
 // fillprompt.com on Cloudflare Workers. The site is static assets (dist/); this Worker runs only for
-// /api/* (see wrangler.jsonc) and serves the MCP server from api/mcp.js, reading the catalog that
-// cloudflare/build.mjs put in dist/_mcp.
+// /api/* (see wrangler.jsonc): the MCP server from api/mcp.js, reading the catalog that cloudflare/build.mjs
+// put in dist/_mcp, and the copy and MCP usage counters in D1 (cloudflare/counters.js).
 import { useStore } from '../api/_catalog.js';
+import { useUsage } from '../api/_usage.js';
+import { copies, mcpStats, recordMcpCall } from './counters.js';
 import { shard } from './shard.js';
 
 // The headers vercel.json gave every response, the function's included
@@ -45,6 +47,7 @@ async function mcp(env) {
   server ??= (async () => {
     const meta = await (await env.ASSETS.fetch(new Request('https://assets.local/_mcp/meta.json'))).json();
     useStore(assetStore(env.ASSETS, meta));
+    useUsage((tool, kind, zero) => recordMcpCall(env.DB, tool, kind, zero));
     // api/mcp.js reads the filters when it loads, so it loads after the store is in place.
     return import('../api/mcp.js');
   })().catch((error) => {
@@ -64,6 +67,10 @@ export default {
       res = handler
         ? await handler(request)
         : new Response('Method not allowed', { status: 405, headers: { Allow: 'GET, POST, DELETE, OPTIONS' } });
+    } else if (pathname === '/api/copies') {
+      res = await copies(request, env);
+    } else if (pathname === '/api/mcp-stats') {
+      res = await mcpStats(request, env);
     } else if (pathname.startsWith('/api/')) {
       res = new Response('Not found', { status: 404 });
     } else {
