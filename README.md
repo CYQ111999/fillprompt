@@ -33,6 +33,8 @@ Pick one, fill in the blanks, paste it into ChatGPT, Gemini, Claude or your vide
 | Website templates | 1,271 | Hugo, Jekyll, Astro, Next.js, Gatsby, HTML and more (links to their own repositories) |
 | MCP servers | 1,044 | Claude, Cursor, ChatGPT and other MCP clients, in 49 categories (links to their own repositories) |
 | Claude Code plugins | 315 | Claude Code, from the official marketplace, with install commands |
+| Claude Code hooks | 61 | Claude Code, in 11 categories such as security, formatting and notifications, with the JSON and install command of each |
+| Claude Code settings | 90 | Claude Code: status lines, permission sets, models, telemetry and providers, with the JSON and install command of each |
 | Agent skills | 230 | Claude Code, Codex and other agents, in 7 groups such as coding, design, motion, marketing and research (links to their own repositories) |
 
 - **Sample results.** Image and video prompts show the output they produced, loaded from the original collection.
@@ -103,6 +105,7 @@ The site runs at http://localhost:4321. The prompt data is already in `src/data/
 | `npm run import:fresh` | Download every source again, then import |
 | `npm run templates` | Rebuild `src/data/templates.json` (website templates) from Hugo Themes, Start Bootstrap, HTML5 UP and GitHub topics; needs a GitHub token (`GITHUB_TOKEN` or `gh auth login`) |
 | `npm run tools` | Rebuild `src/data/mcp-servers.json` and `src/data/plugins.json` from awesome-mcp-servers and the official Claude Code plugin marketplace; needs a GitHub token |
+| `npm run claude-config` | Rebuild `src/data/claude-config.json` (Claude Code hooks and settings) from davila7/claude-code-templates; needs a GitHub token |
 | `npm run mcp:catalog` | Rebuild the gzipped MCP search/full catalogs |
 | `npm run media:check` | HEAD-check a sample of image and video preview URLs |
 | `npm run brand` | Regenerate the share image, touch icon and the Ko-fi profile and cover images |
@@ -197,6 +200,8 @@ Defined in `scripts/import.mjs` (`SOURCES`) and listed on the site's Credits pag
 The Skills page also links to community skill repositories; only their names, descriptions and licenses are shown.
 
 **MCP servers and plugins.** The MCP servers page lists servers from [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) (MIT) under its categories, keeping only those with an open-source license, at least 30 stars, an English description and a repository that is not archived; stars, license and language come from GitHub. The plugins page lists the [official Claude Code plugin marketplace](https://github.com/anthropics/claude-plugins-official) (Apache-2.0) with each plugin's install command. Both are rebuilt with `npm run tools` and link to each project's own repository.
+
+**Hooks and settings.** The hooks and settings pages list the hook and setting components of [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) (MIT): the description, the JSON each one adds to `settings.json`, any script it installs beside it, and its `npx claude-code-templates` install command. Example credentials in them are placeholders. They are rebuilt with `npm run claude-config`.
 
 **Website templates.** The Templates page lists open-source templates and themes as link cards (name, license, stars, screenshot, demo and code links), gathered by `npm run templates` from the [Hugo theme directory](https://themes.gohugo.io/) (`theme.toml` and the theme's own screenshot), [Start Bootstrap](https://startbootstrap.com/) (MIT), [HTML5 UP](https://html5up.net/) (CC BY 3.0, credit @ajlkn) and GitHub topics such as `website-template`, `astro-theme`, `jekyll-theme`, `nextjs-template` and `admin-dashboard-template`. A GitHub repository is listed only when it has an open-source license, at least 20 stars, an English description and a screenshot, and is not archived, a fork, or someone's own site. Screenshots load from each template's own repository or site.
 

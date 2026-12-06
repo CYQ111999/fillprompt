@@ -14,7 +14,7 @@ import {
   sourceStats,
 } from './data';
 import { packs } from './packs';
-import { mcpServers, mcpCategories, plugins, pluginCategories, TOOL_PAGE } from './tools';
+import { mcpServers, mcpCategories, plugins, pluginCategories, claudeConfig, TOOL_PAGE } from './tools';
 import { templates, frameworks, uses, frameworkCounts, useCounts, TEMPLATE_PAGE } from './templates';
 import { IMAGE_PAGE, TEXT_PAGE, VIDEO_PAGE, SOURCE_PAGE } from './paths';
 import { url } from './seo';
@@ -58,6 +58,10 @@ export const SITEMAPS: Record<string, () => Entry[]> = {
       ...mcpCategories.flatMap((c) => paged(`/mcp-servers/category/${c.slug}`, c.count, TOOL_PAGE)),
       ...paged('/plugins', plugins.length, TOOL_PAGE),
       ...pluginCategories.flatMap((c) => paged(`/plugins/category/${c.slug}`, c.count, TOOL_PAGE)),
+      ...(['hooks', 'settings'] as const).flatMap((k) => [
+        ...paged(`/${k}`, claudeConfig[k].entries.length, TOOL_PAGE),
+        ...claudeConfig[k].categories.flatMap((c) => paged(`/${k}/category/${c.slug}`, c.count, TOOL_PAGE)),
+      ]),
     ].map((p) => [p, '']),
   'image-prompts': () => images.map((p) => [`/prompt/${p.slug}`, day(p.date)]),
   'video-prompts': () => videos.map((v) => [`/video/${v.slug}`, day(v.date)]),

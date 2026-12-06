@@ -1,4 +1,4 @@
-// The MCP server and plugin catalogs: every entry links out and has what its row shows.
+// The MCP server, plugin, hook and setting catalogs: every entry links out and has what its row shows.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
@@ -27,4 +27,28 @@ test('plugins have an install command for the marketplace', () => {
     assert.ok(p.desc && p.category, `${p.name}: desc and category`);
   }
   assert.equal(new Set(plugins.map((p) => p.slug)).size, plugins.length);
+});
+
+test('hooks and settings have an install command, the JSON they add and a source link', async () => {
+  const cfg = await read('claude-config.json');
+  assert.ok(cfg.hooks.length > 40, `only ${cfg.hooks.length} hooks`);
+  assert.ok(cfg.settings.length > 60, `only ${cfg.settings.length} settings`);
+  for (const [kind, flag, list, cats] of [
+    ['hooks', 'hook', cfg.hooks, cfg.hookCategories],
+    ['settings', 'setting', cfg.settings, cfg.settingCategories],
+  ]) {
+    const known = new Set(cats.map((c) => c.slug));
+    for (const e of list) {
+      assert.equal(e.id, `${e.category}/${e.slug.slice(e.category.length + 2)}`, `${e.slug}: id`);
+      assert.equal(e.install, `npx claude-code-templates@latest --${flag} ${e.id}`);
+      assert.ok(e.url.startsWith(`https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/${kind}/`), `${e.slug}: url`);
+      assert.ok(known.has(e.category) && e.desc, `${e.slug}: category and desc`);
+      const config = JSON.parse(e.config);
+      if (kind === 'hooks') assert.ok(e.events.length && Object.keys(config.hooks).length, `${e.slug}: events`);
+      else assert.deepEqual(e.keys, Object.keys(config));
+      // Example credentials stay placeholders.
+      assert.doesNotMatch(e.config, /sk-[a-z0-9-]{16,}|ghp_[A-Za-z0-9]{20,}|AKIA[A-Z0-9]{16}/, `${e.slug}: secret`);
+    }
+    assert.equal(new Set(list.map((e) => e.slug)).size, list.length);
+  }
 });
