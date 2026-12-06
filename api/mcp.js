@@ -15,7 +15,7 @@ const PROMPT_TOTAL =
 const PROMPT_TOTAL_LABEL = PROMPT_TOTAL.toLocaleString('en-US');
 
 
-/** Timing line for Vercel runtime logs — no PII, just tool name and milliseconds. */
+/** Timing line for the runtime logs — no PII, just tool name and milliseconds. */
 const timed = async (tool, kind, run) => {
   const t0 = Date.now();
   try {

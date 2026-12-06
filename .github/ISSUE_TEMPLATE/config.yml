@@ -3,3 +3,6 @@ contact_links:
   - name: Security problem
     url: https://github.com/haritel97/fillprompt/security/advisories/new
     about: Report security issues privately, not as a public issue.
+  - name: Support fillprompt
+    url: https://fillprompt.com/donate
+    about: Sponsor the project on GitHub Sponsors, Ko-fi or PayPal.
