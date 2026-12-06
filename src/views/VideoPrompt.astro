@@ -1,4 +1,5 @@
 ---
+import ModelLogo from '../components/ModelLogo.astro';
 import Base from '../layouts/Base.astro';
 import VideoCard from '../components/VideoCard.astro';
 import PromptBox from '../components/PromptBox.astro';
@@ -35,7 +36,7 @@ const src = sources[v.source];
     </p>
     <h1 class="display mt-3 max-w-4xl text-3xl sm:text-5xl">{v.title}</h1>
     <dl class="mt-5 flex flex-wrap gap-x-8 gap-y-2 border-y border-ink py-3 font-mono text-xs">
-      <div><dt class="inline text-muted">{tp.model} </dt><dd class="inline font-bold">{v.model}</dd></div>
+      <div><dt class="inline text-muted">{tp.model} </dt><dd class="inline-flex items-center gap-1.5 font-bold"><ModelLogo model={v.model} size={14} />{v.model}</dd></div>
       {v.likes > 0 && <div><dt class="inline text-muted">{tv.engagement} </dt><dd class="inline font-bold">{fmt(v.likes)}</dd></div>}
       {v.date && <div><dt class="inline text-muted">{tp.date} </dt><dd class="inline font-bold">{v.date}</dd></div>}
       <div class="ml-auto flex items-center"><ShareLink lang={lang} /></div>

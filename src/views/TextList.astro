@@ -1,5 +1,6 @@
 ---
 // Paginated list of text prompts: all of them, one AI model (`model`, a slug) or one type (`type`).
+import ModelLogo from '../components/ModelLogo.astro';
 import Base from '../layouts/Base.astro';
 import Pagination from '../components/Pagination.astro';
 import QuickFilter from '../components/QuickFilter.astro';
@@ -60,7 +61,7 @@ const crumbs: [string, string][] = current
           {
             textModels.map((m) => (
               <a href={href(lang, `/text-model/${m.slug}`)} class:list={['chip', m.slug === model && 'chip-on']}>
-                {m.label} <span class="n">{fmt(m.count)}</span>
+                <ModelLogo model={m.label} />{m.label} <span class="n">{fmt(m.count)}</span>
               </a>
             ))
           }
@@ -91,7 +92,7 @@ const crumbs: [string, string][] = current
                 <span class="block font-semibold leading-snug">{x.title}</span>
                 <span class="mt-1 line-clamp-2 block text-sm text-muted">{x.desc || excerpt(x.prompt, 150)}</span>
                 <span class="label mt-1.5 block">
-                  <span class="text-ink">{x.model}</span> / {tt.types[x.type] ?? x.type}{x.forDevs && x.type !== 'agent' && x.type !== 'rules' && ` / ${tt.dev}`}
+                  <span class="inline-flex items-center gap-1 text-ink"><ModelLogo model={x.model} size={12} />{x.model}</span> / {tt.types[x.type] ?? x.type}{x.forDevs && x.type !== 'agent' && x.type !== 'rules' && ` / ${tt.dev}`}
                 </span>
               </span>
             </a>

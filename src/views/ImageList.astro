@@ -1,5 +1,6 @@
 ---
 // Paginated image prompt grid: the full list, one category when `cat` is set, or one AI model when `model` (a slug) is set.
+import ModelLogo from '../components/ModelLogo.astro';
 import Base from '../layouts/Base.astro';
 import ImageCard from '../components/ImageCard.astro';
 import CategoryChips from '../components/CategoryChips.astro';
@@ -78,7 +79,7 @@ const description = current
             </a>
             {imageModels.map((m) => (
               <a href={href(lang, `/image-model/${m.slug}`)} class:list={['chip', m.slug === model && 'chip-on']}>
-                {m.label} <span class="n">{fmt(m.count)}</span>
+                <ModelLogo model={m.label} />{m.label} <span class="n">{fmt(m.count)}</span>
               </a>
             ))}
           </div>

@@ -1,4 +1,5 @@
 ---
+import ModelLogo from '../components/ModelLogo.astro';
 import Base from '../layouts/Base.astro';
 import PromptBox from '../components/PromptBox.astro';
 import ShareLink from '../components/ShareLink.astro';
@@ -38,7 +39,8 @@ const typeLabel = tt.types[x.type] ?? x.type;
     <dl class="mt-5 flex flex-wrap gap-x-8 gap-y-2 border-y border-ink py-3 font-mono text-xs">
       <div>
         <dt class="inline text-muted">{tt.model} </dt>
-        <dd class="inline font-bold">
+        <dd class="inline-flex items-center gap-1.5 font-bold">
+          <ModelLogo model={x.model} size={14} />
           {modelSlug ? <a href={href(lang, `/text-model/${modelSlug}`)} class="link">{x.model}</a> : x.model}
         </dd>
       </div>
