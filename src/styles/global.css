@@ -277,3 +277,51 @@ mark {
     animation: none !important;
   }
 }
+
+/* ---------- Site navigation: left sidebar (large screens) and menu drawer (small screens) ---------- */
+@layer components {
+  .side-nav {
+    @apply flex flex-col gap-6 p-4;
+  }
+  .side-heading {
+    @apply mb-2 px-2 font-mono text-[11px] uppercase tracking-[0.14em] text-muted;
+  }
+  .side-link {
+    @apply flex items-center gap-3 border border-transparent px-2 py-2 text-sm font-semibold text-muted transition-colors hover:border-line hover:bg-surface hover:text-ink;
+  }
+  .side-link.is-on {
+    @apply border-ink bg-mark text-ink;
+    box-shadow: 3px 3px 0 var(--color-ink);
+  }
+  .side-icon {
+    @apply shrink-0;
+  }
+  .side-label {
+    @apply min-w-0 flex-1 truncate;
+  }
+  .side-n {
+    @apply border border-line bg-surface px-1.5 py-0.5 font-mono text-[11px] font-medium text-ink;
+  }
+  .side-link.is-on .side-n {
+    @apply border-ink;
+  }
+}
+[data-theme='dark'] .side-link.is-on {
+  color: var(--on-mark);
+}
+/* Collapsed sidebar: icons only. The choice is kept in localStorage and set before the first paint. */
+[data-side='mini'] .site-aside {
+  width: 4.25rem;
+}
+[data-side='mini'] .site-aside :is(.side-heading, .side-label, .side-n, .side-heart) {
+  display: none;
+}
+[data-side='mini'] .site-aside .side-link {
+  justify-content: center;
+}
+[data-side='mini'] .site-aside .side-collapse svg {
+  transform: rotate(180deg);
+}
+.site-drawer::backdrop {
+  background: rgb(0 0 0 / 0.45);
+}

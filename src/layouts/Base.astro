@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import Logo from '../components/Logo.astro';
+import SideNav from '../components/SideNav.astro';
 import { ui, href, barePath, type Lang } from '../i18n';
 import { SITE, url } from '../lib/seo';
 
@@ -29,16 +30,6 @@ const bare = barePath(Astro.url.pathname).replace(/(.)\/+$/, '$1');
 const pageNo = bare.match(/\/(\d+)$/)?.[1];
 const description = (Astro.props.description ?? t.siteDesc) + (pageNo ? ` Page ${pageNo}.` : '');
 const abs = (l: Lang) => new URL(href(l, bare), Astro.site);
-const nav = [
-  ['/images', t.nav.images],
-  ['/videos', t.nav.videos],
-  ['/text', t.nav.text],
-  ['/packs', t.nav.packs],
-  ['/sources', t.nav.sources],
-  ['/skills', t.nav.skills],
-  ['/credits', t.nav.credits],
-  ['/donate', t.nav.donate],
-];
 const graphs: Record<string, unknown>[] = [...schema];
 if (bare === '/') {
   graphs.push(
@@ -81,13 +72,6 @@ if (crumbs.length) {
   });
 }
 const ld = graphs.map((g) => JSON.stringify(g).replace(/</g, '\\u003c'));
-const isOn = (p: string) =>
-  bare === p ||
-  bare.startsWith(`${p}/`) ||
-  (p === '/images' && /^\/(category|prompt|image-model)\//.test(bare)) ||
-  (p === '/videos' && /^\/(video|video-model)\//.test(bare)) ||
-  (p === '/text' && /^\/(text-prompt|text-model|text-type)\//.test(bare)) ||
-  (p === '/sources' && bare.startsWith('/source/'));
 ---
 
 <!doctype html>
@@ -103,6 +87,10 @@ const isOn = (p: string) =>
         } catch {}
         if (theme !== 'dark' && theme !== 'light') theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
         document.documentElement.dataset.theme = theme;
+        // Sidebar collapsed to icons, if the visitor chose that.
+        try {
+          if (localStorage.getItem('side') === 'mini') document.documentElement.dataset.side = 'mini';
+        } catch {}
       })();
     </script>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -153,20 +141,17 @@ const isOn = (p: string) =>
     <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:bg-mark focus:px-3 focus:py-2 focus:text-sm focus:font-bold">{t.skip}</a>
     <header class="sticky top-0 z-20 border-b border-ink bg-paper">
       <div class="wrap flex h-14 items-center gap-4 sm:gap-6">
+        <button
+          type="button"
+          id="menu-open"
+          class="grid h-9 w-9 shrink-0 cursor-pointer place-items-center border border-ink transition-colors hover:bg-mark lg:hidden"
+          aria-label={t.side.menu}
+          aria-controls="site-drawer"
+          aria-expanded="false"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"></path></svg>
+        </button>
         <a href={href(lang, '/')} aria-label={`fillprompt.com, ${t.home}`}><Logo /></a>
-        <nav class="hidden items-center gap-5 md:flex" aria-label={t.navLabel}>
-          {
-            nav.map(([p, label]) => (
-              <a
-                href={href(lang, p)}
-                aria-current={isOn(p) ? 'page' : undefined}
-                class:list={['text-sm font-semibold', isOn(p) ? 'bg-mark px-1.5' : 'text-muted transition-colors hover:text-ink']}
-              >
-                {label}
-              </a>
-            ))
-          }
-        </nav>
         <form action={href(lang, '/search')} class="ml-auto hidden items-center sm:flex" role="search">
           <input
             type="search"
@@ -211,23 +196,41 @@ const isOn = (p: string) =>
           <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"></circle><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"></path></svg>
         </button>
       </div>
-      <nav class="wrap flex items-center gap-5 overflow-x-auto border-t border-line py-2 pe-6 md:hidden" aria-label={t.navLabel}>
-        {
-          // Donate stays in the footer on small screens so the strip fits the main sections.
-          nav
-            .filter(([p]) => p !== '/donate')
-            .map(([p, label]) => (
-              <a href={href(lang, p)} aria-current={isOn(p) ? 'page' : undefined} class:list={['whitespace-nowrap text-sm font-semibold', isOn(p) ? 'bg-mark px-1.5' : 'text-muted']}>
-                {label}
-              </a>
-            ))
-        }
-        <a href={href(lang, '/search')} class:list={['whitespace-nowrap text-sm font-semibold sm:hidden', isOn('/search') ? 'bg-mark px-1.5' : 'text-muted']}>
-          {t.search}
-        </a>
-      </nav>
     </header>
 
+    <dialog id="site-drawer" class="site-drawer m-0 h-dvh max-h-none w-[19rem] max-w-[85vw] border-r border-ink bg-paper p-0 text-ink" aria-label={t.side.menu}>
+      <div class="flex h-14 items-center justify-between border-b border-ink px-4">
+        <Logo />
+        <button type="button" id="menu-close" class="grid h-9 w-9 cursor-pointer place-items-center border border-ink hover:bg-mark" aria-label={t.side.close}>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"></path></svg>
+        </button>
+      </div>
+      <form action={href(lang, '/search')} class="flex px-4 pt-4" role="search">
+        <input type="search" name="q" placeholder={t.searchHint} aria-label={t.searchPrompts} class="h-10 min-w-0 flex-1 border border-ink border-r-0 bg-surface px-3 text-sm outline-none" />
+        <button class="grid h-10 w-10 place-items-center border border-ink bg-ink text-paper" aria-label={t.search}>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m20 20-4.5-4.5"></path></svg>
+        </button>
+      </form>
+      <nav aria-label={t.navLabel}><SideNav lang={lang} bare={bare} /></nav>
+    </dialog>
+
+    <div class="flex flex-1">
+      <aside class="site-aside sticky top-14 hidden h-[calc(100dvh-3.5rem)] w-60 shrink-0 flex-col border-r border-ink bg-paper lg:flex">
+        <nav class="min-h-0 flex-1 overflow-y-auto" aria-label={t.navLabel}><SideNav lang={lang} bare={bare} /></nav>
+        <button
+          type="button"
+          id="side-collapse"
+          class="side-collapse flex h-11 shrink-0 cursor-pointer items-center justify-center border-t border-ink text-muted transition-colors hover:bg-mark hover:text-ink"
+          data-collapse={t.side.collapse}
+          data-expand={t.side.expand}
+          aria-label={t.side.collapse}
+          title={t.side.collapse}
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true"><path d="M11 6l-6 6 6 6M19 6l-6 6 6 6"></path></svg>
+        </button>
+      </aside>
+
+      <div class="flex min-w-0 flex-1 flex-col">
     <main id="main" class="flex-1">
       <slot />
     </main>
@@ -265,6 +268,8 @@ const isOn = (p: string) =>
         <p class="wrap py-4 font-mono text-[11px] uppercase tracking-[0.14em] text-paper/50">{t.footer.strip}</p>
       </div>
     </footer>
+      </div>
+    </div>
 
     <script is:inline>
       // Theme toggle: flips the theme, remembers the choice, and keeps the button's label in step.
@@ -306,6 +311,38 @@ const isOn = (p: string) =>
             if (el.dataset.label) el.setAttribute('aria-label', el.dataset.label.replace('{n}', n.toLocaleString('en-US')));
           });
         })();
+
+        // Menu drawer on small screens.
+        const drawer = document.getElementById('site-drawer');
+        const opener = document.getElementById('menu-open');
+        opener?.addEventListener('click', () => {
+          drawer.showModal();
+          opener.setAttribute('aria-expanded', 'true');
+        });
+        document.getElementById('menu-close')?.addEventListener('click', () => drawer.close());
+        drawer?.addEventListener('close', () => opener?.setAttribute('aria-expanded', 'false'));
+        // A click on the backdrop (outside the panel) closes it too.
+        drawer?.addEventListener('click', (e) => {
+          if (e.target === drawer) drawer.close();
+        });
+
+        // Sidebar: collapse to icons and back, remembered for the next visit.
+        const collapse = document.getElementById('side-collapse');
+        const syncSide = () => {
+          const mini = root.dataset.side === 'mini';
+          const label = mini ? collapse.dataset.expand : collapse.dataset.collapse;
+          collapse.setAttribute('aria-label', label);
+          collapse.title = label;
+        };
+        collapse?.addEventListener('click', () => {
+          if (root.dataset.side === 'mini') delete root.dataset.side;
+          else root.dataset.side = 'mini';
+          try {
+            localStorage.setItem('side', root.dataset.side === 'mini' ? 'mini' : 'full');
+          } catch {}
+          syncSide();
+        });
+        if (collapse) syncSide();
 
         btn.addEventListener('click', () => {
           root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';

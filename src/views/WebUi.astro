@@ -1,0 +1,71 @@
+---
+// Website and UI design: image prompts that render screens, then text prompts that build or design them.
+import Base from '../layouts/Base.astro';
+import ImageCard from '../components/ImageCard.astro';
+import { webImages, webTexts, excerpt, pad } from '../lib/data';
+import { ui, href, type Lang } from '../i18n';
+import { itemList } from '../lib/seo';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = ui[lang];
+const w = t.web;
+const tt = t.text;
+const total = webImages.length + webTexts.length;
+---
+
+<Base
+  lang={lang}
+  title={w.metaTitle}
+  description={w.metaDesc(total)}
+  crumbs={[[w.title, '/website-ui']]}
+  schema={[itemList(lang, [...webImages.map((p) => `/prompt/${p.slug}`), ...webTexts.map((x) => `/text-prompt/${x.slug}`)].slice(0, 100))]}
+>
+  <div class="wrap pt-10">
+    <p class="label">{t.collection}</p>
+    <h1 class="display mt-2 text-4xl sm:text-6xl">{w.title}</h1>
+    <p class="mt-3 max-w-xl text-muted">{w.lead}</p>
+    <p class="mt-4 flex flex-wrap gap-2">
+      <a href="#screens" class="chip">{w.imagesTitle} <span class="n">{webImages.length}</span></a>
+      <a href="#build" class="chip">{w.textsTitle} <span class="n">{webTexts.length}</span></a>
+    </p>
+
+    <section id="screens" class="mt-12 scroll-mt-20" aria-labelledby="screens-h">
+      <div class="sec">
+        <span class="label">01</span>
+        <h2 id="screens-h">{w.imagesTitle}</h2>
+      </div>
+      <p class="mt-2 max-w-2xl text-muted">{w.imagesLead(webImages.length)}</p>
+      <div class="masonry mt-6 border-t border-ink pt-6">
+        {webImages.map((p, i) => <ImageCard p={p} lang={lang} eager={i < 4} />)}
+      </div>
+      <p class="mt-4"><a href={href(lang, '/category/infographic-ui')} class="link text-sm font-semibold">{w.moreUi} →</a></p>
+    </section>
+
+    <section id="build" class="mt-16 scroll-mt-20" aria-labelledby="build-h">
+      <div class="sec">
+        <span class="label">02</span>
+        <h2 id="build-h">{w.textsTitle}</h2>
+      </div>
+      <p class="mt-2 max-w-2xl text-muted">{w.textsLead(webTexts.length)}</p>
+      <div class="mt-6 grid border-t border-ink md:grid-cols-2 md:gap-x-10">
+        {
+          webTexts.map((x, i) => (
+            <a href={href(lang, `/text-prompt/${x.slug}`)} class="row grid grid-cols-[3.25rem_1fr] gap-x-2 px-1">
+              <span class="label pt-1">{pad(i + 1, 4)}</span>
+              <span>
+                <span class="block font-semibold leading-snug">{x.title}</span>
+                <span class="mt-1 line-clamp-2 block text-sm text-muted">{x.desc || excerpt(x.prompt, 150)}</span>
+                <span class="label mt-1.5 block">
+                  <span class="text-ink">{x.model}</span> / {tt.types[x.type] ?? x.type}
+                </span>
+              </span>
+            </a>
+          ))
+        }
+      </div>
+    </section>
+  </div>
+</Base>

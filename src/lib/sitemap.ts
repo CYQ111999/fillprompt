@@ -45,6 +45,7 @@ export const SITEMAPS: Record<string, () => Entry[]> = {
       '/mcp',
       '/credits',
       '/donate',
+      '/website-ui',
     ].map((p) => [p, '']),
   'image-prompts': () => images.map((p) => [`/prompt/${p.slug}`, day(p.date)]),
   'video-prompts': () => videos.map((v) => [`/video/${v.slug}`, day(v.date)]),

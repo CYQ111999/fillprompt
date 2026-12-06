@@ -91,7 +91,7 @@ const crumbs: [string, string][] = current
                 <span class="block font-semibold leading-snug">{x.title}</span>
                 <span class="mt-1 line-clamp-2 block text-sm text-muted">{x.desc || excerpt(x.prompt, 150)}</span>
                 <span class="label mt-1.5 block">
-                  <span class="text-ink">{x.model}</span> / {tt.types[x.type] ?? x.type}{x.forDevs && x.type !== 'agent' && ` / ${tt.dev}`}
+                  <span class="text-ink">{x.model}</span> / {tt.types[x.type] ?? x.type}{x.forDevs && x.type !== 'agent' && x.type !== 'rules' && ` / ${tt.dev}`}
                 </span>
               </span>
             </a>
