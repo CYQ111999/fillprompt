@@ -10,7 +10,7 @@ const { lang } = Astro.props;
 const t = ui[lang];
 const ts = t.skills;
 const src = sources.anthropic;
-const topics = ['motion', 'design', 'more'].map((k) => [k, communitySkills.filter((s) => s.topic === k)] as const).filter(([, list]) => list.length);
+const topics = ['coding', 'design', 'motion', 'marketing', 'writing', 'research', 'more'].map((k) => [k, communitySkills.filter((s) => s.topic === k)] as const).filter(([, list]) => list.length);
 // Filter groups: all, the official set, then one per community topic.
 const groups: [string, string, number][] = [
   ['all', ts.groupAll, skills.length + communitySkills.length],

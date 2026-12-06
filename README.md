@@ -28,7 +28,7 @@ Pick one, fill in the blanks, paste it into ChatGPT, Gemini, Claude or your vide
 | Website templates | 1,271 | Hugo, Jekyll, Astro, Next.js, Gatsby, HTML and more (links to their own repositories) |
 | MCP servers | 1,044 | Claude, Cursor, ChatGPT and other MCP clients, in 49 categories (links to their own repositories) |
 | Claude Code plugins | 315 | Claude Code, from the official marketplace, with install commands |
-| Agent skills | 67 | Claude Code and other agents (links to their own repositories) |
+| Agent skills | 230 | Claude Code, Codex and other agents, in 7 groups such as coding, design, motion, marketing and research (links to their own repositories) |
 
 - **Sample results.** Image and video prompts show the output they produced, loaded from the original collection.
 - **Fill in the blanks.** Placeholders such as `[OBJECT]` or `{argument name="subject"}` become input fields, and the copy button gives the finished prompt.
