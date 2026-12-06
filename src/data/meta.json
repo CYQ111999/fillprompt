@@ -245,6 +245,83 @@
       "license": "CC0 1.0",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
     },
+    "wuyoscar": {
+      "name": "GPT Image Prompt Gallery",
+      "by": "Wuyoscar",
+      "url": "https://github.com/wuyoscar/GPT-Image2-Skill",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/wuyoscar/GPT-Image2-Skill/blob/main/LICENSE"
+    },
+    "songtianlun": {
+      "name": "Awesome Prompts",
+      "by": "TianLun Song",
+      "url": "https://github.com/songtianlun/awesome-prompts",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/songtianlun/awesome-prompts/blob/main/LICENSE"
+    },
+    "imgedify": {
+      "name": "Awesome GPT-4o Image Prompts",
+      "by": "ImgEdify",
+      "url": "https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts/blob/main/LICENSE"
+    },
+    "yao": {
+      "name": "Yao Open Prompts",
+      "by": "Yao Jingang",
+      "url": "https://github.com/yaojingang/yao-open-prompts",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://github.com/yaojingang/yao-open-prompts/blob/main/LICENSE"
+    },
+    "codexsubagents": {
+      "name": "Awesome Codex Subagents",
+      "by": "VoltAgent",
+      "url": "https://github.com/VoltAgent/awesome-codex-subagents",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/VoltAgent/awesome-codex-subagents/blob/main/LICENSE"
+    },
+    "furai": {
+      "name": "Claude Code Subagents",
+      "by": "0xfurai",
+      "url": "https://github.com/0xfurai/claude-code-subagents",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/0xfurai/claude-code-subagents/blob/main/LICENSE"
+    },
+    "lst97": {
+      "name": "Claude Code Sub-Agents",
+      "by": "lst97",
+      "url": "https://github.com/lst97/claude-code-sub-agents",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/lst97/claude-code-sub-agents/blob/main/LICENSE"
+    },
+    "uiagents": {
+      "name": "Frontend UI Design Agents",
+      "by": "Mustafa Kendigüzel",
+      "url": "https://github.com/mustafakendiguzel/claude-code-ui-agents",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/mustafakendiguzel/claude-code-ui-agents/blob/main/LICENSE"
+    },
+    "contentdesign": {
+      "name": "Content Design Prompt Library",
+      "by": "Adedayo Agarau",
+      "url": "https://github.com/adedayoagarau/content-design-prompt-library",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/adedayoagarau/content-design-prompt-library/blob/main/LICENSE"
+    },
+    "aicmo": {
+      "name": "AiCMO Marketing Prompt Collection",
+      "by": "AiCMO",
+      "url": "https://github.com/AICMO/AiCMO-Marketing-Prompt-Collection",
+      "license": "Apache 2.0",
+      "licenseUrl": "https://github.com/AICMO/AiCMO-Marketing-Prompt-Collection/blob/main/LICENSE"
+    },
+    "cursorrules": {
+      "name": "Awesome Cursor Rules (MDC)",
+      "by": "sanjeed5",
+      "url": "https://github.com/sanjeed5/awesome-cursor-rules-mdc",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
     "anthropic": {
       "name": "Anthropic Skills",
       "by": "Anthropic",

@@ -22,16 +22,16 @@ Pick one, fill in the blanks, paste it into ChatGPT, Gemini, Claude or your vide
 
 | | Count | Written for |
 |---|---:|---|
-| Image prompts | 5,822 | Nano Banana, Nano Banana Pro, GPT Image, GPT Image 1.5, GPT Image 2, GPT Image 2.5, Seedream 4.5, Seedream 5.0 Pro and any image model |
+| Image prompts | 6,006 | Nano Banana, Nano Banana Pro, GPT Image, GPT Image 1.5, GPT Image 2, GPT Image 2.5, Seedream 4.5, Seedream 5.0 Pro and any image model |
 | Video prompts | 1,851 | Seedance, Seedance 2.0 and 2.5, Wan 3.0, HappyHorse, Gemini Omni, MiniMax Hailuo 3, Grok Imagine |
-| Text prompts | 6,345 | ChatGPT, Claude, Gemini, any model (roles, system prompts, agents) |
+| Text prompts | 9,667 | ChatGPT, Claude, Gemini, any model (roles, system prompts, agents) |
 | Agent skills | 67 | Claude Code and other agents (links to their own repositories) |
 
 - **Sample results.** Image and video prompts show the output they produced, loaded from the original collection.
 - **Fill in the blanks.** Placeholders such as `[OBJECT]` or `{argument name="subject"}` become input fields, and the copy button gives the finished prompt.
 - **Credit on every prompt.** Each one names the collection it came from and its license, and its author and original post wherever the collection records them.
 - **Built for agents too.** A free MCP server and a Claude Code plugin let your AI assistant search the library and fill a prompt in for you.
-- **Fast and light.** A static site of about 14,000 pages, with a sitemap per content type and `llms.txt` for AI search.
+- **Fast and light.** A static site of about 18,000 pages, with a sitemap per content type and `llms.txt` for AI search.
 
 ## Use it from your AI assistant (MCP)
 
@@ -170,6 +170,17 @@ Defined in `scripts/import.mjs` (`SOURCES`) and listed on the site's Credits pag
 | [zsky-ai/zsky-prompt-library](https://github.com/zsky-ai/zsky-prompt-library) | MIT | text prompts (any model) |
 | [samuxbuilds/awesome-prompts](https://github.com/samuxbuilds/awesome-prompts) | MIT | image prompts |
 | [hermes-hq/hodios-dist](https://github.com/hermes-hq/hodios-dist) | CC0 1.0 | text prompts (curated) |
+| [wuyoscar/GPT-Image2-Skill](https://github.com/wuyoscar/GPT-Image2-Skill) | MIT | image prompts (GPT Image 2 and 2.6, credited prompts only) |
+| [songtianlun/awesome-prompts](https://github.com/songtianlun/awesome-prompts) | MIT | image prompts (Nano Banana, GPT Image 2, text to image only) |
+| [ImgEdify/Awesome-GPT4o-Image-Prompts](https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts) | MIT | image prompts (GPT-4o) |
+| [yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts) | CC BY 4.0 | text prompts (any model, English edition) |
+| [VoltAgent/awesome-codex-subagents](https://github.com/VoltAgent/awesome-codex-subagents) | MIT | agent prompts (Codex) |
+| [0xfurai/claude-code-subagents](https://github.com/0xfurai/claude-code-subagents) | MIT | agent prompts (Claude) |
+| [lst97/claude-code-sub-agents](https://github.com/lst97/claude-code-sub-agents) | MIT | agent prompts (Claude) |
+| [mustafakendiguzel/claude-code-ui-agents](https://github.com/mustafakendiguzel/claude-code-ui-agents) | MIT | agent prompts (Claude, UI design) |
+| [adedayoagarau/content-design-prompt-library](https://github.com/adedayoagarau/content-design-prompt-library) | MIT | text prompts (content design, UX writing) |
+| [AICMO/AiCMO-Marketing-Prompt-Collection](https://github.com/AICMO/AiCMO-Marketing-Prompt-Collection) | Apache 2.0 | text prompts (marketing) |
+| [sanjeed5/awesome-cursor-rules-mdc](https://github.com/sanjeed5/awesome-cursor-rules-mdc) | CC0 1.0 | Cursor rules (one per library or framework) |
 | [anthropics/skills](https://github.com/anthropics/skills) | per skill | links only |
 
 The Skills page also links to community skill repositories; only their names, descriptions and licenses are shown.
@@ -181,6 +192,8 @@ The Skills page also links to community skill repositories; only their names, de
 - A video prompt is listed only when it has both a playable clip and its prompt.
 - The import applies a keyword filter (`BLOCK` in `scripts/import.mjs`) to keep the site family-friendly. It is deliberately strict and reads prompt text only, not images.
 - Titles for the jau123 collection are derived from the first line of each prompt.
+- A few generated Cursor rules files stop in the middle of a code example; those end before that example.
+- AiCMO prompts are the "Quick Copy-Paste Version" of each file, and their long titles are cut to the name before the subtitle.
 
 ## Tests
 
