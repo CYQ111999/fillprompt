@@ -341,6 +341,83 @@ export const SOURCES = {
     license: 'CC0 1.0',
     licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/',
   },
+  wuyoscar: {
+    name: 'GPT Image Prompt Gallery',
+    by: 'Wuyoscar',
+    url: 'https://github.com/wuyoscar/GPT-Image2-Skill',
+    license: 'MIT',
+    licenseUrl: 'https://github.com/wuyoscar/GPT-Image2-Skill/blob/main/LICENSE',
+  },
+  songtianlun: {
+    name: 'Awesome Prompts',
+    by: 'TianLun Song',
+    url: 'https://github.com/songtianlun/awesome-prompts',
+    license: 'MIT',
+    licenseUrl: 'https://github.com/songtianlun/awesome-prompts/blob/main/LICENSE',
+  },
+  imgedify: {
+    name: 'Awesome GPT-4o Image Prompts',
+    by: 'ImgEdify',
+    url: 'https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts',
+    license: 'MIT',
+    licenseUrl: 'https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts/blob/main/LICENSE',
+  },
+  yao: {
+    name: 'Yao Open Prompts',
+    by: 'Yao Jingang',
+    url: 'https://github.com/yaojingang/yao-open-prompts',
+    license: 'CC BY 4.0',
+    licenseUrl: 'https://github.com/yaojingang/yao-open-prompts/blob/main/LICENSE',
+  },
+  codexsubagents: {
+    name: 'Awesome Codex Subagents',
+    by: 'VoltAgent',
+    url: 'https://github.com/VoltAgent/awesome-codex-subagents',
+    license: 'MIT',
+    licenseUrl: 'https://github.com/VoltAgent/awesome-codex-subagents/blob/main/LICENSE',
+  },
+  furai: {
+    name: 'Claude Code Subagents',
+    by: '0xfurai',
+    url: 'https://github.com/0xfurai/claude-code-subagents',
+    license: 'MIT',
+    licenseUrl: 'https://github.com/0xfurai/claude-code-subagents/blob/main/LICENSE',
+  },
+  lst97: {
+    name: 'Claude Code Sub-Agents',
+    by: 'lst97',
+    url: 'https://github.com/lst97/claude-code-sub-agents',
+    license: 'MIT',
+    licenseUrl: 'https://github.com/lst97/claude-code-sub-agents/blob/main/LICENSE',
+  },
+  uiagents: {
+    name: 'Frontend UI Design Agents',
+    by: 'Mustafa Kendigüzel',
+    url: 'https://github.com/mustafakendiguzel/claude-code-ui-agents',
+    license: 'MIT',
+    licenseUrl: 'https://github.com/mustafakendiguzel/claude-code-ui-agents/blob/main/LICENSE',
+  },
+  contentdesign: {
+    name: 'Content Design Prompt Library',
+    by: 'Adedayo Agarau',
+    url: 'https://github.com/adedayoagarau/content-design-prompt-library',
+    license: 'MIT',
+    licenseUrl: 'https://github.com/adedayoagarau/content-design-prompt-library/blob/main/LICENSE',
+  },
+  aicmo: {
+    name: 'AiCMO Marketing Prompt Collection',
+    by: 'AiCMO',
+    url: 'https://github.com/AICMO/AiCMO-Marketing-Prompt-Collection',
+    license: 'Apache 2.0',
+    licenseUrl: 'https://github.com/AICMO/AiCMO-Marketing-Prompt-Collection/blob/main/LICENSE',
+  },
+  cursorrules: {
+    name: 'Awesome Cursor Rules (MDC)',
+    by: 'sanjeed5',
+    url: 'https://github.com/sanjeed5/awesome-cursor-rules-mdc',
+    license: 'CC0 1.0',
+    licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/',
+  },
   anthropic: {
     name: 'Anthropic Skills',
     by: 'Anthropic',
@@ -1027,6 +1104,17 @@ const TEXT_REPOS = {
   'repo-zsky-ai_zsky-prompt-library': ['zsky-ai/zsky-prompt-library', 'categories'],
   'repo-samuxbuilds_awesome-prompts': ['samuxbuilds/awesome-prompts', 'prompts'],
   'repo-hermes-hq_hodios-dist': ['hermes-hq/hodios-dist', 'paste'],
+  'repo-wuyoscar_GPT-Image2-Skill': ['wuyoscar/GPT-Image2-Skill', null],
+  'repo-songtianlun_awesome-prompts': ['songtianlun/awesome-prompts', null],
+  'repo-ImgEdify_Awesome-GPT4o-Image-Prompts': ['ImgEdify/Awesome-GPT4o-Image-Prompts', null],
+  'repo-yaojingang_yao-open-prompts': ['yaojingang/yao-open-prompts', 'prompts-en'],
+  'repo-VoltAgent_awesome-codex-subagents': ['VoltAgent/awesome-codex-subagents', null],
+  'repo-0xfurai_claude-code-subagents': ['0xfurai/claude-code-subagents', null],
+  'repo-lst97_claude-code-sub-agents': ['lst97/claude-code-sub-agents', null],
+  'repo-mustafakendiguzel_claude-code-ui-agents': ['mustafakendiguzel/claude-code-ui-agents', null],
+  'repo-adedayoagarau_content-design-prompt-library': ['adedayoagarau/content-design-prompt-library', null],
+  'repo-AICMO_AiCMO-Marketing-Prompt-Collection': ['AICMO/AiCMO-Marketing-Prompt-Collection', null],
+  'repo-sanjeed5_awesome-cursor-rules-mdc': ['sanjeed5/awesome-cursor-rules-mdc', 'rules-mdc'],
 };
 
 async function fetchTextRepos() {
@@ -1080,6 +1168,7 @@ const ACRONYMS = {
   cli: 'CLI', sre: 'SRE', qa: 'QA', llm: 'LLM', mcp: 'MCP', tdd: 'TDD', aws: 'AWS', gcp: 'GCP', hr: 'HR', pr: 'PR', ci: 'CI',
   cd: 'CD', json: 'JSON', yaml: 'YAML', graphql: 'GraphQL', devops: 'DevOps', mlops: 'MLOps', javascript: 'JavaScript',
   typescript: 'TypeScript', nextjs: 'Next.js', dotnet: '.NET', csharp: 'C#', cpp: 'C++', iot: 'IoT', rag: 'RAG', cto: 'CTO',
+  mongodb: 'MongoDB', postgresql: 'PostgreSQL', mysql: 'MySQL', nodejs: 'Node.js', vuejs: 'Vue.js',
   nlp: 'NLP', kpi: 'KPI', saas: 'SaaS', b2b: 'B2B', osint: 'OSINT', pdf: 'PDF', dx: 'DX', wcag: 'WCAG', k8s: 'Kubernetes',
 };
 /** "api-designer" or "analyze_bill_short" -> "API Designer", "Analyze Bill Short". */
@@ -1361,6 +1450,267 @@ async function importSamux() {
 }
 
 /** Gemini 3 prompts: same README layout as the other YouMind collections. */
+const blobUrl = (repo, rel, branch = 'main') => `https://github.com/${repo}/blob/${branch}/${rel.split('/').map(encodeURIComponent).join('/')}`;
+
+/** Codex subagents: one TOML file each, the prompt in developer_instructions. */
+async function importCodexAgents() {
+  const root = path.join(SRC, 'repo-VoltAgent_awesome-codex-subagents', 'categories');
+  const out = [];
+  for (const dir of (await readdir(root)).sort()) {
+    for (const file of (await readdir(path.join(root, dir))).filter((f) => f.endsWith('.toml')).sort()) {
+      const toml = (await readFile(path.join(root, dir, file), 'utf8')).replace(/\r\n/g, '\n');
+      const field = (k) => (toml.match(new RegExp(`^${k}\\s*=\\s*"((?:[^"\\\\]|\\\\.)*)"`, 'm')) || [])[1] || '';
+      const prompt = (toml.match(/^developer_instructions\s*=\s*"""\n?([\s\S]*?)"""/m) || [])[1]?.trim() || '';
+      if (prompt.length < 200) continue;
+      out.push(
+        textEntry({
+          title: `${humanize(field('name') || file.replace(/\.toml$/, ''))} agent (Codex)`,
+          desc: field('description'),
+          prompt,
+          type: 'agent',
+          forDevs: true,
+          model: 'ChatGPT',
+          source: 'codexsubagents',
+          sourceUrl: blobUrl('VoltAgent/awesome-codex-subagents', `categories/${dir}/${file}`),
+        }),
+      );
+    }
+  }
+  return out;
+}
+
+/** Yao Open Prompts, English edition: the prompt sits under "## Prompt", usually in one fenced block. */
+async function importYao() {
+  const root = path.join(SRC, 'repo-yaojingang_yao-open-prompts');
+  const out = [];
+  for (const rel of await walkMd(root, 'prompts-en')) {
+    if (/README\.md$/i.test(rel)) continue;
+    const md = (await readFile(path.join(root, rel), 'utf8')).replace(/\r\n/g, '\n');
+    const title = (md.match(/^title:\s*"?(.+?)"?\s*$/m) || [])[1]?.trim();
+    const at = md.search(/^## Prompt\s*$/m);
+    if (!title || at < 0) continue;
+    let prompt = md.slice(at).replace(/^## Prompt\s*\n/, '').trim();
+    // The whole prompt is wrapped in one ```markdown fence: unwrap it.
+    if (/^```/.test(prompt)) prompt = prompt.replace(/^```[^\n]*\n/, '').replace(/\n```\s*$/, '').trim();
+    const intro = ((md.match(/^## Introduction\s*\n+([^\n]+)/m) || [])[1] || '').replace(/\*\*([^*]+)\*\*:?\s*/g, '').trim();
+    out.push(
+      textEntry({
+        title,
+        desc: intro.length > 300 ? `${intro.slice(0, 297).replace(/\s+\S*$/, '')}…` : intro,
+        prompt,
+        type: /^#+ .*(Role|Task|Format)\b/m.test(prompt.slice(0, 2000)) ? 'structured' : 'text',
+        forDevs: /\/07-ai-coding\//.test(rel),
+        model: 'Any model',
+        source: 'yao',
+        author: 'Yao Jingang',
+        authorUrl: 'https://github.com/yaojingang',
+        sourceUrl: blobUrl('yaojingang/yao-open-prompts', rel),
+      }),
+    );
+  }
+  return out;
+}
+
+/** Content design prompts: "## Name v1.0", a **Purpose** line, and the prompt (after **PROMPT:** when marked). */
+async function importContentDesign() {
+  const repo = 'adedayoagarau/content-design-prompt-library';
+  const root = path.join(SRC, 'repo-adedayoagarau_content-design-prompt-library');
+  const out = [];
+  for (const rel of await walkMd(root)) {
+    if (!/^(content-design|content-architect)\/_[^/]+\/[^/]+\.md$|^agentic-context-design\/prompts\/[^/]+\.md$/.test(rel)) continue;
+    if (/README\.md$/i.test(rel)) continue;
+    const md = (await readFile(path.join(root, rel), 'utf8')).replace(/\r\n/g, '\n').trim();
+    const head = (md.match(/^#{1,2} (.+)$/m) || [])[1]?.replace(/\s+v\d+(\.\d+)*\s*$/i, '').trim() || '';
+    const name = rel.split('/').pop().replace(/\.md$/, '');
+    const title = !head || /^[a-z0-9-]+$/.test(head) ? humanize(name) : head;
+    const desc = (md.match(/^\*\*Purpose\*\*:\s*(.+)$/m) || [])[1]?.trim() || '';
+    const marked = md.split(/^\*\*PROMPT:?\*\*:?\s*$/m);
+    const prompt = (marked.length > 1 ? marked.slice(1).join('\n') : md).trim();
+    out.push(
+      textEntry({
+        title,
+        desc: desc.length > 300 ? `${desc.slice(0, 297).replace(/\s+\S*$/, '')}…` : desc,
+        prompt,
+        type: /^=== |\{\{\w+\}\}/m.test(prompt) ? 'structured' : 'text',
+        forDevs: /^agentic-context-design\//.test(rel),
+        model: 'Any model',
+        source: 'contentdesign',
+        sourceUrl: blobUrl(repo, rel),
+      }),
+    );
+  }
+  return out;
+}
+
+/** AiCMO marketing prompts: each file's "Quick Copy-Paste Version" is the prompt, its Overview the summary. */
+async function importAicmo() {
+  const root = path.join(SRC, 'repo-AICMO_AiCMO-Marketing-Prompt-Collection');
+  const out = [];
+  for (const rel of await walkMd(root)) {
+    if (!/^\d\d_[^/]+\/[^/]+\/[^/]+\.md$/.test(rel) || /README\.md$/i.test(rel)) continue;
+    const md = (await readFile(path.join(root, rel), 'utf8')).replace(/\r\n/g, '\n');
+    const section = (name) => (md.match(new RegExp(`^## ${name}\\s*\\n([\\s\\S]*?)(?=^## |(?![\\s\\S]))`, 'm')) || [])[1]?.trim() || '';
+    // Titles run long ("AI-Powered … Intelligence Engine - subtitle"): keep the name itself.
+    const title = (md.match(/^# (.+)$/m) || [])[1]
+      ?.split(' - ')[0]
+      .replace(/^AI-Powered\s+/i, '')
+      .replace(/\s+(Intelligence\s+)?(Engine|System)$/i, '')
+      .trim();
+    let prompt = section('Quick Copy-Paste Version');
+    if (/^```/.test(prompt)) prompt = prompt.replace(/^```[^\n]*\n/, '').replace(/\n```\s*$/, '').trim();
+    if (!title || prompt.length < 100) continue;
+    const desc = section('Overview').split('\n')[0];
+    out.push(
+      textEntry({
+        title,
+        desc: desc.length > 300 ? `${desc.slice(0, 297).replace(/\s+\S*$/, '')}…` : desc,
+        prompt,
+        model: 'Any model',
+        source: 'aicmo',
+        forDevs: /\b(API|SQL|tracking code|schema markup)\b/.test(title),
+        sourceUrl: blobUrl('AICMO/AiCMO-Marketing-Prompt-Collection', rel),
+      }),
+    );
+  }
+  return out;
+}
+
+/** Cursor rules: one .mdc file per library or framework, front matter then the rules. */
+async function importCursorRules() {
+  const root = path.join(SRC, 'repo-sanjeed5_awesome-cursor-rules-mdc', 'rules-mdc');
+  if (!(await exists(root))) return [];
+  const out = [];
+  for (const file of (await readdir(root)).filter((f) => f.endsWith('.mdc')).sort()) {
+    const { data, body } = frontMatter(await readFile(path.join(root, file), 'utf8'));
+    // Some generated files stop in the middle of a code example: end them before that example.
+    let prompt = body;
+    if ((prompt.match(/^```/gm) || []).length % 2) {
+      prompt = prompt.slice(0, prompt.lastIndexOf('\n```')).trim().replace(/(\n#{1,6} [^\n]*)+$/, '').trim();
+    }
+    if (prompt.length < 400) continue;
+    out.push(
+      textEntry({
+        title: `${humanize(file.replace(/\.mdc$/, ''))} Cursor rules`,
+        desc: data.description,
+        prompt,
+        type: 'agent',
+        forDevs: true,
+        model: 'Any model',
+        source: 'cursorrules',
+        sourceUrl: blobUrl('sanjeed5/awesome-cursor-rules-mdc', `rules-mdc/${file}`),
+      }),
+    );
+  }
+  return out;
+}
+
+/** wuyoscar's GPT Image gallery: "### No. N · Title", its image, metadata with the author, and a ```text prompt. */
+async function importWuyoscar() {
+  const repo = 'wuyoscar/GPT-Image2-Skill';
+  const dir = path.join(SRC, 'repo-wuyoscar_GPT-Image2-Skill', 'skills', 'gpt-image', 'references');
+  const out = [];
+  for (const file of (await readdir(dir)).filter((f) => /^gallery-.+\.md$/.test(f) && !/edit-endpoint/.test(f)).sort()) {
+    const md = (await readFile(path.join(dir, file), 'utf8')).replace(/\r\n/g, '\n');
+    const category = (md.match(/^# \S+\s+(.+)$/m) || [])[1] || '';
+    for (const part of md.split(/^(?=### No\. )/m).slice(1)) {
+      const head = part.match(/^### No\. (\d+) · (.+)$/m);
+      const image = (part.match(/^- Image: `([^`]+)`/m) || [])[1];
+      const meta = (part.match(/^- Metadata: (.+)$/m) || [])[1] || '';
+      const prompt = (part.match(/```text\n([\s\S]*?)\n```/) || [])[1]?.trim() || '';
+      if (!head || !image || !prompt) continue;
+      // Credited outside prompts and the repository's own ("Curated"); prompts with no known author are left out.
+      const who = meta.match(/Author: ([^·]+?)\s*·\s*Source: \[[^\]]*\]\(([^)]+)\)/);
+      const curated = /\bCurated\b/.test(meta);
+      if (!curated && (!who || /^unknown$/i.test(who[1].trim()))) continue;
+      const author = curated && !who ? 'Wuyoscar' : who[1].trim();
+      const link = who?.[2] || '';
+      out.push({
+        id: `wy${head[1].padStart(4, '0')}`,
+        title: head[2].trim(),
+        desc: '',
+        prompt,
+        images: [`${RAW}/${repo}/main/${image}`],
+        cats: [catFor(`${category} ${head[2]}`)],
+        model: /2\.6/.test(meta) ? 'GPT Image 2.6' : 'GPT Image 2',
+        author,
+        authorUrl: author.startsWith('@') ? xUrl(author) : author === 'Wuyoscar' ? 'https://github.com/wuyoscar' : link,
+        sourceUrl: link && /status\/|comments\//.test(link) ? link : blobUrl(repo, `skills/gpt-image/references/${file}`),
+        date: '',
+        likes: 0,
+        source: 'wuyoscar',
+      });
+    }
+  }
+  return out;
+}
+
+/** songtianlun's cases: text-to-image only (edits need the reader's own picture), with the output image. */
+async function importSongtianlun() {
+  const repo = 'songtianlun/awesome-prompts';
+  const raw = await readFile(path.join(SRC, 'repo-songtianlun_awesome-prompts', 'docs', 'data', 'cases.json'), 'utf8');
+  const { models = [], cases = [] } = JSON.parse(raw);
+  const label = Object.fromEntries(models.map((m) => [m.id, m.label?.en || m.id]));
+  return cases
+    .filter((c) => c.modality === 'text-to-image' && !c.requires_reference && c.prompt && c.prompt_language === 'en')
+    .map((c) => {
+      const img = (c.images || []).find((i) => i.role === 'output');
+      return {
+        id: `st${c.id.replace(/[^a-z0-9]/gi, '').toLowerCase()}`,
+        title: c.title?.en || titleFromPrompt(c.prompt, c.id),
+        desc: c.description?.en || '',
+        prompt: c.prompt.trim(),
+        images: img ? [`${RAW}/${repo}/main/docs${img.src}`] : [],
+        cats: [catFor(`${c.category} ${(c.tags || []).join(' ')}`)],
+        model: label[c.model] || 'Any image model',
+        author: c.source?.author || 'TianLun Song',
+        authorUrl: c.source?.author_url || '',
+        sourceUrl: c.source?.url || `https://github.com/${repo}`,
+        date: '',
+        likes: 0,
+        source: 'songtianlun',
+      };
+    });
+}
+
+/** ImgEdify's GPT-4o gallery: "### Title", then Prompt Text, Example Image and Author lines. */
+async function importImgedify() {
+  const md = (await readFile(path.join(SRC, 'repo-ImgEdify_Awesome-GPT4o-Image-Prompts', 'README.md'), 'utf8')).replace(/\r\n/g, '\n');
+  const start = md.indexOf('## Available Prompts');
+  const out = [];
+  md.slice(start)
+    .split(/^(?=### )/m)
+    .slice(1)
+    .forEach((part, i) => {
+      const title = (part.match(/^### (.+)$/m) || [])[1]?.trim();
+      const prompt = (part.match(/\*\*Prompt Text:\*\* `([\s\S]*?)`\n/) || [])[1]?.trim() || '';
+      const image = (part.match(/<img src="([^"]+)"/) || [])[1];
+      const by = part.match(/\*\*Author:\*\* \[([^\]]+)\]\(([^)]+)\)/);
+      if (!title || !prompt || !image || !by || !english(prompt) || !english(title)) return;
+      // Edits of the reader's own picture ("a candy sculpture version of this portrait") need an input image.
+      if (ATLAS_USES_INPUT.test(prompt) || /\bthis (portrait|photo|image|picture|person|character|selfie)\b/i.test(prompt)) return;
+      const link = by[2];
+      const handle = (link.match(/x\.com\/([^/]+)\/status/) || [])[1];
+      // Some entries name the prompt where the author belongs: show the X handle instead.
+      const author = by[1].toLowerCase() === title.toLowerCase() && handle ? `@${handle}` : by[1];
+      out.push({
+        id: `ie${tweetId(link) || i}`,
+        title: title[0].toUpperCase() + title.slice(1),
+        desc: '',
+        prompt,
+        images: [image],
+        cats: [catFor(`${title} ${prompt.slice(0, 200)}`)],
+        model: 'GPT-4o',
+        author,
+        authorUrl: handle ? `https://x.com/${handle}` : link,
+        sourceUrl: link,
+        date: '',
+        likes: 0,
+        source: 'imgedify',
+      });
+    });
+  return out;
+}
+
 function importYoumindGemini(md) {
   const seen = new Set();
   return importYoumind(md)
@@ -1423,6 +1773,35 @@ async function importAllTexts() {
     ...importSuperdesign(await read('superdesign.json')),
     ...(await importZsky()),
     ...(await importHodios()),
+    ...(await importCodexAgents()),
+    ...(await importAgentFiles({
+      repoDir: 'repo-0xfurai_claude-code-subagents',
+      match: /^agents\/.+\.md$/,
+      kind: 'agent',
+      model: 'Claude',
+      source: 'furai',
+      repo: '0xfurai/claude-code-subagents',
+    })),
+    ...(await importAgentFiles({
+      repoDir: 'repo-lst97_claude-code-sub-agents',
+      match: /^agents\/.+\.md$/,
+      kind: 'agent',
+      model: 'Claude',
+      source: 'lst97',
+      repo: 'lst97/claude-code-sub-agents',
+    })),
+    ...(await importAgentFiles({
+      repoDir: 'repo-mustafakendiguzel_claude-code-ui-agents',
+      match: /^prompts\/.+\.md$/,
+      kind: 'agent',
+      model: 'Claude',
+      source: 'uiagents',
+      repo: 'mustafakendiguzel/claude-code-ui-agents',
+    })),
+    ...(await importYao()),
+    ...(await importContentDesign()),
+    ...(await importAicmo()),
+    ...(await importCursorRules()),
   ];
   return { chat, added };
 }
@@ -1466,6 +1845,9 @@ let images = [
   ...(await Promise.all(YM_SKILL_CATS.map(async ([file, cat]) => importYoumindSkill(await read(`youmind-skill-${file}`), cat)))).flat(),
   ...(await importSamux()),
   ...(await atlas('image')),
+  ...(await importWuyoscar()),
+  ...(await importSongtianlun()),
+  ...(await importImgedify()),
 ];
 // Sample images that no longer load (checked by hand when the collection was added); those prompts are left out.
 const DEAD_IMAGES = new Set([
@@ -1484,13 +1866,15 @@ const seenKey = new Set();
 // YouMind's skill data repeats prompts from collections above without their post IDs: match on the text.
 const promptKey = (p) => p.replace(/\s+/g, ' ').trim().slice(0, 300).toLowerCase();
 const seenPrompt = new Set();
+// Collections that repeat prompts already listed above (under another post, or none): match those on the text too.
+const REPOSTS = new Set([...ATLAS_SOURCES, 'wuyoscar', 'songtianlun', 'imgedify']);
 images = images.filter((x) => {
   if (!x.prompt || x.prompt.length < 20 || !x.images.length || x.images.every((u) => DEAD_IMAGES.has(u) || ATLAS_DEAD.has(u))) return false;
   if (BLOCK.test(x.prompt) || BLOCK.test(x.title)) return false;
   const key = tweetId(x.sourceUrl) || x.id;
   if (seenKey.has(key)) return false;
   const pk = promptKey(x.prompt);
-  if ((x.source === 'youmindskill' || ATLAS_SOURCES.has(x.source)) && seenPrompt.has(pk)) return false;
+  if ((x.source === 'youmindskill' || REPOSTS.has(x.source)) && seenPrompt.has(pk)) return false;
   seenKey.add(key);
   seenPrompt.add(pk);
   return true;
