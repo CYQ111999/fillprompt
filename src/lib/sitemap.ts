@@ -49,6 +49,7 @@ export const SITEMAPS: Record<string, () => Entry[]> = {
       '/mcp',
       '/credits',
       '/donate',
+      '/sponsor',
       '/website-ui',
       ...paged('/templates', templates.length, TEMPLATE_PAGE),
       ...frameworks.flatMap((f) => paged(`/templates/framework/${f}`, frameworkCounts[f], TEMPLATE_PAGE)),

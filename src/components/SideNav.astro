@@ -32,6 +32,7 @@ const ICON: Record<string, string> = {
   mcp: 'M9 3v5 M15 3v5 M6 8h12v4a6 6 0 0 1-12 0z M12 18v3',
   credits: 'M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z M9 12l2 2 4-4',
   donate: 'M12 20s-8-4.6-8-10.2A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.8C20 15.4 12 20 12 20z',
+  sponsor: 'M4 20V9l8-5 8 5v11z M9 20v-6h6v6 M4 9h16',
 };
 
 type Item = { key: string; path: string; label: string; n?: number };
@@ -64,6 +65,7 @@ const groups: [string, Item[]][] = [
       { key: 'mcp', path: '/mcp', label: s.mcp },
       { key: 'credits', path: '/credits', label: s.credits },
       { key: 'donate', path: '/donate', label: s.donate },
+      { key: 'sponsor', path: '/sponsor', label: s.sponsor },
     ],
   ],
 ];
