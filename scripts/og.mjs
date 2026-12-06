@@ -1,11 +1,9 @@
 // Renders brand images from SVG: the default social share image, the touch icon,
-// the Ko-fi QR for the donate page, and the Ko-fi profile and cover images.
+// and the Ko-fi profile and cover images.
 // Run: node scripts/og.mjs
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { mkdirSync } from 'node:fs';
 import sharp from 'sharp';
-import QRCode from 'qrcode';
 
-const KOFI = 'https://ko-fi.com/mwrazzuwan';
 const INK = '#151412';
 const PAPER = '#f3f0e8';
 const MARK = '#ffd83d';
@@ -49,8 +47,4 @@ await sharp(Buffer.from(og)).png().toFile('public/og.png');
 await sharp('public/favicon.svg', { density: 400 }).resize(180, 180).png().toFile('public/apple-touch-icon.png');
 await sharp(Buffer.from(profile)).png().toFile('brand/kofi-profile.png');
 await sharp(Buffer.from(cover)).jpeg({ quality: 90 }).toFile('brand/kofi-cover.jpg');
-writeFileSync(
-  'public/donate/qr-kofi.svg',
-  await QRCode.toString(KOFI, { type: 'svg', margin: 1, errorCorrectionLevel: 'M', color: { dark: INK, light: '#ffffff' } }),
-);
-console.log('wrote og.png, apple-touch-icon.png, donate/qr-kofi.svg, brand/kofi-profile.png, brand/kofi-cover.jpg');
+console.log('wrote og.png, apple-touch-icon.png, brand/kofi-profile.png, brand/kofi-cover.jpg');
