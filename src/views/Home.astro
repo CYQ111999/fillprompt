@@ -21,6 +21,7 @@ import {
 } from '../lib/data';
 import { packs } from '../lib/packs';
 import { templates, FRAMEWORK_LABELS } from '../lib/templates';
+import { mcpServers, mcpCategoryLabel, plugins, pluginCategoryLabel, starsShort } from '../lib/tools';
 import { promptOfTheDay, todayKey } from '../lib/daily';
 import { ui, href, categoryLabels, type Lang } from '../i18n';
 import { COUNTER } from '../lib/counter';
@@ -58,6 +59,32 @@ const modelLinks = [
   ...textModels.filter((m) => m.label !== 'Any model').map((m) => ({ ...m, path: `/text-model/${m.slug}` })),
   ...imageModels.slice(0, 4).map((m) => ({ ...m, path: `/image-model/${m.slug}` })),
   ...videoModels.slice(0, 3).map((m) => ({ ...m, path: `/video-model/${m.slug}` })),
+];
+// Well-known MCP servers and plugins for the tools section; each row opens its category page.
+const FEATURED_MCP = ['cloudflare-mcp-server-cloudflare', 'supabase-mcp', 'github-github-mcp-server', 'microsoft-playwright-mcp', 'upstash-context7', 'neondatabase-mcp-server-neon'];
+const FEATURED_PLUGINS = ['cloudflare', 'supabase', 'vercel', 'stripe', 'github', 'figma'];
+const pick = <T extends { slug: string }>(list: T[], slugs: string[]) => slugs.map((s) => list.find((x) => x.slug === s)).filter(Boolean) as T[];
+const toolCards = [
+  {
+    label: 'MCP',
+    title: t.side.mcpServers,
+    count: mcpServers.length,
+    body: t.mcpTeaserDir,
+    path: '/mcp-servers',
+    cta: t.mcpTeaserDirCta,
+    items: pick(mcpServers, FEATURED_MCP).map((x) => ({ label: `${x.by}/${x.name}`, meta: `★ ${starsShort(x.stars)} · ${mcpCategoryLabel(x.categories[0])}`, cat: x.categories[0] })),
+    itemPath: (x: { cat: string }) => `/mcp-servers/category/${x.cat}`,
+  },
+  {
+    label: 'Claude Code',
+    title: t.side.plugins,
+    count: plugins.length,
+    body: t.pluginTeaser,
+    path: '/plugins',
+    cta: t.pluginTeaserCta,
+    items: pick(plugins, FEATURED_PLUGINS).map((x) => ({ label: x.name, meta: pluginCategoryLabel(x.category), cat: x.category })),
+    itemPath: (x: { cat: string }) => `/plugins/category/${x.cat}`,
+  },
 ];
 const words = t.hero.words;
 const stats: [number, string, string][] = [
@@ -283,6 +310,43 @@ const no = () => pad(++sec);
             <span class="mt-2.5 block truncate text-[15px] font-semibold">{x.name}</span>
             <span class="label mt-1 block">{FRAMEWORK_LABELS[x.framework]} / {x.license}</span>
           </a>
+        ))
+      }
+    </div>
+  </section>
+
+  {/* Tools for your AI: the MCP server and plugin directories, each with a few well-known names. */}
+  <section class="wrap pt-14">
+    <div class="sec">
+      <span class="label">{no()}</span>
+      <h2>{t.secTools}</h2>
+    </div>
+    <p class="mt-2 max-w-2xl text-muted">{t.toolsLead}</p>
+    <div class="mt-6 grid gap-6 lg:grid-cols-2">
+      {
+        toolCards.map((c) => (
+          <div class="flex flex-col border border-ink bg-surface">
+            <a href={href(lang, c.path)} class="group block border-b border-ink p-5 transition-colors hover:bg-mark/60 sm:p-6">
+              <span class="label">{c.label}</span>
+              <span class="display mt-2 block text-2xl sm:text-3xl">
+                {fmt(c.count)} {c.title}
+              </span>
+              <span class="mt-2 block leading-relaxed text-muted">{c.body}</span>
+            </a>
+            <ul class="flex-1">
+              {c.items.map((x) => (
+                <li class="border-b border-line last:border-0">
+                  <a href={href(lang, c.itemPath(x))} class="flex items-baseline justify-between gap-4 px-5 py-2.5 transition-colors hover:bg-mark/60 sm:px-6">
+                    <span class="min-w-0 truncate font-mono text-sm font-bold">{x.label}</span>
+                    <span class="shrink-0 font-mono text-[11px] uppercase tracking-[0.1em] text-muted">{x.meta}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+            <div class="border-t border-ink p-5 sm:p-6">
+              <a href={href(lang, c.path)} class="btn">{c.cta}</a>
+            </div>
+          </div>
         ))
       }
     </div>
