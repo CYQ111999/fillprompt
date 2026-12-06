@@ -1,0 +1,44 @@
+---
+// A one-line command (an install command, say) with a button that copies it.
+import { ui, type Lang } from '../i18n';
+
+interface Props {
+  lang: Lang;
+  command: string;
+}
+const { lang, command } = Astro.props;
+const b = ui[lang].box;
+---
+
+<div class="copy-cmd flex items-stretch border border-ink bg-ink font-mono text-xs text-paper">
+  <code class="min-w-0 flex-1 overflow-x-auto whitespace-nowrap px-3 py-2">{command}</code>
+  <button type="button" class="shrink-0 border-l border-paper/25 px-3 font-semibold transition-colors hover:bg-mark hover:text-ink" data-cmd={command} data-done={b.copied} data-label={b.copy}>
+    {b.copy}
+  </button>
+</div>
+
+<script>
+  // One listener for every copy button on the page.
+  document.addEventListener('click', async (e) => {
+    const btn = (e.target as HTMLElement).closest<HTMLButtonElement>('.copy-cmd button[data-cmd]');
+    if (!btn) return;
+    const text = btn.dataset.cmd || '';
+    let ok = false;
+    try {
+      await navigator.clipboard.writeText(text);
+      ok = true;
+    } catch {
+      // Some browsers refuse the Clipboard API here: fall back to a selected textarea.
+      const area = document.createElement('textarea');
+      area.value = text;
+      area.setAttribute('readonly', '');
+      area.style.cssText = 'position:fixed;opacity:0';
+      document.body.append(area);
+      area.select();
+      ok = document.execCommand('copy');
+      area.remove();
+    }
+    btn.textContent = ok ? btn.dataset.done || 'Copied' : '—';
+    setTimeout(() => (btn.textContent = btn.dataset.label || 'Copy'), 1500);
+  });
+</script>

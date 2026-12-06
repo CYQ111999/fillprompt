@@ -1,0 +1,9 @@
+---
+// The page body lives in src/views/Plugins.astro.
+import View from '../../views/Plugins.astro';
+import { pluginListPaths } from '../../lib/tools';
+
+export const getStaticPaths = ({ paginate }) => pluginListPaths(paginate);
+---
+
+<View lang="en" page={Astro.props.page} />

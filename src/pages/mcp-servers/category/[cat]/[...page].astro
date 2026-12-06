@@ -1,0 +1,9 @@
+---
+// The page body lives in src/views/McpServers.astro.
+import View from '../../../../views/McpServers.astro';
+import { mcpCategoryPaths } from '../../../../lib/tools';
+
+export const getStaticPaths = ({ paginate }) => mcpCategoryPaths(paginate);
+---
+
+<View lang="en" page={Astro.props.page} cat={Astro.params.cat} />
