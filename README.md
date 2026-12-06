@@ -232,7 +232,20 @@ If you own a prompt or image shown on the site and want it removed, see https://
 
 **Have an open-source prompt collection?** [Share it](../../issues/new?template=collection.yml): it gets credited by name on every prompt, on the Credits page and in this README, with a link back to your repository.
 
-Bug reports, fixes and suggestions for new open-source prompt collections are welcome. Start with an issue labelled [`good first issue`](https://github.com/haritel97/fillprompt/labels/good%20first%20issue) or the [roadmap](https://github.com/haritel97/fillprompt/discussions/8), and see [CONTRIBUTING.md](CONTRIBUTING.md). Everyone taking part is expected to follow the [code of conduct](CODE_OF_CONDUCT.md). To report a security problem privately, see [SECURITY.md](SECURITY.md).
+Bug reports, fixes and suggestions for new open-source prompt collections are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) and the [roadmap](https://github.com/haritel97/fillprompt/discussions/8). Everyone taking part is expected to follow the [code of conduct](CODE_OF_CONDUCT.md). To report a security problem privately, see [SECURITY.md](SECURITY.md).
+
+### Help wanted
+
+Open issues are labelled by difficulty, from a first contribution to research-sized problems. The full list is in [Help wanted](https://github.com/haritel97/fillprompt/discussions/70).
+
+| Level | What it takes | Examples |
+|---|---|---|
+| [`good first issue`](https://github.com/haritel97/fillprompt/labels/good%20first%20issue) | An afternoon; the files and checks are spelled out | topic keywords, `aria-current` on chips, tests for `modelLogoKey()` |
+| [`difficulty: medium`](https://github.com/haritel97/fillprompt/labels/difficulty%3A%20medium) | A few days, more than one part of the site | tools in site search, a `search_tools` MCP tool, refreshing every catalog weekly |
+| [`difficulty: hard`](https://github.com/haritel97/fillprompt/labels/difficulty%3A%20hard) | Performance, design choices, many files | related prompts across 9,667 pages, near-duplicate detection, Playwright tests |
+| [`difficulty: very hard`](https://github.com/haritel97/fillprompt/labels/difficulty%3A%20very%20hard) | Research first, measured results | search ranking with an evaluation set, semantic search, perceptual hashing of sample images, license change detection |
+
+Comment on an issue before you start, with a short plan for the harder ones.
 
 ### Contributors
 
