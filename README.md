@@ -193,6 +193,7 @@ The Skills page also links to community skill repositories; only their names, de
 
 - Sample images and video clips are loaded from the original collections' servers. This repository and the site store no copies of them.
 - Prompt text is unchanged. Some titles are shortened and categories regrouped.
+- AI makers' logos beside model names (OpenAI, Claude, Gemini, Nano Banana, ByteDance, Grok, MiniMax, Alibaba, HappyHorse) come from [LobeHub Icons](https://github.com/lobehub/lobe-icons) (MIT) and live in `src/assets/models/`. Each logo is a trademark of its owner and is used only to name the model.
 - A video prompt is listed only when it has both a playable clip and its prompt.
 - The import applies a keyword filter (`BLOCK` in `scripts/import.mjs`) to keep the site family-friendly. It is deliberately strict and reads prompt text only, not images.
 - Titles for the jau123 collection are derived from the first line of each prompt.

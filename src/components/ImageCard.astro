@@ -1,4 +1,5 @@
 ---
+import ModelLogo from './ModelLogo.astro';
 import { sources, type ImagePrompt } from '../lib/data';
 import { categoryLabels, href, ui, type Lang } from '../i18n';
 interface Props {
@@ -33,6 +34,6 @@ const meta = [categoryLabels[lang][p.cats[0]], p.model, srcName].filter(Boolean)
   </span>
   <span class="mt-2.5 block">
     <span class="line-clamp-2 block text-[15px] font-semibold leading-snug">{p.title}</span>
-    <span class="label mt-1 block">{meta}</span>
+    <span class="label mt-1 flex items-center gap-1"><ModelLogo model={p.model} size={12} /><span class="min-w-0 truncate">{meta}</span></span>
   </span>
 </a>

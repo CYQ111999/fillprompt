@@ -1,4 +1,5 @@
 ---
+import ModelLogo from '../components/ModelLogo.astro';
 import Base from '../layouts/Base.astro';
 import ImageCard from '../components/ImageCard.astro';
 import VideoCard from '../components/VideoCard.astro';
@@ -144,7 +145,7 @@ const stats: [number, string, string][] = [
         <span class="label">{t.daily.label}</span>
         <h2 class="display mt-2 text-3xl sm:text-4xl">{t.daily.title}</h2>
         <p class="mt-4 leading-relaxed text-muted">{excerpt(daily.desc || daily.prompt, 180)}</p>
-        <p class="mt-3 font-mono text-xs text-muted">{daily.model} · {cat[daily.cats[0]]}</p>
+        <p class="mt-3 flex items-center gap-1.5 font-mono text-xs text-muted"><ModelLogo model={daily.model} size={14} />{daily.model} · {cat[daily.cats[0]]}</p>
         <a href={href(lang, `/prompt/${daily.slug}`)} class="btn mt-6 self-start">{t.daily.cta}</a>
       </div>
     </div>

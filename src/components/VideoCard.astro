@@ -1,4 +1,5 @@
 ---
+import ModelLogo from './ModelLogo.astro';
 import { sources, type VideoPrompt } from '../lib/data';
 import { href, type Lang } from '../i18n';
 interface Props {
@@ -31,6 +32,7 @@ const badge = [v.model, srcName].filter(Boolean).join(' · ');
     }
     <span class="absolute bottom-0 left-0 flex items-center gap-1.5 bg-ink px-2 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-paper">
       <svg width="8" height="9" viewBox="0 0 8 9" aria-hidden="true"><path d="M0 0l8 4.5L0 9z" fill="#ffd83d"></path></svg>
+      <ModelLogo model={v.model} size={11} />
       {badge}
     </span>
   </span>

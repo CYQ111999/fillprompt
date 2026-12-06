@@ -1,5 +1,6 @@
 ---
 // Paginated grid of video prompts: the full list, or one AI model when `model` (a slug) is set.
+import ModelLogo from '../components/ModelLogo.astro';
 import Base from '../layouts/Base.astro';
 import VideoCard from '../components/VideoCard.astro';
 import Pagination from '../components/Pagination.astro';
@@ -66,7 +67,7 @@ const crumbs: [string, string][] = current
       {
         videoModels.map((m) => (
           <a href={href(lang, `/video-model/${m.slug}`)} class:list={['chip', m.slug === model && 'chip-on']}>
-            {m.label} <span class="n">{fmt(m.count)}</span>
+            <ModelLogo model={m.label} />{m.label} <span class="n">{fmt(m.count)}</span>
           </a>
         ))
       }

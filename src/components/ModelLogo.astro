@@ -1,0 +1,39 @@
+---
+// The maker's logo next to an AI model's name (OpenAI for ChatGPT and GPT Image, Google for Gemini and
+// Nano Banana, and so on), so people spot their model at a glance. Logos are from LobeHub Icons (MIT,
+// github.com/lobehub/lobe-icons); each mark is a trademark of its owner and only names the model here.
+// Renders nothing for "Any model" and for models without a known maker.
+import { modelLogoKey } from '../lib/model-logos';
+import openai from '../assets/models/openai.svg?raw';
+import claude from '../assets/models/claude.svg?raw';
+import gemini from '../assets/models/gemini.svg?raw';
+import nanobanana from '../assets/models/nanobanana.svg?raw';
+import bytedance from '../assets/models/bytedance.svg?raw';
+import grok from '../assets/models/grok.svg?raw';
+import hailuo from '../assets/models/hailuo.svg?raw';
+import alibaba from '../assets/models/alibaba.svg?raw';
+import happyhorse from '../assets/models/happyhorse.svg?raw';
+
+interface Props {
+  model: string;
+  /** Size in px; the default suits body text. */
+  size?: number;
+  class?: string;
+}
+const { model, size = 16, class: cls = '' } = Astro.props;
+const SVG: Record<string, string> = { openai, claude, gemini, nanobanana, bytedance, grok, hailuo, alibaba, happyhorse };
+const key = modelLogoKey(model);
+
+// Gradient ids must be unique on the page, or a copy inside a hidden menu can blank the others.
+const g = globalThis as { __modelLogoN?: number };
+const n = (g.__modelLogoN = (g.__modelLogoN || 0) + 1);
+const svg = key
+  ? SVG[key]
+      .replace(/<title>[^<]*<\/title>/, '')
+      .replace(/_R_0_/g, `m${n}`)
+      .replace(/ (height|width)="1em"| style="[^"]*"/g, '')
+      .replace('<svg ', `<svg width="${size}" height="${size}" aria-hidden="true" focusable="false" class="model-logo ${cls}" `)
+  : '';
+---
+
+{svg && <Fragment set:html={svg} />}
