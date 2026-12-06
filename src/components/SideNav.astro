@@ -4,6 +4,7 @@
 import { images, videos, texts, skills, communitySkills, textFilterCounts, webImages, webTexts, sourceStats, fmt } from '../lib/data';
 import { packs } from '../lib/packs';
 import { templates } from '../lib/templates';
+import { mcpServers, plugins } from '../lib/tools';
 import { ui, href, type Lang } from '../i18n';
 
 interface Props {
@@ -23,6 +24,8 @@ const ICON: Record<string, string> = {
   rules: 'M8 6l-5 6 5 6 M16 6l5 6-5 6 M13.5 4l-3 16',
   web: 'M3 4h18v16H3z M3 9h18 M6 6.5h.01 M8.5 6.5h.01 M7 12h10v5H7z',
   templates: 'M4 4h16v16H4z M4 9h16 M10 9v11 M13 13h4 M13 16h4',
+  mcpServers: 'M8 3v5 M16 3v5 M5 8h14v3a7 7 0 0 1-14 0z M12 18v3 M9 21h6',
+  plugins: 'M9 4h6v4h3a2 2 0 0 1 2 2v3h-2a2 2 0 0 0 0 4h2v3a2 2 0 0 1-2 2h-3v-2a2 2 0 0 0-4 0v2H6a2 2 0 0 1-2-2v-3h2a2 2 0 0 0 0-4H4v-3a2 2 0 0 1 2-2h3z',
   skills: 'M12 3l2.6 5.6L20 9.5l-4 4 1 6-5-3-5 3 1-6-4-4 5.4-.9z',
   packs: 'M4 8l8-4 8 4-8 4z M4 12l8 4 8-4 M4 16l8 4 8-4',
   sources: 'M4 5h6l2 2h8v12H4z',
@@ -42,9 +45,16 @@ const groups: [string, Item[]][] = [
       { key: 'agents', path: '/text-type/agent', label: s.agents, n: textFilterCounts.agent },
       { key: 'rules', path: '/text-type/rules', label: s.rules, n: textFilterCounts.rules },
       { key: 'web', path: '/website-ui', label: s.web, n: webImages.length + webTexts.length },
-      { key: 'templates', path: '/templates', label: s.templates, n: templates.length },
-      { key: 'skills', path: '/skills', label: s.skills, n: skills.length + communitySkills.length },
       { key: 'packs', path: '/packs', label: s.packs, n: packs.length },
+    ],
+  ],
+  [
+    s.tools,
+    [
+      { key: 'mcpServers', path: '/mcp-servers', label: s.mcpServers, n: mcpServers.length },
+      { key: 'plugins', path: '/plugins', label: s.plugins, n: plugins.length },
+      { key: 'skills', path: '/skills', label: s.skills, n: skills.length + communitySkills.length },
+      { key: 'templates', path: '/templates', label: s.templates, n: templates.length },
     ],
   ],
   [

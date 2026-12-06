@@ -1,0 +1,91 @@
+---
+// Claude Code plugins from the official marketplace: all of them or one category (`cat`), with the install command.
+import Base from '../layouts/Base.astro';
+import Pagination from '../components/Pagination.astro';
+import CopyCommand from '../components/CopyCommand.astro';
+import { fmt } from '../lib/data';
+import { plugins, pluginCategories, pluginCategoryLabel, PLUGIN_MARKETPLACE, starsShort, type Plugin } from '../lib/tools';
+import { ui, href, type Lang } from '../i18n';
+
+interface Props {
+  lang: Lang;
+  page: { data: Plugin[]; total: number; currentPage: number; lastPage: number; url: { prev?: string; next?: string } };
+  cat?: string;
+}
+const { lang, page, cat } = Astro.props;
+const t = ui[lang];
+const m = t.pluginDir;
+const label = cat ? pluginCategoryLabel(cat) : '';
+const suffix = page.currentPage > 1 ? `, ${t.page(page.currentPage)}` : '';
+const title = (cat ? m.catMetaTitle(label) : m.metaTitle) + suffix;
+const description = cat ? m.catMetaDesc(page.total, label) : m.metaDesc(plugins.length);
+const crumbs: [string, string][] = cat ? [[m.title, '/plugins'], [label, `/plugins/category/${cat}`]] : [[m.title, '/plugins']];
+---
+
+<Base lang={lang} title={title} description={description} crumbs={crumbs}>
+  <div class="wrap pt-10">
+    {
+      cat ? (
+        <p class="label">
+          <a href={href(lang, '/plugins')} class="hover:text-ink">{m.title}</a> / {m.category}
+        </p>
+      ) : (
+        <p class="label">{t.collection}</p>
+      )
+    }
+    <h1 class="display mt-2 text-4xl sm:text-6xl">{cat ? m.catTitle(label) : m.title}</h1>
+    <p class="mt-3 max-w-2xl text-muted">{cat ? m.catLead(page.total, label) : m.lead(plugins.length)}</p>
+
+    <div class="mt-5 max-w-2xl border border-ink bg-surface p-4 text-sm">
+      <p class="font-semibold">{m.howTitle}</p>
+      <p class="mt-1 text-muted">{m.how}</p>
+      <div class="mt-3"><CopyCommand lang={lang} command={`/plugin marketplace add anthropics/${PLUGIN_MARKETPLACE}`} /></div>
+    </div>
+
+    <div class="mt-6 flex flex-wrap gap-2">
+      <a href={href(lang, '/plugins')} class:list={['chip', !cat && 'chip-on']}>
+        {t.all} <span class="n">{fmt(plugins.length)}</span>
+      </a>
+      {
+        pluginCategories.map((c) => (
+          <a href={href(lang, `/plugins/category/${c.slug}`)} class:list={['chip', cat === c.slug && 'chip-on']}>
+            {c.label} <span class="n">{fmt(c.count)}</span>
+          </a>
+        ))
+      }
+    </div>
+
+    <ul class="mt-8 grid border-t border-ink md:grid-cols-2 md:gap-x-10">
+      {
+        page.data.map((p) => (
+          <li class="flex flex-col gap-2 border-b border-line px-1 py-5">
+            <div class="flex items-baseline justify-between gap-3">
+              <h2 class="min-w-0 truncate font-mono text-[15px] font-bold">
+                <a href={p.url} target="_blank" rel="noopener noreferrer nofollow" class="hover:underline">{p.name}</a>
+              </h2>
+              {p.stars > 0 && <span class="shrink-0 font-mono text-xs text-muted" title={m.starsTitle(p.stars)}>★ {starsShort(p.stars)}</span>}
+            </div>
+            <p class="label">
+              {m.by(p.by)} /{' '}
+              <a href={href(lang, `/plugins/category/${p.category}`)} class="text-ink hover:underline">{pluginCategoryLabel(p.category)}</a>
+              {p.license && ` / ${p.license}`}
+            </p>
+            <p class="line-clamp-3 text-sm text-muted">{p.desc}</p>
+            <CopyCommand lang={lang} command={p.install} />
+            <p class="flex gap-4 text-sm">
+              <a href={p.url} target="_blank" rel="noopener noreferrer nofollow" class="link">{m.source}</a>
+              {p.homepage && p.homepage !== p.url && <a href={p.homepage} target="_blank" rel="noopener noreferrer nofollow" class="link">{m.homepage}</a>}
+            </p>
+          </li>
+        ))
+      }
+    </ul>
+
+    <Pagination page={page} lang={lang} />
+
+    <p class="mt-10 border-t border-ink pt-4 text-sm text-muted">
+      {m.note}{' '}
+      <a href="https://github.com/anthropics/claude-plugins-official" target="_blank" rel="noopener noreferrer" class="link">anthropics/claude-plugins-official</a> (Apache-2.0).
+    </p>
+  </div>
+</Base>
