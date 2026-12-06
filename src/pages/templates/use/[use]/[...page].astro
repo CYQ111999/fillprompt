@@ -1,0 +1,9 @@
+---
+// Templates for one use, such as a blog or a portfolio. The page body lives in src/views/Templates.astro.
+import View from '../../../../views/Templates.astro';
+import { templateUsePaths } from '../../../../lib/templates';
+
+export const getStaticPaths = ({ paginate }) => templateUsePaths(paginate);
+---
+
+<View lang="en" page={Astro.props.page} use={Astro.params.use} />

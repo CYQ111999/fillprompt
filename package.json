@@ -18,6 +18,7 @@
     "preview": "astro preview",
     "import": "node scripts/import.mjs",
     "import:fresh": "node scripts/import.mjs --fetch",
+    "templates": "node scripts/templates.mjs",
     "mcp:catalog": "node scripts/mcp-catalog.mjs",
     "mcp:verify": "node scripts/mcp-catalog-verify.mjs",
     "mcp:smoke": "node scripts/mcp-smoke.mjs",

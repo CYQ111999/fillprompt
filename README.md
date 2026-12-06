@@ -25,6 +25,7 @@ Pick one, fill in the blanks, paste it into ChatGPT, Gemini, Claude or your vide
 | Image prompts | 6,006 | Nano Banana, Nano Banana Pro, GPT Image, GPT Image 1.5, GPT Image 2, GPT Image 2.5, Seedream 4.5, Seedream 5.0 Pro and any image model |
 | Video prompts | 1,851 | Seedance, Seedance 2.0 and 2.5, Wan 3.0, HappyHorse, Gemini Omni, MiniMax Hailuo 3, Grok Imagine |
 | Text prompts | 9,667 | ChatGPT, Claude, Gemini, any model (roles, system prompts, agents) |
+| Website templates | 1,271 | Hugo, Jekyll, Astro, Next.js, Gatsby, HTML and more (links to their own repositories) |
 | Agent skills | 67 | Claude Code and other agents (links to their own repositories) |
 
 - **Sample results.** Image and video prompts show the output they produced, loaded from the original collection.
@@ -93,6 +94,7 @@ The site runs at http://localhost:4321. The prompt data is already in `src/data/
 | `npm run preview` | Serve the built site locally |
 | `npm run import` | Rebuild `src/data/*.json` from the files cached in `sources/` |
 | `npm run import:fresh` | Download every source again, then import |
+| `npm run templates` | Rebuild `src/data/templates.json` (website templates) from Hugo Themes, Start Bootstrap, HTML5 UP and GitHub topics; needs a GitHub token (`GITHUB_TOKEN` or `gh auth login`) |
 | `npm run mcp:catalog` | Rebuild the gzipped MCP search/full catalogs |
 | `npm run media:check` | HEAD-check a sample of image and video preview URLs |
 | `npm run brand` | Regenerate the share image, touch icon and donation QR |
@@ -184,6 +186,8 @@ Defined in `scripts/import.mjs` (`SOURCES`) and listed on the site's Credits pag
 | [anthropics/skills](https://github.com/anthropics/skills) | per skill | links only |
 
 The Skills page also links to community skill repositories; only their names, descriptions and licenses are shown.
+
+**Website templates.** The Templates page lists open-source templates and themes as link cards (name, license, stars, screenshot, demo and code links), gathered by `npm run templates` from the [Hugo theme directory](https://themes.gohugo.io/) (`theme.toml` and the theme's own screenshot), [Start Bootstrap](https://startbootstrap.com/) (MIT), [HTML5 UP](https://html5up.net/) (CC BY 3.0, credit @ajlkn) and GitHub topics such as `website-template`, `astro-theme`, `jekyll-theme`, `nextjs-template` and `admin-dashboard-template`. A GitHub repository is listed only when it has an open-source license, at least 20 stars, an English description and a screenshot, and is not archived, a fork, or someone's own site. Screenshots load from each template's own repository or site.
 
 ### How content is handled
 

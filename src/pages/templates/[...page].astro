@@ -1,0 +1,9 @@
+---
+// Open-source website templates. The page body lives in src/views/Templates.astro.
+import View from '../../views/Templates.astro';
+import { templateListPaths } from '../../lib/templates';
+
+export const getStaticPaths = ({ paginate }) => templateListPaths(paginate);
+---
+
+<View lang="en" page={Astro.props.page} />
