@@ -497,6 +497,8 @@ const en = {
     },
     openSource: 'The server is open source, in the',
     openSourceLink: 'fillprompt repository',
+    listedOn: 'Listed on',
+    registry: 'the official MCP Registry',
     credit: 'Every prompt comes from an open-source collection and is returned with its author and license, so your assistant can credit them.',
     installCursor: 'Add to Cursor',
     installVscode: 'Install in VS Code',
