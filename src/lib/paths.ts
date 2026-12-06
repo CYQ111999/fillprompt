@@ -10,6 +10,8 @@ import {
   TEXT_FILTERS,
   inTextFilter,
   textFilterCounts,
+  textTopics,
+  textTopicOf,
   sourceStats,
   itemsForSource,
 } from './data';
@@ -68,6 +70,14 @@ export const textTypePaths = (paginate: any) =>
     paginate(
       texts.filter((t) => inTextFilter(t, f)),
       { params: { type: f }, pageSize: TEXT_PAGE },
+    ),
+  );
+
+export const textTopicPaths = (paginate: any) =>
+  textTopics.flatMap((x) =>
+    paginate(
+      texts.filter((t) => textTopicOf(t) === x.slug),
+      { params: { topic: x.slug }, pageSize: TEXT_PAGE },
     ),
   );
 

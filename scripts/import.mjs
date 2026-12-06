@@ -362,6 +362,13 @@ export const SOURCES = {
     license: 'MIT',
     licenseUrl: 'https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts/blob/main/LICENSE',
   },
+  vigocookbook: {
+    name: 'AI Visual Prompt Cookbook',
+    by: 'VigoZhao (@VigoCreativeAI)',
+    url: 'https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook',
+    license: 'CC BY 4.0',
+    licenseUrl: 'https://creativecommons.org/licenses/by/4.0/',
+  },
   yao: {
     name: 'Yao Open Prompts',
     by: 'Yao Jingang',
@@ -438,6 +445,7 @@ export const CATEGORIES = [
   'infographic-ui',
   'illustration-3d',
   'comic-anime',
+  'editorial',
   'creative',
 ];
 
@@ -447,6 +455,7 @@ const CAT_RULES = [
   [/product|brand|e-?commerce|fashion/i, 'product-brand'],
   [/poster|flyer/i, 'poster'],
   [/social|youtube|thumbnail/i, 'social-media'],
+  [/editorial|magazine|zine|collage/i, 'editorial'],
   [/infographic|ui|app|web|diagram|education|knowledge|workplace|productivity|typography/i, 'infographic-ui'],
   [/comic|storyboard|anime|manga/i, 'comic-anime'],
   [/photo|cinematic|realis/i, 'photography'],
@@ -1115,6 +1124,8 @@ const TEXT_REPOS = {
   'repo-adedayoagarau_content-design-prompt-library': ['adedayoagarau/content-design-prompt-library', null],
   'repo-AICMO_AiCMO-Marketing-Prompt-Collection': ['AICMO/AiCMO-Marketing-Prompt-Collection', null],
   'repo-sanjeed5_awesome-cursor-rules-mdc': ['sanjeed5/awesome-cursor-rules-mdc', 'rules-mdc'],
+  // Over 1 GB with its sample pictures: only the prompts and style files are checked out.
+  'repo-VigoZhao_AI-Visual-Prompt-Cookbook': ['VigoZhao/AI-Visual-Prompt-Cookbook', ['/docs/copy-prompts/', '/styles/*/style.json']],
 };
 
 async function fetchTextRepos() {
@@ -1131,7 +1142,9 @@ async function fetchTextRepos() {
     const url = `https://github.com/${repo}.git`;
     if (sparse) {
       execFileSync('git', ['clone', '--depth', '1', '-q', '--filter=blob:none', '--sparse', url, dest]);
-      execFileSync('git', ['-C', dest, 'sparse-checkout', 'set', sparse]);
+      // A list is a set of file patterns; a single string is one folder.
+      const args = Array.isArray(sparse) ? ['--no-cone', ...sparse] : [sparse];
+      execFileSync('git', ['-C', dest, 'sparse-checkout', 'set', ...args]);
     } else {
       execFileSync('git', ['clone', '--depth', '1', '-q', url, dest]);
     }
@@ -1711,6 +1724,69 @@ async function importImgedify() {
   return out;
 }
 
+// The cookbook's own style groups, mapped to the site's image categories.
+const VIGO_CATS = {
+  'Type Posters': 'poster',
+  'Travel + City': 'poster',
+  'Product + Campaign': 'product-brand',
+  'Editorial + Minimal': 'editorial',
+  'Zine + Collage': 'editorial',
+  'Photo + Doodle': 'photography',
+};
+
+/** Short stable id from a slug (the cookbook has no numeric ids). */
+const hashId = (s) => {
+  let h = 5381;
+  for (const c of s) h = ((h * 33) ^ c.charCodeAt(0)) >>> 0;
+  return h.toString(36).padStart(6, '0');
+};
+
+// One ready-to-copy prompt per visual style, with a sample made from that prompt's default case.
+async function importVigoCookbook() {
+  const repo = 'VigoZhao/AI-Visual-Prompt-Cookbook';
+  const dir = path.join(SRC, 'repo-VigoZhao_AI-Visual-Prompt-Cookbook');
+  // Pictures are not checked out: list them from the git tree.
+  const files = new Set(
+    execFileSync('git', ['-C', dir, 'ls-tree', '-r', '--name-only', 'HEAD', 'assets/samples', 'styles'], {
+      encoding: 'utf8',
+      maxBuffer: 64 << 20,
+    }).split('\n'),
+  );
+  const out = [];
+  for (const file of (await readdir(path.join(dir, 'docs', 'copy-prompts'))).sort()) {
+    if (!file.endsWith('.md')) continue;
+    const slug = file.slice(0, -3);
+    const md = (await readFile(path.join(dir, 'docs', 'copy-prompts', file), 'utf8')).replace(/\r\n/g, '\n');
+    const prompt = (md.match(/## Copy Prompt[\s\S]*?```text\n([\s\S]*?)\n```/) || [])[1]?.trim();
+    let style;
+    try {
+      style = JSON.parse(await readFile(path.join(dir, 'styles', slug, 'style.json'), 'utf8'));
+    } catch {
+      continue;
+    }
+    const sample = `assets/samples/${slug}/01-16x9.webp`;
+    const preview = `styles/${slug}/preview-16x9.jpg`;
+    const image = files.has(sample) ? sample : files.has(preview) ? preview : '';
+    if (!prompt || !image || !style.style_name) continue;
+    out.push({
+      id: `vg${hashId(slug)}`,
+      title: style.style_name,
+      desc: style.style_summary || '',
+      prompt,
+      images: [`${RAW}/${repo}/main/${image}`],
+      cats: [VIGO_CATS[style.category] || catFor(`${style.category} ${style.style_name}`)],
+      model: 'GPT Image 2',
+      author: '@VigoCreativeAI',
+      authorUrl: 'https://x.com/VigoCreativeAI',
+      sourceUrl: `https://github.com/${repo}/blob/main/docs/copy-prompts/${file}`,
+      date: '',
+      likes: 0,
+      source: 'vigocookbook',
+    });
+  }
+  return out;
+}
+
 function importYoumindGemini(md) {
   const seen = new Set();
   return importYoumind(md)
@@ -1848,6 +1924,7 @@ let images = [
   ...(await importWuyoscar()),
   ...(await importSongtianlun()),
   ...(await importImgedify()),
+  ...(await importVigoCookbook()),
 ];
 // Sample images that no longer load (checked by hand when the collection was added); those prompts are left out.
 const DEAD_IMAGES = new Set([

@@ -266,6 +266,13 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts/blob/main/LICENSE"
     },
+    "vigocookbook": {
+      "name": "AI Visual Prompt Cookbook",
+      "by": "VigoZhao (@VigoCreativeAI)",
+      "url": "https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
     "yao": {
       "name": "Yao Open Prompts",
       "by": "Yao Jingang",
@@ -340,6 +347,7 @@
     "infographic-ui",
     "illustration-3d",
     "comic-anime",
+    "editorial",
     "creative"
   ]
 }

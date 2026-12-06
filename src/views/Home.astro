@@ -18,6 +18,7 @@ import {
   textModels,
   imageModels,
   videoModels,
+  textTopics,
 } from '../lib/data';
 import { packs } from '../lib/packs';
 import { templates, FRAMEWORK_LABELS } from '../lib/templates';
@@ -386,6 +387,18 @@ const no = () => pad(++sec);
             ))
           }
         </div>
+      </div>
+    </div>
+    <div class="mt-8">
+      <p class="label">{t.secTopics}</p>
+      <div class="mt-2 flex flex-wrap gap-2">
+        {
+          textTopics.map((x) => (
+            <a href={href(lang, `/text-topic/${x.slug}`)} class="chip">
+              {x.label} <span class="n">{fmt(x.count)}</span>
+            </a>
+          ))
+        }
       </div>
     </div>
   </section>

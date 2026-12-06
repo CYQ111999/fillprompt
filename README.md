@@ -22,9 +22,9 @@ Pick one, fill in the blanks, paste it into ChatGPT, Gemini, Claude or your vide
 
 | | Count | Written for |
 |---|---:|---|
-| Image prompts | 6,006 | Nano Banana, Nano Banana Pro, GPT Image, GPT Image 1.5, GPT Image 2, GPT Image 2.5, Seedream 4.5, Seedream 5.0 Pro and any image model |
+| Image prompts | 6,306 | Nano Banana, Nano Banana Pro, GPT Image, GPT Image 1.5, GPT Image 2, GPT Image 2.5, Seedream 4.5, Seedream 5.0 Pro and any image model |
 | Video prompts | 1,851 | Seedance, Seedance 2.0 and 2.5, Wan 3.0, HappyHorse, Gemini Omni, MiniMax Hailuo 3, Grok Imagine |
-| Text prompts | 9,667 | ChatGPT, Claude, Gemini, any model (roles, system prompts, agents) |
+| Text prompts | 9,667 | ChatGPT, Claude, Gemini, any model (roles, system prompts, agents), sorted into 11 topics such as coding, marketing, writing and career |
 | Website templates | 1,271 | Hugo, Jekyll, Astro, Next.js, Gatsby, HTML and more (links to their own repositories) |
 | MCP servers | 1,044 | Claude, Cursor, ChatGPT and other MCP clients, in 49 categories (links to their own repositories) |
 | Claude Code plugins | 315 | Claude Code, from the official marketplace, with install commands |
@@ -178,6 +178,7 @@ Defined in `scripts/import.mjs` (`SOURCES`) and listed on the site's Credits pag
 | [wuyoscar/GPT-Image2-Skill](https://github.com/wuyoscar/GPT-Image2-Skill) | MIT | image prompts (GPT Image 2 and 2.6, credited prompts only) |
 | [songtianlun/awesome-prompts](https://github.com/songtianlun/awesome-prompts) | MIT | image prompts (Nano Banana, GPT Image 2, text to image only) |
 | [ImgEdify/Awesome-GPT4o-Image-Prompts](https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts) | MIT | image prompts (GPT-4o) |
+| [VigoZhao/AI-Visual-Prompt-Cookbook](https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook) | CC BY 4.0 (prompt content), by [@VigoCreativeAI](https://x.com/VigoCreativeAI) | image prompts (GPT Image 2), one per visual style; sample pictures are linked, not copied |
 | [yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts) | CC BY 4.0 | text prompts (any model, English edition) |
 | [VoltAgent/awesome-codex-subagents](https://github.com/VoltAgent/awesome-codex-subagents) | MIT | agent prompts (Codex) |
 | [0xfurai/claude-code-subagents](https://github.com/0xfurai/claude-code-subagents) | MIT | agent prompts (Claude) |

@@ -23,6 +23,7 @@ export const categoryLabels: Record<Lang, Record<string, string>> = {
     'infographic-ui': 'Infographics & UI',
     'illustration-3d': 'Illustration & 3D',
     'comic-anime': 'Comics & Anime',
+    editorial: 'Editorial & Magazine',
     creative: 'Creative Experiments',
   },
 };
@@ -115,6 +116,7 @@ const en = {
     models: 'Start with your AI',
   },
   secCategories: 'Browse by category',
+  secTopics: 'Text prompts by topic',
   secPopular: 'Most liked',
   secBrowse: 'Browse the library',
   secTools: 'Tools for your AI assistant',
@@ -292,6 +294,11 @@ const en = {
     } as Record<string, [string, (c: number) => string]>,
     typeLead: (c: number, label: string) => `${n(c)} prompts in ${label}.`,
     crumbType: 'type',
+    byTopic: 'Topic',
+    crumbTopic: 'topic',
+    topicMetaTitle: (label: string) => `${label} AI prompts for ChatGPT, Claude and Gemini`,
+    topicMetaDesc: (c: number, label: string) => `${n(c)} free ${label.toLowerCase()} prompts for ChatGPT, Claude, Gemini and other AI models, ready to copy.`,
+    topicLead: (c: number, label: string) => (label === 'Other' ? `${n(c)} prompts on other subjects.` : `${n(c)} prompts on ${label.toLowerCase()}.`),
   },
 
   web: {

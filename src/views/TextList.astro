@@ -1,10 +1,10 @@
 ---
-// Paginated list of text prompts: all of them, one AI model (`model`, a slug) or one type (`type`).
+// Paginated list of text prompts: all of them, one AI model (`model`, a slug), one type (`type`) or one topic (`topic`).
 import ModelLogo from '../components/ModelLogo.astro';
 import Base from '../layouts/Base.astro';
 import Pagination from '../components/Pagination.astro';
 import QuickFilter from '../components/QuickFilter.astro';
-import { texts, textModels, excerpt, pad, fmt, TEXT_FILTERS, textFilterCounts } from '../lib/data';
+import { texts, textModels, textTopics, excerpt, pad, fmt, TEXT_FILTERS, textFilterCounts } from '../lib/data';
 import { TEXT_PAGE } from '../lib/paths';
 import { ui, href, type Lang } from '../i18n';
 import { itemList } from '../lib/seo';
@@ -14,25 +14,31 @@ interface Props {
   page: any;
   type?: string;
   model?: string;
+  topic?: string;
 }
-const { lang, page, type, model } = Astro.props;
+const { lang, page, type, model, topic } = Astro.props;
 const t = ui[lang];
 const tt = t.text;
 const typeLabel = (f: string) => (f === 'developer' ? tt.forDevs : (tt.types[f] ?? f));
 const current = textModels.find((m) => m.slug === model);
-const label = current ? current.label : type ? typeLabel(type) : '';
+const curTopic = textTopics.find((x) => x.slug === topic);
+const label = current ? current.label : curTopic ? curTopic.label : type ? typeLabel(type) : '';
 const suffix = page.currentPage > 1 ? `, ${t.page(page.currentPage)}` : '';
 const typeMeta = type ? tt.typeMeta[type] : undefined;
-const title = (current ? tt.modelMetaTitle(current.label) : type ? (typeMeta?.[0] ?? tt.typeMetaTitle(label)) : tt.metaTitle) + suffix;
+const title = (current ? tt.modelMetaTitle(current.label) : curTopic ? tt.topicMetaTitle(curTopic.label) : type ? (typeMeta?.[0] ?? tt.typeMetaTitle(label)) : tt.metaTitle) + suffix;
 const description = current
   ? tt.modelMetaDesc(current.count, current.label)
-  : typeMeta
+  : curTopic
+    ? tt.topicMetaDesc(curTopic.count, curTopic.label)
+    : typeMeta
     ? typeMeta[1](page.total)
     : tt.metaDesc(texts.length);
-const lead = current ? tt.modelLead(current.count, current.label) : type ? tt.typeLead(page.total, label) : tt.lead(texts.length);
+const lead = current ? tt.modelLead(current.count, current.label) : curTopic ? tt.topicLead(curTopic.count, curTopic.label) : type ? tt.typeLead(page.total, label) : tt.lead(texts.length);
 const crumbs: [string, string][] = current
   ? [[tt.title, '/text'], [label, `/text-model/${current.slug}`]]
-  : type
+  : curTopic
+    ? [[tt.title, '/text'], [label, `/text-topic/${curTopic.slug}`]]
+    : type
     ? [[tt.title, '/text'], [label, `/text-type/${type}`]]
     : [[tt.title, '/text']];
 ---
@@ -42,7 +48,7 @@ const crumbs: [string, string][] = current
     {
       label ? (
         <p class="label">
-          <a href={href(lang, '/text')} class="hover:text-ink">{tt.title}</a> / {current ? tt.crumbModel : tt.crumbType}
+          <a href={href(lang, '/text')} class="hover:text-ink">{tt.title}</a> / {current ? tt.crumbModel : curTopic ? tt.crumbTopic : tt.crumbType}
         </p>
       ) : (
         <p class="label">{t.collection}</p>
@@ -74,6 +80,18 @@ const crumbs: [string, string][] = current
             TEXT_FILTERS.filter((f) => textFilterCounts[f]).map((f) => (
               <a href={href(lang, `/text-type/${f}`)} class:list={['chip', f === type && 'chip-on']}>
                 {typeLabel(f)} <span class="n">{fmt(textFilterCounts[f])}</span>
+              </a>
+            ))
+          }
+        </div>
+      </div>
+      <div class="lg:col-span-2">
+        <p class="label">{tt.byTopic}</p>
+        <div class="mt-2 flex flex-wrap gap-2">
+          {
+            textTopics.map((x) => (
+              <a href={href(lang, `/text-topic/${x.slug}`)} class:list={['chip', x.slug === topic && 'chip-on']}>
+                {x.label} <span class="n">{fmt(x.count)}</span>
               </a>
             ))
           }
