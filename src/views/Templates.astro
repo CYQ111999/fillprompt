@@ -1,0 +1,143 @@
+---
+// Open-source website templates: all of them, one framework (`fw`) or one use (`use`), as cards that link out.
+import Base from '../layouts/Base.astro';
+import Pagination from '../components/Pagination.astro';
+import { fmt } from '../lib/data';
+import {
+  templates,
+  frameworks,
+  uses,
+  frameworkCounts,
+  useCounts,
+  FRAMEWORK_LABELS,
+  USE_LABELS,
+  TEMPLATE_SOURCES,
+  licenseLabel,
+  type Template,
+} from '../lib/templates';
+import { ui, href, type Lang } from '../i18n';
+
+interface Props {
+  lang: Lang;
+  page: { data: Template[]; total: number; currentPage: number; lastPage: number; url: { prev?: string; next?: string } };
+  fw?: string;
+  use?: string;
+}
+const { lang, page, fw, use } = Astro.props;
+const t = ui[lang];
+const m = t.templates;
+const label = fw ? FRAMEWORK_LABELS[fw] : use ? USE_LABELS[use] : '';
+const suffix = page.currentPage > 1 ? `, ${t.page(page.currentPage)}` : '';
+const title = (fw ? m.fwMetaTitle(label) : use ? m.useMetaTitle(label) : m.metaTitle) + suffix;
+const description = fw ? m.fwMetaDesc(page.total, label) : use ? m.useMetaDesc(page.total, label) : m.metaDesc(templates.length);
+const lead = fw ? m.fwLead(page.total, label) : use ? m.useLead(page.total, label) : m.lead(templates.length);
+const base = fw ? `/templates/framework/${fw}` : use ? `/templates/use/${use}` : '/templates';
+const crumbs: [string, string][] = label ? [[m.title, '/templates'], [label, base]] : [[m.title, '/templates']];
+const stars = (n: number) => (n >= 1000 ? `${(n / 1000).toFixed(n >= 10000 ? 0 : 1)}k` : String(n));
+---
+
+<Base lang={lang} title={title} description={description} crumbs={crumbs}>
+  <div class="wrap pt-10">
+    {
+      label ? (
+        <p class="label">
+          <a href={href(lang, '/templates')} class="hover:text-ink">{m.title}</a> / {fw ? m.byFramework : m.byUse}
+        </p>
+      ) : (
+        <p class="label">{t.collection}</p>
+      )
+    }
+    <h1 class="display mt-2 text-4xl sm:text-6xl">{label ? m.labelTitle(label) : m.title}</h1>
+    <p class="mt-3 max-w-2xl text-muted">{lead}</p>
+
+    <div class="mt-6 grid gap-x-10 gap-y-4 lg:grid-cols-2">
+      <div>
+        <p class="label">{m.byFramework}</p>
+        <div class="mt-2 flex flex-wrap gap-2">
+          <a href={href(lang, '/templates')} class:list={['chip', !label && 'chip-on']}>
+            {t.all} <span class="n">{fmt(templates.length)}</span>
+          </a>
+          {
+            frameworks.map((k) => (
+              <a href={href(lang, `/templates/framework/${k}`)} class:list={['chip', fw === k && 'chip-on']}>
+                {FRAMEWORK_LABELS[k]} <span class="n">{fmt(frameworkCounts[k])}</span>
+              </a>
+            ))
+          }
+        </div>
+      </div>
+      <div>
+        <p class="label">{m.byUse}</p>
+        <div class="mt-2 flex flex-wrap gap-2">
+          {
+            uses.map((k) => (
+              <a href={href(lang, `/templates/use/${k}`)} class:list={['chip', use === k && 'chip-on']}>
+                {USE_LABELS[k]} <span class="n">{fmt(useCounts[k])}</span>
+              </a>
+            ))
+          }
+        </div>
+      </div>
+    </div>
+
+    <ul class="mt-8 grid gap-x-6 gap-y-10 border-t border-ink pt-8 sm:grid-cols-2 xl:grid-cols-3">
+      {
+        page.data.map((x, i) => (
+          <li class="flex flex-col">
+            <a href={x.demo || x.url} target="_blank" rel="noopener noreferrer nofollow" class="tile-img block aspect-[16/10] overflow-hidden border border-ink bg-line/40">
+              <img
+                src={x.image}
+                alt={m.shotAlt(x.name)}
+                loading={i < 3 ? 'eager' : 'lazy'}
+                decoding="async"
+                referrerpolicy="no-referrer"
+                class="size-full object-cover object-top"
+                onerror="this.removeAttribute('src')"
+              />
+            </a>
+            <div class="mt-3 flex items-baseline justify-between gap-3">
+              <h2 class="min-w-0 truncate text-[17px] font-semibold leading-snug">{x.name}</h2>
+              {x.stars > 0 && (
+                <span class="shrink-0 font-mono text-xs text-muted" title={m.starsTitle(x.stars)}>
+                  ★ {stars(x.stars)}
+                </span>
+              )}
+            </div>
+            <p class="label mt-1">
+              {m.by(x.by)} / <span class="text-ink">{FRAMEWORK_LABELS[x.framework]}</span> / {licenseLabel(x.license)}
+            </p>
+            {x.desc && <p class="mt-2 line-clamp-2 text-sm text-muted">{x.desc}</p>}
+            <p class="mt-2 flex flex-wrap gap-1.5">
+              {x.uses.map((u) => (
+                <a href={href(lang, `/templates/use/${u}`)} class="font-mono text-[11px] uppercase tracking-wide text-muted hover:text-ink">
+                  #{USE_LABELS[u]}
+                </a>
+              ))}
+            </p>
+            <div class="mt-auto flex gap-2 pt-4">
+              {x.demo && (
+                <a href={x.demo} target="_blank" rel="noopener noreferrer nofollow" class="btn flex-1 justify-center">
+                  {m.demo}
+                </a>
+              )}
+              <a href={x.url} target="_blank" rel="noopener noreferrer nofollow" class="btn-line flex-1 justify-center">
+                {x.source === 'html5up' ? m.download : m.source}
+              </a>
+            </div>
+          </li>
+        ))
+      }
+    </ul>
+
+    <Pagination page={page} lang={lang} />
+
+    <p class="mt-10 border-t border-ink pt-4 text-sm text-muted">
+      {m.note}{' '}
+      {Object.values(TEMPLATE_SOURCES).map((s, i, a) => (
+        <>
+          <a href={s.url} target="_blank" rel="noopener noreferrer" class="link">{s.name}</a>{i < a.length - 1 ? ', ' : '.'}
+        </>
+      ))}
+    </p>
+  </div>
+</Base>

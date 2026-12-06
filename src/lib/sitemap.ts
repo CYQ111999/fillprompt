@@ -13,6 +13,7 @@ import {
   sourceStats,
 } from './data';
 import { packs } from './packs';
+import { templates, frameworks, uses, frameworkCounts, useCounts, TEMPLATE_PAGE } from './templates';
 import { IMAGE_PAGE, TEXT_PAGE, VIDEO_PAGE, SOURCE_PAGE } from './paths';
 import { url } from './seo';
 
@@ -46,6 +47,9 @@ export const SITEMAPS: Record<string, () => Entry[]> = {
       '/credits',
       '/donate',
       '/website-ui',
+      ...paged('/templates', templates.length, TEMPLATE_PAGE),
+      ...frameworks.flatMap((f) => paged(`/templates/framework/${f}`, frameworkCounts[f], TEMPLATE_PAGE)),
+      ...uses.flatMap((u) => paged(`/templates/use/${u}`, useCounts[u], TEMPLATE_PAGE)),
     ].map((p) => [p, '']),
   'image-prompts': () => images.map((p) => [`/prompt/${p.slug}`, day(p.date)]),
   'video-prompts': () => videos.map((v) => [`/video/${v.slug}`, day(v.date)]),

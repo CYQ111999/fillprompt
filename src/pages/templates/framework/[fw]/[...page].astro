@@ -1,0 +1,9 @@
+---
+// Templates built with one framework. The page body lives in src/views/Templates.astro.
+import View from '../../../../views/Templates.astro';
+import { templateFrameworkPaths } from '../../../../lib/templates';
+
+export const getStaticPaths = ({ paginate }) => templateFrameworkPaths(paginate);
+---
+
+<View lang="en" page={Astro.props.page} fw={Astro.params.fw} />
