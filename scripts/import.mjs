@@ -1593,7 +1593,7 @@ async function importCursorRules() {
         title: `${humanize(file.replace(/\.mdc$/, ''))} Cursor rules`,
         desc: data.description,
         prompt,
-        type: 'agent',
+        type: 'rules',
         forDevs: true,
         model: 'Any model',
         source: 'cursorrules',

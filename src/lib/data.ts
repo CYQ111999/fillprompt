@@ -42,7 +42,7 @@ export interface TextPrompt {
   slug: string;
   title: string;
   prompt: string;
-  type: string; // 'text' | 'structured' | 'image' | 'agent'
+  type: string; // 'text' | 'structured' | 'image' | 'agent' | 'rules'
   forDevs: boolean;
   /** One-line summary, when the source gives one. */
   desc: string;
@@ -113,7 +113,7 @@ export const textModels = ['ChatGPT', 'Claude', 'Gemini', 'Any model']
   .filter((m) => m.count);
 
 /** Text prompt filters: the three prompt types, plus prompts flagged for developers. */
-export const TEXT_FILTERS = ['text', 'structured', 'image', 'agent', 'developer'] as const;
+export const TEXT_FILTERS = ['text', 'structured', 'image', 'agent', 'rules', 'developer'] as const;
 export const inTextFilter = (t: TextPrompt, f: string) => (f === 'developer' ? t.forDevs : t.type === f);
 export const textFilterCounts: Record<string, number> = Object.fromEntries(
   TEXT_FILTERS.map((f) => [f, texts.filter((t) => inTextFilter(t, f)).length]),
@@ -245,3 +245,12 @@ export const itemsForSource = (key: string): SourceItem[] => [
       likes: 0,
     })),
 ];
+
+/** Website and UI design: image prompts for screens and mockups, and text prompts that build or design sites and apps. */
+const WEB_UI = /\b(websites?|landing pages?|web ?pages?|web ?apps?|homepage|dashboards?|design systems?|wireframes?|ui kit|hero section|UI|UX|app (screens?|interface|design))\b/;
+// Portraits with a "UI overlay", infographics and slide decks are left out: they are not screens.
+const NOT_SCREEN = /overlay|infographic|poster|portrait|ppt|slide|bento/i;
+export const webImages = images.filter(
+  (p) => !NOT_SCREEN.test(p.title) && (WEB_UI.test(p.title) || (p.cats.includes('infographic-ui') && WEB_UI.test(p.prompt.slice(0, 200)))),
+);
+export const webTexts = texts.filter((t) => t.type !== 'rules' && (t.source === 'superdesign' || t.source === 'uiagents' || WEB_UI.test(t.title)));

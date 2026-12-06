@@ -1,0 +1,101 @@
+---
+// Site navigation as a list: the left sidebar on large screens and the menu drawer on small ones.
+// Each section shows how many prompts it holds.
+import { images, videos, texts, skills, communitySkills, textFilterCounts, webImages, webTexts, sourceStats, fmt } from '../lib/data';
+import { packs } from '../lib/packs';
+import { ui, href, type Lang } from '../i18n';
+
+interface Props {
+  lang: Lang;
+  /** The current path without language prefix or trailing slash. */
+  bare: string;
+}
+const { lang, bare } = Astro.props;
+const s = ui[lang].side;
+
+// 24×24 stroke icons, drawn for this list.
+const ICON: Record<string, string> = {
+  images: 'M3 5h18v14H3z M3 16l5-5 4 4 3-3 6 6 M15.5 9.5a1.5 1.5 0 1 0 0-.01',
+  videos: 'M3 5h18v14H3z M10 9v6l5-3z',
+  text: 'M4 6h16 M4 11h16 M4 16h10',
+  agents: 'M6 8h12v11H6z M12 4v4 M9.5 13h.01 M14.5 13h.01 M3 12v3 M21 12v3',
+  rules: 'M8 6l-5 6 5 6 M16 6l5 6-5 6 M13.5 4l-3 16',
+  web: 'M3 4h18v16H3z M3 9h18 M6 6.5h.01 M8.5 6.5h.01 M7 12h10v5H7z',
+  skills: 'M12 3l2.6 5.6L20 9.5l-4 4 1 6-5-3-5 3 1-6-4-4 5.4-.9z',
+  packs: 'M4 8l8-4 8 4-8 4z M4 12l8 4 8-4 M4 16l8 4 8-4',
+  sources: 'M4 5h6l2 2h8v12H4z',
+  mcp: 'M9 3v5 M15 3v5 M6 8h12v4a6 6 0 0 1-12 0z M12 18v3',
+  credits: 'M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z M9 12l2 2 4-4',
+  donate: 'M12 20s-8-4.6-8-10.2A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.8C20 15.4 12 20 12 20z',
+};
+
+type Item = { key: string; path: string; label: string; n?: number };
+const groups: [string, Item[]][] = [
+  [
+    s.browse,
+    [
+      { key: 'images', path: '/images', label: s.images, n: images.length },
+      { key: 'videos', path: '/videos', label: s.videos, n: videos.length },
+      { key: 'text', path: '/text', label: s.text, n: texts.length },
+      { key: 'agents', path: '/text-type/agent', label: s.agents, n: textFilterCounts.agent },
+      { key: 'rules', path: '/text-type/rules', label: s.rules, n: textFilterCounts.rules },
+      { key: 'web', path: '/website-ui', label: s.web, n: webImages.length + webTexts.length },
+      { key: 'skills', path: '/skills', label: s.skills, n: skills.length + communitySkills.length },
+      { key: 'packs', path: '/packs', label: s.packs, n: packs.length },
+    ],
+  ],
+  [
+    s.resources,
+    [
+      { key: 'sources', path: '/sources', label: s.sources, n: sourceStats.length },
+      { key: 'mcp', path: '/mcp', label: s.mcp },
+      { key: 'credits', path: '/credits', label: s.credits },
+      { key: 'donate', path: '/donate', label: s.donate },
+    ],
+  ],
+];
+
+// The most specific section wins: an agent list is "Agents", not "Text prompts".
+const under = (p: string) => bare === p || bare.startsWith(`${p}/`);
+const active = (it: Item) => {
+  switch (it.key) {
+    case 'images':
+      return under('/images') || /^\/(category|prompt|image-model)\//.test(bare);
+    case 'videos':
+      return under('/videos') || /^\/(video|video-model)\//.test(bare);
+    case 'text':
+      return (under('/text') || /^\/(text-prompt|text-model|text-type)\//.test(bare)) && !under('/text-type/agent') && !under('/text-type/rules');
+    case 'sources':
+      return under('/sources') || bare.startsWith('/source/');
+    default:
+      return under(it.path);
+  }
+};
+---
+
+<div class="side-nav">
+  {
+    groups.map(([heading, items]) => (
+      <div class="side-group">
+        <p class="side-heading">{heading}</p>
+        <ul>
+          {items.map((it) => {
+            const on = active(it);
+            return (
+              <li>
+                <a href={href(lang, it.path)} aria-current={on ? 'page' : undefined} class:list={['side-link', on && 'is-on']} title={it.label}>
+                  <svg class="side-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d={ICON[it.key]} />
+                  </svg>
+                  <span class="side-label">{it.label}</span>
+                  {it.n ? <span class="side-n">{fmt(it.n)}</span> : null}
+                  {it.key === 'donate' && <span class="side-heart text-hot" aria-hidden="true">♥</span>}
+                </a>
+              </li>
+            );
+          })}
+        </ul>
+      </div>
+    ))
+  }
+</div>
