@@ -58,8 +58,10 @@ const json = JSON.stringify(prompt).replace(/</g, '\\u003c');
     for (const m of raw.matchAll(ARG)) {
       if (!vars.has(m[0])) vars.set(m[0], { label: m[1].replace(/_/g, ' '), value: '', fallback: m[2] });
     }
+    // Labels some collections put before a rule ("[CORE] Keep the masthead…"), not blanks to fill.
+    const NOT_BLANKS = new Set(['[CORE]', '[FLEX]']);
     for (const m of raw.matchAll(BRACKET)) {
-      if (!vars.has(m[0])) vars.set(m[0], { label: m[1].toLowerCase(), value: '', fallback: m[0] });
+      if (!vars.has(m[0]) && !NOT_BLANKS.has(m[0])) vars.set(m[0], { label: m[1].toLowerCase(), value: '', fallback: m[0] });
     }
     const editable = vars.size > 0 && vars.size <= 12;
     const render = () => {

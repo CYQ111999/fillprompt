@@ -4,6 +4,7 @@ import videoData from '../data/video-prompts.json';
 import skillData from '../data/skills.json';
 import communityData from '../data/community-skills.json';
 import meta from '../data/meta.json';
+import { topicOf, TEXT_TOPICS, OTHER_TOPIC } from './text-topics.mjs';
 
 export interface ImagePrompt {
   slug: string;
@@ -118,6 +119,15 @@ export const inTextFilter = (t: TextPrompt, f: string) => (f === 'developer' ? t
 export const textFilterCounts: Record<string, number> = Object.fromEntries(
   TEXT_FILTERS.map((f) => [f, texts.filter((t) => inTextFilter(t, f)).length]),
 );
+
+/** Topic of each text prompt, guessed from its words (see text-topics.mjs). */
+const topicBySlug = new Map(texts.map((t) => [t.slug, topicOf(t)]));
+export const textTopicOf = (t: TextPrompt): string => topicBySlug.get(t.slug) || OTHER_TOPIC;
+/** Topics that have prompts, most prompts first, with 'Other' last. */
+export const textTopics = [...TEXT_TOPICS.map(([slug, label]) => ({ slug, label })), { slug: OTHER_TOPIC, label: 'Other' }]
+  .map((x) => ({ ...x, count: texts.filter((t) => textTopicOf(t) === x.slug).length }))
+  .filter((x) => x.count)
+  .sort((a, b) => (a.slug === OTHER_TOPIC ? 1 : b.slug === OTHER_TOPIC ? -1 : b.count - a.count));
 
 /** Readable text from a prompt written as JSON: its string values, joined. Plain prompts pass through. */
 const proseOf = (s: string) => {

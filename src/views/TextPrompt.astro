@@ -3,7 +3,7 @@ import ModelLogo from '../components/ModelLogo.astro';
 import Base from '../layouts/Base.astro';
 import PromptBox from '../components/PromptBox.astro';
 import ShareLink from '../components/ShareLink.astro';
-import { sources, textModels, excerpt, metaDescOf, type TextPrompt } from '../lib/data';
+import { sources, textModels, textTopics, textTopicOf, excerpt, metaDescOf, type TextPrompt } from '../lib/data';
 import type { PackRef } from '../lib/packs';
 import { ui, href, type Lang } from '../i18n';
 import { clip, textPromptSchema } from '../lib/seo';
@@ -21,6 +21,7 @@ const tp = t.prompt;
 const src = sources[x.source];
 const modelSlug = textModels.find((m) => m.label === x.model)?.slug;
 const typeLabel = tt.types[x.type] ?? x.type;
+const topic = textTopics.find((tp) => tp.slug === textTopicOf(x));
 ---
 
 <Base
@@ -50,6 +51,16 @@ const typeLabel = tt.types[x.type] ?? x.type;
           <a href={href(lang, `/text-type/${x.type}`)} class="link">{typeLabel}</a>{x.forDevs && x.type !== 'agent' && x.type !== 'rules' && `, ${tt.dev}`}
         </dd>
       </div>
+      {
+        topic && (
+          <div>
+            <dt class="inline text-muted">{tt.byTopic} </dt>
+            <dd class="inline font-bold">
+              <a href={href(lang, `/text-topic/${topic.slug}`)} class="link">{topic.label}</a>
+            </dd>
+          </div>
+        )
+      }
       <div class="ml-auto flex items-center"><ShareLink lang={lang} /></div>
     </dl>
     {x.desc && <p class="mt-6 max-w-3xl text-lg leading-relaxed text-muted">{x.desc}</p>}

@@ -1,0 +1,9 @@
+---
+// Text prompts on one topic. The page body lives in src/views/TextList.astro.
+import View from '../../../views/TextList.astro';
+import { textTopicPaths } from '../../../lib/paths';
+
+export const getStaticPaths = ({ paginate }) => textTopicPaths(paginate);
+---
+
+<View lang="en" page={Astro.props.page} topic={Astro.params.topic} />
