@@ -16,6 +16,9 @@ Pick one, fill in the blanks, paste it into ChatGPT, Gemini, Claude or your vide
 
 [**Website**](https://fillprompt.com) · [**MCP server**](https://fillprompt.com/mcp) · [Image prompts](https://fillprompt.com/images) · [Video prompts](https://fillprompt.com/videos) · [Text prompts](https://fillprompt.com/text) · [Agent skills](https://fillprompt.com/skills) · [**♥ Sponsor**](#support)
 
+<sub>SPONSORED BY</sub><br>
+<a href="https://fillprompt.com/sponsor"><b>Your logo here</b></a> · put your AI product in front of people who use prompts every day · <a href="https://fillprompt.com/sponsor">Become a sponsor</a>
+
 <a href="https://fillprompt.com"><img src=".github/assets/home.jpg" alt="The fillprompt.com home page: AI prompts for product shots, ready to copy" width="100%"></a>
 
 </div>
@@ -243,6 +246,7 @@ If fillprompt saves you or your team time, you can support it:
 - [Sponsor on GitHub](https://github.com/sponsors/haritel97), once or every month
 - [Buy a coffee on Ko-fi](https://ko-fi.com/mwrazzuwan)
 - [Ko-fi or PayPal on the donate page](https://fillprompt.com/donate)
+- Companies: [sponsor fillprompt](https://fillprompt.com/sponsor) and put your logo on the home page and at the top of this README
 
 <a href="https://ko-fi.com/mwrazzuwan"><img src="https://storage.ko-fi.com/cdn/kofi3.png?v=6" height="36" alt="Buy me a coffee at ko-fi.com"></a>
 
