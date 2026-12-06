@@ -14,7 +14,7 @@ Pick one, fill in the blanks, paste it into ChatGPT, Gemini, Claude or your vide
 [![Sponsor on GitHub](https://img.shields.io/badge/sponsor-GitHub-ea4aaa.svg?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/haritel97)
 [![Support on Ko-fi](https://img.shields.io/badge/support-Ko--fi-ff6433.svg?logo=kofi&logoColor=white)](https://ko-fi.com/mwrazzuwan)
 
-[**Website**](https://fillprompt.com) · [**MCP server**](https://fillprompt.com/mcp) · [Image prompts](https://fillprompt.com/images) · [Video prompts](https://fillprompt.com/videos) · [Text prompts](https://fillprompt.com/text) · [Agent skills](https://fillprompt.com/skills)
+[**Website**](https://fillprompt.com) · [**MCP server**](https://fillprompt.com/mcp) · [Image prompts](https://fillprompt.com/images) · [Video prompts](https://fillprompt.com/videos) · [Text prompts](https://fillprompt.com/text) · [Agent skills](https://fillprompt.com/skills) · [**♥ Sponsor**](#support)
 
 <a href="https://fillprompt.com"><img src=".github/assets/home.jpg" alt="The fillprompt.com home page: AI prompts for product shots, ready to copy" width="100%"></a>
 
@@ -102,7 +102,7 @@ The site runs at http://localhost:4321. The prompt data is already in `src/data/
 | `npm run tools` | Rebuild `src/data/mcp-servers.json` and `src/data/plugins.json` from awesome-mcp-servers and the official Claude Code plugin marketplace; needs a GitHub token |
 | `npm run mcp:catalog` | Rebuild the gzipped MCP search/full catalogs |
 | `npm run media:check` | HEAD-check a sample of image and video preview URLs |
-| `npm run brand` | Regenerate the share image, touch icon and donation QR |
+| `npm run brand` | Regenerate the share image, touch icon and the Ko-fi profile and cover images |
 | `npm test` | Data checks and MCP server tests |
 | `npm run stats:mcp` | MCP usage for the last 30 days |
 | `npm run cf:build` | Build the site and the Worker's files for Cloudflare |
@@ -133,7 +133,7 @@ src/views/            Page bodies
 src/pages/            Routes; each file picks a view and its static paths
 src/styles/global.css Design tokens, light and dark themes
 public/               Static files
-vercel.json           Redirects and response headers
+vercel.json           Redirects and response headers (cloudflare/build.mjs turns them into _redirects and _headers)
 ```
 
 ## Content sources
@@ -232,7 +232,13 @@ Bug reports, fixes and suggestions for new open-source prompt collections are we
 
 ## Support
 
-fillprompt.com is free and run by one person. If it saves you time, you can support it:
+fillprompt.com is free, with no account, no ads and no paywall, and it is built and run by one person. Sponsorship is what keeps it that way. It pays for:
+
+- hosting, the domain and the Cloudflare services behind the site and the MCP server
+- time to add new open-source collections, check sample images and videos, and remove dead links
+- new features such as the MCP server, the Claude Code plugin and the catalogs of MCP servers, plugins, skills and templates
+
+If fillprompt saves you or your team time, you can support it:
 
 - [Sponsor on GitHub](https://github.com/sponsors/haritel97), once or every month
 - [Buy a coffee on Ko-fi](https://ko-fi.com/mwrazzuwan)

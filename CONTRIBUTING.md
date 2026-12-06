@@ -66,6 +66,10 @@ The keyword filter (`BLOCK` in `scripts/import.mjs`) keeps the site family-frien
 
 Write commit messages in the imperative mood ("Add Kling video prompts", not "Added..."). One topic per pull request.
 
+## Other ways to help
+
+Star the repository, tell others about fillprompt.com, or support the work on [GitHub Sponsors](https://github.com/sponsors/haritel97) or [Ko-fi](https://ko-fi.com/mwrazzuwan). Sponsorship pays for hosting and the time to keep the collections fresh.
+
 ## Credit
 
 Everyone whose pull request is merged appears in the contributors list in the README and is thanked by name in the release notes.
