@@ -11,6 +11,8 @@ Pick one, fill in the blanks, paste it into ChatGPT, Gemini, Claude or your vide
 [![License: MIT](https://img.shields.io/badge/license-MIT-ffd83d.svg)](LICENSE)
 [![MCP Registry](https://img.shields.io/badge/MCP_Registry-com.fillprompt%2Ffillprompt-151412.svg)](https://registry.modelcontextprotocol.io/v0/servers?search=fillprompt)
 [![fillprompt MCP connector](https://glama.ai/mcp/connectors/com.fillprompt/fillprompt/badges/score.svg)](https://glama.ai/mcp/connectors/com.fillprompt/fillprompt)
+[![Sponsor on GitHub](https://img.shields.io/badge/sponsor-GitHub-ea4aaa.svg?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/haritel97)
+[![Support on Ko-fi](https://img.shields.io/badge/support-Ko--fi-ff6433.svg?logo=kofi&logoColor=white)](https://ko-fi.com/mwrazzuwan)
 
 [**Website**](https://fillprompt.com) · [**MCP server**](https://fillprompt.com/mcp) · [Image prompts](https://fillprompt.com/images) · [Video prompts](https://fillprompt.com/videos) · [Text prompts](https://fillprompt.com/text) · [Agent skills](https://fillprompt.com/skills)
 
@@ -230,7 +232,15 @@ Bug reports, fixes and suggestions for new open-source prompt collections are we
 
 ## Support
 
-fillprompt.com is free and run by one person. If it saves you time, you can support it on [Ko-fi](https://ko-fi.com/mwrazzuwan) or through the [donate page](https://fillprompt.com/donate). Support never changes which prompts are shown or how they are ranked.
+fillprompt.com is free and run by one person. If it saves you time, you can support it:
+
+- [Sponsor on GitHub](https://github.com/sponsors/haritel97), once or every month
+- [Buy a coffee on Ko-fi](https://ko-fi.com/mwrazzuwan)
+- [Ko-fi or PayPal on the donate page](https://fillprompt.com/donate)
+
+<a href="https://ko-fi.com/mwrazzuwan"><img src="https://storage.ko-fi.com/cdn/kofi3.png?v=6" height="36" alt="Buy me a coffee at ko-fi.com"></a>
+
+Support never changes which prompts are shown or how they are ranked.
 
 ## License
 
