@@ -23,7 +23,7 @@ import {
 } from '../lib/data';
 import { packs } from '../lib/packs';
 import { templates, FRAMEWORK_LABELS } from '../lib/templates';
-import { mcpServers, mcpCategoryLabel, plugins, pluginCategoryLabel, starsShort } from '../lib/tools';
+import { mcpServers, mcpCategoryLabel, plugins, pluginCategoryLabel, claudeConfig, configCategoryLabel, starsShort } from '../lib/tools';
 import { promptOfTheDay, todayKey } from '../lib/daily';
 import { ui, href, categoryLabels, type Lang } from '../i18n';
 import { COUNTER } from '../lib/counter';
@@ -65,6 +65,10 @@ const modelLinks = [
 // Well-known MCP servers and plugins for the tools section; each row opens its category page.
 const FEATURED_MCP = ['cloudflare-mcp-server-cloudflare', 'supabase-mcp', 'github-github-mcp-server', 'microsoft-playwright-mcp', 'upstash-context7', 'neondatabase-mcp-server-neon'];
 const FEATURED_PLUGINS = ['cloudflare', 'supabase', 'vercel', 'stripe', 'github', 'figma'];
+const FEATURED_CONFIG = {
+  hooks: ['security--dangerous-command-blocker', 'git--prevent-direct-push', 'security--secret-scanner', 'post-tool--format-javascript-files', 'testing--test-runner', 'automation--simple-notifications'],
+  settings: ['statusline--context-monitor', 'permissions--deny-sensitive-files', 'permissions--read-only-mode', 'model--use-opus', 'telemetry--disable-telemetry', 'api--bedrock-configuration'],
+};
 const pick = <T extends { slug: string }>(list: T[], slugs: string[]) => slugs.map((s) => list.find((x) => x.slug === s)).filter(Boolean) as T[];
 const toolCards = [
   {
@@ -87,6 +91,16 @@ const toolCards = [
     items: pick(plugins, FEATURED_PLUGINS).map((x) => ({ label: x.name, meta: pluginCategoryLabel(x.category), cat: x.category })),
     itemPath: (x: { cat: string }) => `/plugins/category/${x.cat}`,
   },
+  ...(['hooks', 'settings'] as const).map((kind) => ({
+    label: 'Claude Code',
+    title: t.side[kind],
+    count: claudeConfig[kind].entries.length,
+    body: kind === 'hooks' ? t.hookTeaser : t.settingTeaser,
+    path: `/${kind}`,
+    cta: kind === 'hooks' ? t.hookTeaserCta : t.settingTeaserCta,
+    items: pick(claudeConfig[kind].entries, FEATURED_CONFIG[kind]).map((x) => ({ label: x.name, meta: configCategoryLabel(kind, x.category), cat: `${x.category}#${x.slug}` })),
+    itemPath: (x: { cat: string }) => `/${kind}/category/${x.cat}`,
+  })),
 ];
 const words = t.hero.words;
 const stats: [number, string, string][] = [
@@ -317,7 +331,7 @@ const no = () => pad(++sec);
     </div>
   </section>
 
-  {/* Tools for your AI: the MCP server and plugin directories, each with a few well-known names. */}
+  {/* Tools for your AI: the MCP server, plugin, hook and setting directories, each with a few well-known names. */}
   <section class="wrap pt-14">
     <div class="sec">
       <span class="label">{no()}</span>

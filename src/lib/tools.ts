@@ -2,6 +2,7 @@
 // Each entry links to its own repository; nothing is copied, and each keeps its license.
 import mcpRaw from '../data/mcp-servers.json';
 import pluginRaw from '../data/plugins.json';
+import configRaw from '../data/claude-config.json';
 
 export interface McpServer {
   slug: string;
@@ -79,3 +80,43 @@ export const pluginCategoryPaths = (paginate: any) =>
   );
 
 export const starsShort = (n: number) => (n >= 1000 ? `${(n / 1000).toFixed(n >= 10000 ? 0 : 1)}k` : String(n));
+
+// Claude Code hooks and settings, gathered by scripts/claude-config.mjs from davila7/claude-code-templates (MIT).
+
+export type ConfigKind = 'hooks' | 'settings';
+export interface ConfigEntry {
+  slug: string;
+  name: string;
+  /** `<category>/<name>`, as the install command takes it. */
+  id: string;
+  category: string;
+  desc: string;
+  install: string;
+  url: string;
+  /** Scripts installed beside the JSON, relative to its folder. */
+  files: string[];
+  /** The JSON the entry adds to settings.json, without its description. */
+  config: string;
+  /** Hooks: the events they run on and the tools they match. */
+  events?: string[];
+  matchers?: string[];
+  /** Settings: the top-level keys they set. */
+  keys?: string[];
+}
+export const CONFIG_SOURCE = configRaw.source;
+export const CONFIG_TREE = configRaw.tree;
+export const claudeConfig: Record<ConfigKind, { entries: ConfigEntry[]; categories: { slug: string; label: string; count: number }[] }> = {
+  hooks: { entries: configRaw.hooks as ConfigEntry[], categories: configRaw.hookCategories },
+  settings: { entries: configRaw.settings as ConfigEntry[], categories: configRaw.settingCategories },
+};
+export const claudeHooks = claudeConfig.hooks.entries;
+export const claudeSettings = claudeConfig.settings.entries;
+export const configCategoryLabel = (kind: ConfigKind, slug: string) => claudeConfig[kind].categories.find((c) => c.slug === slug)?.label ?? slug;
+export const configListPaths = (kind: ConfigKind) => (paginate: any) => paginate(claudeConfig[kind].entries, { pageSize: TOOL_PAGE });
+export const configCategoryPaths = (kind: ConfigKind) => (paginate: any) =>
+  claudeConfig[kind].categories.flatMap((c) =>
+    paginate(
+      claudeConfig[kind].entries.filter((e) => e.category === c.slug),
+      { params: { cat: c.slug }, pageSize: TOOL_PAGE },
+    ),
+  );

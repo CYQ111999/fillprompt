@@ -1,0 +1,9 @@
+---
+// The page body lives in src/views/ClaudeConfig.astro.
+import View from '../../../../views/ClaudeConfig.astro';
+import { configCategoryPaths } from '../../../../lib/tools';
+
+export const getStaticPaths = ({ paginate }) => configCategoryPaths('settings')(paginate);
+---
+
+<View lang="en" kind="settings" page={Astro.props.page} cat={Astro.params.cat} />
