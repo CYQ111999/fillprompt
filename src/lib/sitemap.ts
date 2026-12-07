@@ -47,6 +47,8 @@ export const SITEMAPS: Record<string, () => Entry[]> = {
       '/sources',
       ...sourceStats.flatMap((s) => paged(`/source/${s.key}`, s.total, SOURCE_PAGE)),
       '/mcp',
+      '/about',
+      '/privacy',
       '/credits',
       '/donate',
       '/sponsor',

@@ -1,0 +1,16 @@
+---
+// About page. The page body lives in src/views/Prose.astro; the text is in src/i18n.ts (aboutPage).
+import View from '../views/Prose.astro';
+import { images, videos, texts, skills, communitySkills, sourceStats } from '../lib/data';
+import { mcpServers, plugins, claudeHooks, claudeSettings } from '../lib/tools';
+import { templates } from '../lib/templates';
+import { ui } from '../i18n';
+
+const page = ui.en.aboutPage({
+  prompts: images.length + videos.length + texts.length,
+  sources: sourceStats.length,
+  tools: mcpServers.length + plugins.length + claudeHooks.length + claudeSettings.length + skills.length + communitySkills.length + templates.length,
+});
+---
+
+<View lang="en" path="/about" page={page} />

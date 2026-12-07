@@ -11,6 +11,8 @@ export const href = (_lang: Lang, path: string) => path;
 export const barePath = (pathname: string) => pathname || '/';
 
 const n = (x: number) => x.toLocaleString('en-US');
+/** A link inside a prose paragraph (About, Privacy); those paragraphs are set as HTML. */
+const a = (url: string, text: string) => `<a href="${url}" class="link"${url.startsWith('http') ? ' target="_blank" rel="noopener"' : ''}>${text}</a>`;
 
 export const categoryLabels: Record<Lang, Record<string, string>> = {
   en: {
@@ -99,6 +101,8 @@ const en = {
     sources: 'Sources, licenses & credits',
     browseSources: 'Browse by collection',
     takedown: 'Request content removal',
+    about: 'About fillprompt',
+    privacy: 'Privacy',
     donate: 'Support this site',
     strip: 'Free · no account · open source',
   },
@@ -643,6 +647,106 @@ const en = {
     body: 'This page does not exist or has been removed.',
     home: 'Back to home',
     search: 'Search prompts',
+  },
+
+  aboutPage: (c: { prompts: number; sources: number; tools: number }) => ({
+    label: 'About',
+    title: 'About fillprompt',
+    metaTitle: 'About fillprompt.com: a free, open-source AI prompt library',
+    metaDesc: `What fillprompt.com is, where its ${n(c.prompts)} prompts come from, who runs it and how to help.`,
+    lead: `fillprompt.com is a free library of ${n(c.prompts)} ready-to-copy prompts for image, video and text models, gathered from ${c.sources} open-source collections, with the result each prompt produced and credit to whoever wrote it. It also lists ${n(c.tools)} tools for AI assistants: MCP servers, Claude Code plugins, hooks, settings, skills and website templates.`,
+    sections: [
+      {
+        h: 'Why it exists',
+        p: [
+          'Good prompts are spread across dozens of repositories and datasets, each in its own format, and most never show what the prompt produces. fillprompt puts them in one place you can search, shows the sample result next to each prompt, and turns placeholders such as [PRODUCT] into fields, so the copy button gives you a finished prompt.',
+        ],
+      },
+      {
+        h: 'Where the content comes from',
+        p: [
+          `Every prompt comes from an open-source collection whose license allows reuse (CC0, CC BY or MIT, for example). Each prompt page names its author and links to the original; the full list of collections and licenses is on ${a('/credits', 'Sources, licenses &amp; credits')}. Prompt text is not rewritten. Sample images and videos are loaded from where each collection hosts them; fillprompt keeps no copies.`,
+          `The tool catalogs work the same way: each MCP server, plugin, skill, hook, setting and template links to its own repository and keeps its own license.`,
+          `If something of yours is here and you want it removed, ${a('/credits#removal', 'ask for removal')} and it will be taken down.`,
+        ],
+      },
+      {
+        h: 'Free, with no account',
+        p: [
+          'There is no sign-up, no paid tier and no paywall. Prompts are ranked the same way for everyone. Companies can sponsor the site, which puts their logo on the home page and the sponsor page, but sponsors never change which prompts are shown or how they are ranked.',
+          `What the site measures, and what it does not, is on the ${a('/privacy', 'privacy page')}.`,
+        ],
+      },
+      {
+        h: 'Who runs it',
+        p: [
+          `fillprompt is run by one maintainer, ${a('https://github.com/haritel97', 'haritel97')}, with help from ${a('https://github.com/haritel97/fillprompt/graphs/contributors', 'contributors')}. The code is open source under the MIT license: ${a('https://github.com/haritel97/fillprompt', 'github.com/haritel97/fillprompt')}. It is an Astro site served from Cloudflare Workers, with an ${a('/mcp', 'MCP server')} so AI assistants can search the library too.`,
+        ],
+      },
+      {
+        h: 'How to help',
+        p: [
+          `Pick an issue from ${a('https://github.com/haritel97/fillprompt/discussions/70', 'Help wanted')}, from first contributions to hard problems. Know an open-source prompt collection that fits? ${a('https://github.com/haritel97/fillprompt/issues/new?template=collection.yml', 'Suggest it')}. Hosting and development are paid for by ${a('/donate', 'donations')} and ${a('/sponsor', 'sponsors')}.`,
+          `Questions and ideas are welcome in ${a('https://github.com/haritel97/fillprompt/discussions', 'GitHub Discussions')}; bugs go in ${a('https://github.com/haritel97/fillprompt/issues/new?template=bug.yml', 'an issue')}.`,
+        ],
+      },
+    ],
+  }),
+
+  privacy: {
+    label: 'Privacy',
+    title: 'Privacy',
+    metaTitle: 'Privacy at fillprompt.com',
+    metaDesc: 'What fillprompt.com stores and measures: no accounts, no cookies, counters without personal data, and cookie-free analytics.',
+    lead: 'fillprompt has no accounts and sets no cookies. It counts a few things to see what is useful, without storing who you are. This page lists everything the site stores, measures and loads from elsewhere.',
+    updated: 'Last updated 7 December 2026',
+    sections: [
+      {
+        h: 'In your browser',
+        p: [
+          'The site remembers a few settings in your browser\'s local storage: your theme (light or dark), whether the sidebar is collapsed, and the GitHub star count shown in the header, cached for an hour. When you copy a prompt, session storage notes it so the same copy is counted once. These stay on your device; clear your browser data to remove them.',
+          'Search runs entirely in your browser. What you type in the search box is not sent to fillprompt.',
+        ],
+      },
+      {
+        h: 'Copy counts',
+        p: [
+          'When you copy a prompt, the page sends that prompt\'s id to the server, which adds one to its counter in a database (Cloudflare D1). The counter is a number per prompt; no IP address, browser details or anything else about you is stored with it. Prompt pages show the count as "copied n times".',
+        ],
+      },
+      {
+        h: 'Visit statistics',
+        p: [
+          `Page views are counted with ${a('https://www.cloudflare.com/web-analytics/', 'Cloudflare Web Analytics')}, which uses no cookies and does not track you across sites. It reports totals such as page views, referring sites, countries and browsers. See ${a('https://www.cloudflare.com/privacypolicy/', 'Cloudflare\'s privacy policy')}.`,
+        ],
+      },
+      {
+        h: 'The MCP server',
+        p: [
+          'When an AI assistant uses the fillprompt MCP server, usage is counted per day, tool and prompt type, together with how many searches found nothing. Search queries, IP addresses and client details are not stored; a query is only used to answer that request.',
+        ],
+      },
+      {
+        h: 'Hosting',
+        p: [
+          'The site and the MCP server run on Cloudflare. Like any web host, Cloudflare processes your IP address and request details to deliver pages and block abuse, and keeps short-lived request logs that are used only to find and fix errors and are deleted automatically after a few days.',
+        ],
+      },
+      {
+        h: 'Content loaded from other sites',
+        p: [
+          'Some parts of a page come straight from other services, which then see your IP address and browser details as any website would: fonts from Google Fonts, sample images and videos from the sites where each collection hosts them (such as GitHub, X and the image servers of the collections themselves), and the star count from the GitHub API.',
+          'Donation and sponsor links (Ko-fi, PayPal, GitHub Sponsors) take you to those services only when you click them; their own privacy policies apply there.',
+        ],
+      },
+      {
+        h: 'Email and contact',
+        p: [
+          `If you email about sponsoring or content removal, your address and message are used only to reply and are never shared. For anything else about privacy, open ${a('https://github.com/haritel97/fillprompt/discussions', 'a discussion')} or ${a('https://github.com/haritel97/fillprompt/blob/main/SECURITY.md', 'report a security problem privately')}.`,
+          'If this page changes, the date above changes with it, and the change is visible in the site\'s public code history.',
+        ],
+      },
+    ],
   },
 
   credits: {
