@@ -70,7 +70,8 @@ const splitList = (s) =>
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 async function get(url, json = true) {
   for (let attempt = 0; ; attempt++) {
-    const res = await fetch(url, { headers: url.includes('api.github.com') ? { authorization: `bearer ${TOKEN}` } : {} });
+    // The token goes only to the GitHub API host itself.
+    const res = await fetch(url, { headers: new URL(url).hostname === 'api.github.com' ? { authorization: `bearer ${TOKEN}` } : {} });
     if (res.ok) return json ? res.json() : res.text();
     if (attempt >= 3) throw new Error(`${res.status} ${url}`);
     await sleep(2000 * (attempt + 1));
