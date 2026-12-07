@@ -1,7 +1,9 @@
 ---
-// Claude Code hooks or settings (`kind`) from claude-code-templates: all of them or one category (`cat`),
-// each with its install command, the JSON it adds and a link to the source.
+// Claude Code hooks, settings, agents or commands (`kind`) from claude-code-templates: all of them or one
+// category (`cat`), each with its install command and a link to the source; hooks and settings also show
+// the JSON they add, agents the model and tools they use, commands how to call them.
 import Base from '../layouts/Base.astro';
+import CatalogTabs from '../components/CatalogTabs.astro';
 import Pagination from '../components/Pagination.astro';
 import CopyCommand from '../components/CopyCommand.astro';
 import { fmt } from '../lib/data';
@@ -25,11 +27,17 @@ const suffix = page.currentPage > 1 ? `, ${t.page(page.currentPage)}` : '';
 const title = (cat ? k.catMetaTitle(label) : k.metaTitle) + suffix;
 const description = cat ? k.catMetaDesc(page.total, label) : k.metaDesc(entries.length);
 const crumbs: [string, string][] = cat ? [[k.title, base], [label, `${base}/category/${cat}`]] : [[k.title, base]];
-const other: ConfigKind = kind === 'hooks' ? 'settings' : 'hooks';
+const tagsOf = (e: ConfigEntry) =>
+  kind === 'hooks'
+    ? [...(e.events ?? []), ...(e.matchers ?? []).map((x) => `${m.matcher} ${x}`)]
+    : kind === 'settings'
+      ? (e.keys ?? [])
+      : [...(e.model ? [`${m.model} ${e.model}`] : []), ...(e.tools ?? [])];
 ---
 
 <Base lang={lang} title={title} description={description} crumbs={crumbs}>
-  <div class="wrap pt-10">
+  <div class="wrap pt-6">
+    <div class="mb-8"><CatalogTabs lang={lang} current={kind} /></div>
     {
       cat ? (
         <p class="label">
@@ -45,9 +53,6 @@ const other: ConfigKind = kind === 'hooks' ? 'settings' : 'hooks';
     <div class="mt-5 max-w-2xl border border-ink bg-surface p-4 text-sm">
       <p class="font-semibold">{m.howTitle}</p>
       <p class="mt-1 text-muted">{k.how}</p>
-      <p class="mt-2 text-muted">
-        {m.see} <a href={href(lang, `/${other}`)} class="link font-semibold text-ink">{m[other].title} →</a>
-      </p>
     </div>
 
     <div class="mt-6 flex flex-wrap gap-2">
@@ -66,7 +71,8 @@ const other: ConfigKind = kind === 'hooks' ? 'settings' : 'hooks';
     <ul class="mt-8 grid border-t border-ink md:grid-cols-2 md:gap-x-10">
       {
         page.data.map((e) => {
-          const tags = kind === 'hooks' ? [...(e.events ?? []), ...(e.matchers ?? []).map((x) => `${m.matcher} ${x}`)] : (e.keys ?? []);
+          const tags = tagsOf(e);
+          const files = e.files ?? [];
           return (
             <li id={e.slug} class="flex min-w-0 flex-col gap-2 border-b border-line px-1 py-5">
               <h2 class="min-w-0 truncate font-mono text-[15px] font-bold">
@@ -74,7 +80,7 @@ const other: ConfigKind = kind === 'hooks' ? 'settings' : 'hooks';
               </h2>
               <p class="label">
                 <a href={href(lang, `${base}/category/${e.category}`)} class="text-ink hover:underline">{configCategoryLabel(kind, e.category)}</a>
-                {e.files.length > 0 && ` / ${m.files(e.files.length)}`}
+                {files.length > 0 && ` / ${m.files(files.length)}`}
               </p>
               <p class="line-clamp-3 text-sm text-muted">{e.desc}</p>
               {tags.length > 0 && (
@@ -84,12 +90,19 @@ const other: ConfigKind = kind === 'hooks' ? 'settings' : 'hooks';
                   ))}
                 </p>
               )}
+              {e.usage && (
+                <p class="text-sm">
+                  <span class="label">{m.usage}</span> <code class="font-mono text-[13px]">{e.usage}</code>
+                </p>
+              )}
               <CopyCommand lang={lang} command={e.install} />
+              {e.config && (
               <details class="group text-sm">
                 <summary class="link w-fit cursor-pointer select-none font-semibold">{m.showJson}</summary>
                 <pre class="mt-2 max-h-80 overflow-auto border border-line bg-surface p-3 font-mono text-[11px] leading-relaxed"><code>{e.config}</code></pre>
-                {e.files.length > 0 && <p class="mt-2 text-xs text-muted">{m.alsoInstalls} {e.files.join(', ')}</p>}
+                {files.length > 0 && <p class="mt-2 text-xs text-muted">{m.alsoInstalls} {files.join(', ')}</p>}
               </details>
+              )}
               <p class="text-sm">
                 <a href={e.url} target="_blank" rel="noopener noreferrer nofollow" class="link">{m.source}</a>
               </p>
@@ -103,7 +116,7 @@ const other: ConfigKind = kind === 'hooks' ? 'settings' : 'hooks';
 
     <p class="mt-10 border-t border-ink pt-4 text-sm text-muted">
       {m.note}{' '}
-      <a href={CONFIG_TREE} target="_blank" rel="noopener noreferrer" class="link">{CONFIG_SOURCE}</a> (MIT). {m.review}
+      <a href={CONFIG_TREE} target="_blank" rel="noopener noreferrer" class="link">{CONFIG_SOURCE}</a> (MIT). {k.review}
     </p>
   </div>
 </Base>

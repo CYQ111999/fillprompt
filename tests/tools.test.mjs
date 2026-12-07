@@ -55,3 +55,27 @@ test('hooks and settings have an install command, the JSON they add and a source
     assert.equal(new Set(list.map((e) => e.slug)).size, list.length);
   }
 });
+
+test('agents and commands have an install command, a description and a source link', async () => {
+  const cfg = await read('claude-config.json');
+  assert.ok(cfg.agents.length > 300, `only ${cfg.agents.length} agents`);
+  assert.ok(cfg.commands.length > 200, `only ${cfg.commands.length} commands`);
+  for (const [kind, flag, list, cats] of [
+    ['agents', 'agent', cfg.agents, cfg.agentCategories],
+    ['commands', 'command', cfg.commands, cfg.commandCategories],
+  ]) {
+    const known = new Set(cats.map((c) => c.slug));
+    for (const e of list) {
+      assert.equal(e.slug, e.id.replaceAll('/', '--'), `${e.slug}: slug`);
+      assert.equal(e.install, `npx claude-code-templates@latest --${flag} ${e.id}`);
+      assert.equal(e.url, `https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/${kind}/${e.id}.md`);
+      assert.ok(known.has(e.category), `${e.slug}: category`);
+      // One readable line: no YAML markers, worked examples or cut-off lead-ins.
+      assert.ok(e.desc.length >= 10 && e.desc.length <= 402, `${e.slug}: desc length`);
+      assert.doesNotMatch(e.desc, /^[|>][+-]?$|<example>|\n|:$/, `${e.slug}: desc`);
+      assert.ok(Array.isArray(e.tools), `${e.slug}: tools`);
+      if (kind === 'commands') assert.match(e.usage, /^\/[\w.-]+( .+)?$/, `${e.slug}: usage`);
+    }
+    assert.equal(new Set(list.map((e) => e.slug)).size, list.length);
+  }
+});

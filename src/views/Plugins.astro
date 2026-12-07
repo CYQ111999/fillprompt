@@ -1,10 +1,12 @@
 ---
 // Claude Code plugins from the official marketplace: all of them or one category (`cat`), with the install command.
 import Base from '../layouts/Base.astro';
+import CatalogTabs from '../components/CatalogTabs.astro';
 import Pagination from '../components/Pagination.astro';
 import CopyCommand from '../components/CopyCommand.astro';
 import { fmt } from '../lib/data';
 import { plugins, pluginCategories, pluginCategoryLabel, PLUGIN_MARKETPLACE, starsShort, type Plugin } from '../lib/tools';
+import { pluginCompany } from '../lib/companies';
 import { ui, href, type Lang } from '../i18n';
 
 interface Props {
@@ -23,7 +25,8 @@ const crumbs: [string, string][] = cat ? [[m.title, '/plugins'], [label, `/plugi
 ---
 
 <Base lang={lang} title={title} description={description} crumbs={crumbs}>
-  <div class="wrap pt-10">
+  <div class="wrap pt-6">
+    <div class="mb-8"><CatalogTabs lang={lang} current="plugins" /></div>
     {
       cat ? (
         <p class="label">
@@ -57,7 +60,9 @@ const crumbs: [string, string][] = cat ? [[m.title, '/plugins'], [label, `/plugi
 
     <ul class="mt-8 grid border-t border-ink md:grid-cols-2 md:gap-x-10">
       {
-        page.data.map((p) => (
+        page.data.map((p) => {
+          const co = pluginCompany(p);
+          return (
           <li class="flex flex-col gap-2 border-b border-line px-1 py-5">
             <div class="flex items-baseline justify-between gap-3">
               <h2 class="min-w-0 truncate font-mono text-[15px] font-bold">
@@ -66,7 +71,7 @@ const crumbs: [string, string][] = cat ? [[m.title, '/plugins'], [label, `/plugi
               {p.stars > 0 && <span class="shrink-0 font-mono text-xs text-muted" title={m.starsTitle(p.stars)}>★ {starsShort(p.stars)}</span>}
             </div>
             <p class="label">
-              {m.by(p.by)} /{' '}
+              {co ? <a href={href(lang, `/companies/${co.slug}`)} class="text-ink hover:underline">{m.by(p.by)}</a> : m.by(p.by)} /{' '}
               <a href={href(lang, `/plugins/category/${p.category}`)} class="text-ink hover:underline">{pluginCategoryLabel(p.category)}</a>
               {p.license && ` / ${p.license}`}
             </p>
@@ -78,7 +83,8 @@ const crumbs: [string, string][] = cat ? [[m.title, '/plugins'], [label, `/plugi
               {p.homepage && p.homepage !== p.url && <a href={p.homepage} target="_blank" rel="noopener noreferrer nofollow" class="link">{m.homepage}</a>}
             </p>
           </li>
-        ))
+          );
+        })
       }
     </ul>
 

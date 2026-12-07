@@ -1,0 +1,53 @@
+---
+// Tabs across the top of the tool catalogs (MCP servers, skills, Claude Code plugins, agents, commands,
+// hooks, settings), so they read as one directory and the next one is a click away.
+import { fmt, skills, communitySkills } from '../lib/data';
+import { mcpServers, plugins, claudeConfig } from '../lib/tools';
+import { ui, href, type Lang } from '../i18n';
+
+interface Props {
+  lang: Lang;
+  current: 'mcp-servers' | 'skills' | 'plugins' | 'agents' | 'commands' | 'hooks' | 'settings';
+}
+const { lang, current } = Astro.props;
+const s = ui[lang].side;
+const tabs = [
+  { key: 'mcp-servers', label: s.mcpServers, n: mcpServers.length },
+  { key: 'skills', label: s.skills, n: skills.length + communitySkills.length },
+  { key: 'plugins', label: s.plugins, n: plugins.length },
+  { key: 'agents', label: s.claudeAgents, n: claudeConfig.agents.entries.length },
+  { key: 'commands', label: s.commands, n: claudeConfig.commands.entries.length },
+  { key: 'hooks', label: s.hooks, n: claudeConfig.hooks.entries.length },
+  { key: 'settings', label: s.settings, n: claudeConfig.settings.entries.length },
+];
+---
+
+<nav data-catalog-tabs aria-label={s.tools} class="relative -mx-1 overflow-x-auto border-b border-ink [scrollbar-width:none]">
+  <ul class="flex min-w-max">
+    {
+      tabs.map((x) => (
+        <li>
+          <a
+            href={href(lang, `/${x.key}`)}
+            aria-current={x.key === current ? 'page' : undefined}
+            class:list={[
+              'flex items-baseline gap-1.5 border-b-[3px] px-3 py-2.5 text-sm font-semibold transition-colors',
+              x.key === current ? 'border-mark text-ink' : 'border-transparent text-muted hover:border-line hover:text-ink',
+            ]}
+          >
+            {x.label}
+            <span class="font-mono text-[11px] font-normal text-muted">{fmt(x.n)}</span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</nav>
+
+<script>
+  // On a narrow screen the strip scrolls: bring the open tab into view.
+  for (const a of document.querySelectorAll<HTMLElement>('[data-catalog-tabs] [aria-current="page"]')) {
+    const strip = a.closest<HTMLElement>('[data-catalog-tabs]');
+    if (strip && strip.scrollWidth > strip.clientWidth) strip.scrollLeft = a.offsetLeft - (strip.clientWidth - a.offsetWidth) / 2;
+  }
+</script>

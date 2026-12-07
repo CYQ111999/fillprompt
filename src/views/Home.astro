@@ -68,6 +68,8 @@ const modelLinks = [
 const FEATURED_MCP = ['cloudflare-mcp-server-cloudflare', 'supabase-mcp', 'github-github-mcp-server', 'microsoft-playwright-mcp', 'upstash-context7', 'neondatabase-mcp-server-neon'];
 const FEATURED_PLUGINS = ['cloudflare', 'supabase', 'vercel', 'stripe', 'github', 'figma'];
 const FEATURED_CONFIG = {
+  agents: ['development-tools--code-reviewer', 'security--security-auditor', 'development-team--frontend-developer', 'development-team--backend-architect', 'development-tools--debugger', 'database--database-architect'],
+  commands: ['git-workflow--commit', 'git-workflow--create-pr', 'testing--generate-tests', 'utilities--explain-code', 'automation--ci-pipeline', 'deployment--add-changelog'],
   hooks: ['security--dangerous-command-blocker', 'git--prevent-direct-push', 'security--secret-scanner', 'post-tool--format-javascript-files', 'testing--test-runner', 'automation--simple-notifications'],
   settings: ['statusline--context-monitor', 'permissions--deny-sensitive-files', 'permissions--read-only-mode', 'model--use-opus', 'telemetry--disable-telemetry', 'api--bedrock-configuration'],
 };
@@ -85,7 +87,7 @@ const toolCards = [
   },
   {
     label: 'Claude Code',
-    title: t.side.plugins,
+    title: t.pluginDir.title,
     count: plugins.length,
     body: t.pluginTeaser,
     path: '/plugins',
@@ -93,13 +95,13 @@ const toolCards = [
     items: pick(plugins, FEATURED_PLUGINS).map((x) => ({ label: x.name, meta: pluginCategoryLabel(x.category), cat: x.category })),
     itemPath: (x: { cat: string }) => `/plugins/category/${x.cat}`,
   },
-  ...(['hooks', 'settings'] as const).map((kind) => ({
+  ...(['agents', 'commands', 'hooks', 'settings'] as const).map((kind) => ({
     label: 'Claude Code',
-    title: t.side[kind],
+    title: t.configDir[kind].title,
     count: claudeConfig[kind].entries.length,
-    body: kind === 'hooks' ? t.hookTeaser : t.settingTeaser,
+    body: t.configTeaser[kind],
     path: `/${kind}`,
-    cta: kind === 'hooks' ? t.hookTeaserCta : t.settingTeaserCta,
+    cta: t.configTeaserCta[kind],
     items: pick(claudeConfig[kind].entries, FEATURED_CONFIG[kind]).map((x) => ({ label: x.name, meta: configCategoryLabel(kind, x.category), cat: `${x.category}#${x.slug}` })),
     itemPath: (x: { cat: string }) => `/${kind}/category/${x.cat}`,
   })),

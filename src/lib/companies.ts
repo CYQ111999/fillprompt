@@ -59,3 +59,9 @@ export const toolCount = (c: Company) => c.mcp.length + c.plugins.length + c.ski
 export const companies: Company[] = COMPANIES.map(build).filter((c) => toolCount(c) >= MIN_ITEMS || c.prompts >= MIN_PROMPTS);
 
 export const companyBySlug = (slug: string) => companies.find((c) => c.slug === slug);
+
+const companyOfServer = new Map(companies.flatMap((c) => c.mcp.map((s) => [s.slug, c] as const)));
+const companyOfPlugin = new Map(companies.flatMap((c) => c.plugins.map((p) => [p.slug, c] as const)));
+/** The company page an MCP server or plugin belongs on, if any. */
+export const serverCompany = (s: McpServer) => companyOfServer.get(s.slug);
+export const pluginCompany = (p: Plugin) => companyOfPlugin.get(p.slug);
