@@ -166,6 +166,9 @@ const COMMUNITY = {
     'bergside/awesome-design-skills',
   ],
   coding: [
+    'google-gemini/gemini-skills',
+    'google-gemini/demolab',
+    'GoogleCloudPlatform/google-cloud-storage-plugin',
     'gamedev-skills/awesome-gamedev-agent-skills',
     'obra/superpowers',
     'addyosmani/agent-skills',
@@ -263,6 +266,8 @@ const COMMUNITY = {
     'Paramchoudhary/ResumeSkills',
   ],
   research: [
+    'NVIDIA/nvidia-kaggle',
+    'NVIDIA/GeoNeMo',
     'K-Dense-AI/scientific-agent-skills',
     'mvanhorn/last30days-skill',
     'obsidianmd/obsidian-skills',
@@ -285,6 +290,7 @@ const COMMUNITY = {
     'himself65/finance-skills',
   ],
   more: [
+    'NVIDIA/nurec-skills',
     'sickn33/agentic-awesome-skills',
     'github/awesome-copilot',
     'VoltAgent/awesome-agent-skills',

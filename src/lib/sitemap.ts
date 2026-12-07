@@ -14,6 +14,7 @@ import {
   sourceStats,
 } from './data';
 import { packs } from './packs';
+import { companies } from './companies';
 import { mcpServers, mcpCategories, plugins, pluginCategories, claudeConfig, TOOL_PAGE } from './tools';
 import { templates, frameworks, uses, frameworkCounts, useCounts, TEMPLATE_PAGE } from './templates';
 import { IMAGE_PAGE, TEXT_PAGE, VIDEO_PAGE, SOURCE_PAGE } from './paths';
@@ -44,6 +45,8 @@ export const SITEMAPS: Record<string, () => Entry[]> = {
       '/skills',
       '/packs',
       ...packs.map((p) => `/packs/${p.slug}`),
+      '/companies',
+      ...companies.map((c) => `/companies/${c.slug}`),
       '/sources',
       ...sourceStats.flatMap((s) => paged(`/source/${s.key}`, s.total, SOURCE_PAGE)),
       '/mcp',

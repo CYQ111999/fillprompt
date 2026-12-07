@@ -25,12 +25,12 @@
    "label": "Databases"
   },
   {
-   "slug": "communication",
-   "label": "Communication"
-  },
-  {
    "slug": "security",
    "label": "Security"
+  },
+  {
+   "slug": "communication",
+   "label": "Communication"
   },
   {
    "slug": "coding-agents",
@@ -45,12 +45,12 @@
    "label": "Art & Culture"
   },
   {
-   "slug": "multimedia-process",
-   "label": "Multimedia Process"
-  },
-  {
    "slug": "cloud-platforms",
    "label": "Cloud Platforms"
+  },
+  {
+   "slug": "multimedia-process",
+   "label": "Multimedia Process"
   },
   {
    "slug": "aggregators",
@@ -205,7 +205,7 @@
    "desc": "Convert many file formats, local or remote, to Markdown for LLMs using MarkItDown.",
    "url": "https://github.com/microsoft/markitdown/tree/main/packages/markitdown-mcp",
    "license": "MIT",
-   "stars": 200072,
+   "stars": 200140,
    "lang": "Python",
    "scope": "local",
    "official": true,
@@ -222,7 +222,7 @@
    "desc": "Helps agents write and test Storybook stories for UI components.",
    "url": "https://github.com/storybookjs/storybook/tree/next/code/addons/mcp",
    "license": "MIT",
-   "stars": 91909,
+   "stars": 91912,
    "lang": "TypeScript",
    "scope": "local",
    "official": false,
@@ -230,7 +230,7 @@
    "categories": [
     "developer-tools"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "netdata-netdata",
@@ -239,7 +239,7 @@
    "desc": "Discovery, exploration, reporting and root cause analysis over Netdata metrics, logs, systems, containers, processes and network connections.",
    "url": "https://github.com/netdata/netdata",
    "license": "GPL-3.0",
-   "stars": 81800,
+   "stars": 81805,
    "lang": "Go",
    "scope": "both",
    "official": true,
@@ -247,7 +247,7 @@
    "categories": [
     "monitoring"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "upstash-context7",
@@ -256,7 +256,7 @@
    "desc": "Up-to-date code documentation for LLMs and AI code editors.",
    "url": "https://github.com/upstash/context7",
    "license": "MIT",
-   "stars": 65978,
+   "stars": 66007,
    "lang": "TypeScript",
    "scope": "cloud",
    "official": false,
@@ -273,7 +273,7 @@
    "desc": "Hindsight: long-term memory for AI agents modeled on human memory.",
    "url": "https://github.com/hindsightai/hindsight",
    "license": "MIT",
-   "stars": 65225,
+   "stars": 65277,
    "lang": "Python",
    "scope": "both",
    "official": false,
@@ -290,7 +290,7 @@
    "desc": "Indexes a repo into a persistent local knowledge graph of functions, classes, call chains, HTTP routes and cross-service links, using tree-sitter and LSP.",
    "url": "https://github.com/DeusData/codebase-memory-mcp",
    "license": "MIT",
-   "stars": 49695,
+   "stars": 49714,
    "lang": "C/C++",
    "scope": "local",
    "official": false,
@@ -298,7 +298,7 @@
    "categories": [
     "developer-tools"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "lightpanda-io-browser",
@@ -307,7 +307,7 @@
    "desc": "Headless browser for AI and web automation with a built-in MCP server.",
    "url": "https://github.com/lightpanda-io/browser",
    "license": "AGPL-3.0",
-   "stars": 42926,
+   "stars": 42936,
    "lang": "Zig",
    "scope": "local",
    "official": false,
@@ -315,7 +315,7 @@
    "categories": [
     "browser-automation"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "microsoft-playwright-mcp",
@@ -324,7 +324,7 @@
    "desc": "Playwright browser automation: interact with web pages through structured accessibility snapshots.",
    "url": "https://github.com/microsoft/playwright-mcp",
    "license": "Apache-2.0",
-   "stars": 40604,
+   "stars": 40621,
    "lang": "TypeScript",
    "scope": "",
    "official": false,
@@ -341,7 +341,7 @@
    "desc": "Connect AI assistants to Blender.",
    "url": "https://github.com/ahujasid/mcp-for-blender",
    "license": "GPL-3.0",
-   "stars": 37571,
+   "stars": 37643,
    "lang": "Python",
    "scope": "",
    "official": false,
@@ -358,7 +358,7 @@
    "desc": "Draw and edit draw.io diagrams from your project's files on a live browser canvas you can also edit by hand, with version history, undo, AWS, Azure and GCP shape libraries and PNG or SVG export.",
    "url": "https://github.com/DayuanJiang/next-ai-draw-io/tree/main/packages/mcp-server",
    "license": "Apache-2.0",
-   "stars": 37384,
+   "stars": 37399,
    "lang": "TypeScript",
    "scope": "local",
    "official": false,
@@ -366,7 +366,7 @@
    "categories": [
     "architecture-design"
    ],
-   "updated": "2026-12-05"
+   "updated": "2026-12-06"
   },
   {
    "slug": "github-github-mcp-server",
@@ -375,7 +375,7 @@
    "desc": "GitHub integration for repository management, pull requests, issues and more.",
    "url": "https://github.com/github/github-mcp-server",
    "license": "MIT",
-   "stars": 35024,
+   "stars": 35032,
    "lang": "TypeScript",
    "scope": "cloud",
    "official": false,
@@ -392,7 +392,7 @@
    "desc": "Memory manager for AI apps and agents using graph and vector stores, with ingestion from many data sources.",
    "url": "https://github.com/topoteretes/cognee/tree/dev/cognee-mcp",
    "license": "Apache-2.0",
-   "stars": 33867,
+   "stars": 33873,
    "lang": "TypeScript",
    "scope": "local",
    "official": false,
@@ -409,7 +409,7 @@
    "desc": "Use Apify Actors, pre-built cloud tools, to extract data from websites, e-commerce, social media, search engines, maps and more.",
    "url": "https://github.com/apify/apify-mcp-server",
    "license": "MIT",
-   "stars": 19514,
+   "stars": 19571,
    "lang": "TypeScript",
    "scope": "cloud",
    "official": false,
@@ -426,7 +426,7 @@
    "desc": "Scan code for security vulnerabilities using Semgrep.",
    "url": "https://github.com/semgrep/semgrep/tree/develop/cli/src/semgrep/mcp",
    "license": "LGPL-2.1",
-   "stars": 18217,
+   "stars": 18229,
    "lang": "Python",
    "scope": "cloud",
    "official": true,
@@ -434,7 +434,7 @@
    "categories": [
     "security"
    ],
-   "updated": "2026-12-04"
+   "updated": "2026-12-07"
   },
   {
    "slug": "googleapis-mcp-toolbox",
@@ -443,7 +443,7 @@
    "desc": "Open-source server providing easy, fast and secure database tools.",
    "url": "https://github.com/googleapis/mcp-toolbox",
    "license": "Apache-2.0",
-   "stars": 17106,
+   "stars": 17135,
    "lang": "Go",
    "scope": "cloud",
    "official": false,
@@ -451,7 +451,7 @@
    "categories": [
     "databases"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "glips-figma-context-mcp",
@@ -460,7 +460,7 @@
    "desc": "Gives coding agents direct access to Figma data to implement designs in one shot.",
    "url": "https://github.com/GLips/Figma-Context-MCP",
    "license": "MIT",
-   "stars": 16393,
+   "stars": 16399,
    "lang": "TypeScript",
    "scope": "local",
    "official": false,
@@ -477,7 +477,7 @@
    "desc": "Turn docs, GitHub repos, PDFs, videos, Confluence, Notion and Slack/Discord into AI skills and RAG knowledge, exportable to vector databases like Qdrant.",
    "url": "https://github.com/yusufkaraaslan/Skill_Seekers",
    "license": "MIT",
-   "stars": 15416,
+   "stars": 15422,
    "lang": "Python",
    "scope": "local",
    "official": false,
@@ -494,7 +494,7 @@
    "desc": "Remote storage access: SFTP, S3, FTP, SMB, NFS, WebDAV, Git, FTPS, Google Cloud, Azure Blob, SharePoint and more.",
    "url": "https://github.com/mickael-kerjean/filestash/tree/master/server/plugin/plg_handler_mcp",
    "license": "AGPL-3.0",
-   "stars": 14959,
+   "stars": 14961,
    "lang": "Go",
    "scope": "cloud",
    "official": false,
@@ -511,7 +511,7 @@
    "desc": "IDA Pro plugin for binary analysis: decompilation, disassembly and automatic malware analysis reports.",
    "url": "https://github.com/mrexodia/ida-pro-mcp",
    "license": "MIT",
-   "stars": 13706,
+   "stars": 13707,
    "lang": "Python",
    "scope": "local",
    "official": false,
@@ -528,7 +528,7 @@
    "desc": "Browser automation, testing and bot-detection bypass using SeleniumBase CDP Mode with Chromium, including click-based CAPTCHA solving.",
    "url": "https://github.com/seleniumbase/SeleniumBase",
    "license": "MIT",
-   "stars": 13313,
+   "stars": 13314,
    "lang": "Python",
    "scope": "local",
    "official": false,
@@ -536,7 +536,7 @@
    "categories": [
     "browser-automation"
    ],
-   "updated": "2026-12-05"
+   "updated": "2026-12-07"
   },
   {
    "slug": "lauriewired-ghidramcp",
@@ -545,7 +545,7 @@
    "desc": "Autonomous reverse engineering with Ghidra: decompile binaries, rename methods and data, and list methods, classes, imports and exports.",
    "url": "https://github.com/LaurieWired/GhidraMCP",
    "license": "Apache-2.0",
-   "stars": 12182,
+   "stars": 12190,
    "lang": "Java",
    "scope": "local",
    "official": false,
@@ -562,7 +562,7 @@
    "desc": "Android and iOS app and device automation, development and app scraping on simulators, emulators and physical devices.",
    "url": "https://github.com/mobile-next/mobile-mcp",
    "license": "Apache-2.0",
-   "stars": 11150,
+   "stars": 11156,
    "lang": "TypeScript",
    "scope": "local",
    "official": false,
@@ -570,7 +570,7 @@
    "categories": [
     "developer-tools"
    ],
-   "updated": "2026-12-01"
+   "updated": "2026-12-06"
   },
   {
    "slug": "wonderwhy-er-desktopcommandermcp",
@@ -579,7 +579,7 @@
    "desc": "Manage and execute programs, and read, write, search and edit code and text files.",
    "url": "https://github.com/wonderwhy-er/DesktopCommanderMCP",
    "license": "MIT",
-   "stars": 10547,
+   "stars": 10553,
    "lang": "TypeScript",
    "scope": "local",
    "official": false,
@@ -596,7 +596,7 @@
    "desc": "Turn long videos into vertical shorts: moment detection, face-tracked 9:16 reframing, captions, dubbing and publishing to TikTok, Instagram and YouTube.",
    "url": "https://github.com/mutonby/openshorts",
    "license": "MIT",
-   "stars": 10312,
+   "stars": 10321,
    "lang": "Python",
    "scope": "both",
    "official": true,
@@ -613,7 +613,7 @@
    "desc": "Interactive historical atlas of China that resolves ancient and modern places, classical poetry sites, dynastic boundaries, city administrative genealogies, and historical figure trajectories.",
    "url": "https://github.com/DeanChensj/jiangshan-map",
    "license": "GPL-3.0",
-   "stars": 10060,
+   "stars": 10089,
    "lang": "TypeScript",
    "scope": "local",
    "official": false,
@@ -621,7 +621,7 @@
    "categories": [
     "art-culture"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "awslabs-mcp",
@@ -647,7 +647,7 @@
    "desc": "Official Nhost MCP server, bundled with the Nhost CLI. Lets AI coding assistants read your GraphQL schema, run the queries and mutations you allow, manage permissions and migrations, update Nhost Cloud project config,…",
    "url": "https://github.com/nhost/nhost/tree/main/cli",
    "license": "MIT",
-   "stars": 9404,
+   "stars": 9403,
    "lang": "Go",
    "scope": "local",
    "official": true,
@@ -655,7 +655,7 @@
    "categories": [
     "databases"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "getopenscreen-openscreen",
@@ -664,7 +664,7 @@
    "desc": "Free, open-source screen recorder and video editor that agents drive over stdio (the desktop app's own executable started with ): record the screen, trim, zoom, caption, annotate and export demo videos, and add custom…",
    "url": "https://github.com/getopenscreen/openscreen",
    "license": "MIT",
-   "stars": 8935,
+   "stars": 8972,
    "lang": "TypeScript",
    "scope": "local",
    "official": true,
@@ -681,7 +681,7 @@
    "desc": "Generic remote server that provides documentation for any GitHub repository or project.",
    "url": "https://github.com/idosal/git-mcp",
    "license": "Apache-2.0",
-   "stars": 8543,
+   "stars": 8542,
    "lang": "TypeScript",
    "scope": "cloud",
    "official": false,
@@ -698,7 +698,7 @@
    "desc": "Codebase intelligence: indexes a repo into a dependency graph, git history, defect-risk code health, generated docs and architectural decisions. Runs locally.",
    "url": "https://github.com/repowise-dev/repowise",
    "license": "AGPL-3.0",
-   "stars": 8537,
+   "stars": 8540,
    "lang": "Python",
    "scope": "both",
    "official": false,
@@ -706,7 +706,7 @@
    "categories": [
     "developer-tools"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "firecrawl-firecrawl-mcp-server",
@@ -715,7 +715,7 @@
    "desc": "Firecrawl web scraping: search, scrape, crawl, map and extract structured data, with live browser interaction and website change monitoring.",
    "url": "https://github.com/firecrawl/firecrawl-mcp-server",
    "license": "MIT",
-   "stars": 8003,
+   "stars": 8010,
    "lang": "TypeScript",
    "scope": "both",
    "official": true,
@@ -723,7 +723,7 @@
    "categories": [
     "browser-automation"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "browsermcp-mcp",
@@ -732,7 +732,7 @@
    "desc": "Automate your local Chrome browser.",
    "url": "https://github.com/BrowserMCP/mcp",
    "license": "Apache-2.0",
-   "stars": 7454,
+   "stars": 7455,
    "lang": "TypeScript",
    "scope": "local",
    "official": false,
@@ -749,7 +749,7 @@
    "desc": "Search personal WhatsApp messages and contacts, and send messages to individuals or groups.",
    "url": "https://github.com/lharries/whatsapp-mcp",
    "license": "MIT",
-   "stars": 7021,
+   "stars": 7025,
    "lang": "Python",
    "scope": "",
    "official": false,
@@ -766,7 +766,7 @@
    "desc": "Interact with the Godot game engine: edit, run and debug projects and manage scenes.",
    "url": "https://github.com/Coding-Solo/godot-mcp",
    "license": "MIT",
-   "stars": 6917,
+   "stars": 6924,
    "lang": "TypeScript",
    "scope": "local",
    "official": false,
@@ -783,7 +783,7 @@
    "desc": "Create UI components inspired by 21st.dev design engineers.",
    "url": "https://github.com/21st-dev/magic-mcp",
    "license": "ISC",
-   "stars": 6863,
+   "stars": 6877,
    "lang": "TypeScript",
    "scope": "",
    "official": false,
@@ -800,7 +800,7 @@
    "desc": "Identify and remove AI watermarks and provenance metadata (Gemini and Veo marks, SynthID, C2PA, EXIF) in images and video you generated yourself, plus provenance metadata in audio. Runs as .",
    "url": "https://github.com/wiltodelta/remove-ai-watermarks",
    "license": "Apache-2.0",
-   "stars": 6665,
+   "stars": 6666,
    "lang": "Python",
    "scope": "local",
    "official": false,
@@ -817,7 +817,7 @@
    "desc": "Duplicate code detection with jscpd: check snippets and files for copy/paste duplication against a scanned project before committing.",
    "url": "https://github.com/kucherenko/jscpd",
    "license": "MIT",
-   "stars": 6662,
+   "stars": 6664,
    "lang": "Rust",
    "scope": "local",
    "official": true,
@@ -834,7 +834,7 @@
    "desc": "Local agent OS for spec-first AI coding: a replayable, ledger-recorded interview, seed, execute, evaluate and evolve loop that MCP clients can drive.",
    "url": "https://github.com/Q00/ouroboros",
    "license": "MIT",
-   "stars": 6410,
+   "stars": 6413,
    "lang": "Python",
    "scope": "local",
    "official": false,
@@ -842,7 +842,7 @@
    "categories": [
     "coding-agents"
    ],
-   "updated": "2026-12-02"
+   "updated": "2026-12-06"
   },
   {
    "slug": "zerx-lab-fluxdown",
@@ -851,7 +851,7 @@
    "desc": "Control the FluxDown multi-protocol download manager (HTTP, FTP, BitTorrent, HLS): add, list, pause, resume and remove downloads and manage queues.",
    "url": "https://github.com/zerx-lab/FluxDown",
    "license": "AGPL-3.0",
-   "stars": 6373,
+   "stars": 6387,
    "lang": "Rust",
    "scope": "local",
    "official": false,
@@ -859,7 +859,7 @@
    "categories": [
     "other-tools-and-integrations"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "sooperset-mcp-atlassian",
@@ -868,7 +868,7 @@
    "desc": "Search, read, create and manage Confluence and Jira content, supporting Confluence Cloud, Jira Cloud and Jira Server/Data Center.",
    "url": "https://github.com/sooperset/mcp-atlassian",
    "license": "MIT",
-   "stars": 6186,
+   "stars": 6188,
    "lang": "Python",
    "scope": "cloud",
    "official": false,
@@ -902,7 +902,7 @@
    "desc": "Discovery router for the agent-device CLI: status, install guidance, version-matched help and prompts for iOS, Android, tvOS, macOS and Linux automation.",
    "url": "https://github.com/callstack/agent-device",
    "license": "MIT",
-   "stars": 5645,
+   "stars": 5651,
    "lang": "TypeScript",
    "scope": "local",
    "official": false,
@@ -919,7 +919,7 @@
    "desc": "Screeners, multi-timeframe technical analysis, smart-money and volume scans, and walk-forward backtests for crypto, stocks, FX and futures.",
    "url": "https://github.com/atilaahmettaner/tradingmcp",
    "license": "MIT",
-   "stars": 5376,
+   "stars": 5377,
    "lang": "Python",
    "scope": "cloud",
    "official": false,
@@ -936,7 +936,7 @@
    "desc": "Real-time web search using the Exa AI Search API.",
    "url": "https://github.com/exa-labs/exa-mcp-server",
    "license": "MIT",
-   "stars": 5304,
+   "stars": 5307,
    "lang": "TypeScript",
    "scope": "cloud",
    "official": true,
@@ -953,7 +953,7 @@
    "desc": "Local-first AI memory: a semantic knowledge graph of Markdown files that humans and LLMs both read and write, with optional cloud sync and team workspaces.",
    "url": "https://github.com/basicmachines-co/basic-memory",
    "license": "AGPL-3.0",
-   "stars": 4858,
+   "stars": 4863,
    "lang": "Python",
    "scope": "both",
    "official": false,
@@ -961,7 +961,7 @@
    "categories": [
     "knowledge-memory"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "ivanmurzak-unity-mcp",
@@ -970,7 +970,7 @@
    "desc": "Integration for the Unity Editor and for games built with Unity.",
    "url": "https://github.com/IvanMurzak/Unity-MCP",
    "license": "Apache-2.0",
-   "stars": 4797,
+   "stars": 4799,
    "lang": "C#",
    "scope": "local",
    "official": false,
@@ -987,7 +987,7 @@
    "desc": "DaVinci Resolve integration for video editing, color grading, media management and project control.",
    "url": "https://github.com/samuelgursky/davinci-resolve-mcp",
    "license": "MIT",
-   "stars": 4619,
+   "stars": 4628,
    "lang": "Python",
    "scope": "",
    "official": false,
@@ -995,7 +995,7 @@
    "categories": [
     "art-culture"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "markuspfundstein-mcp-obsidian",
@@ -1004,7 +1004,7 @@
    "desc": "Interact with Obsidian via a REST API.",
    "url": "https://github.com/MarkusPfundstein/mcp-obsidian",
    "license": "MIT",
-   "stars": 4566,
+   "stars": 4567,
    "lang": "Python",
    "scope": "both",
    "official": false,
@@ -1021,7 +1021,7 @@
    "desc": "Integration with Cloudflare services including Workers, KV, R2 and D1.",
    "url": "https://github.com/cloudflare/mcp-server-cloudflare",
    "license": "Apache-2.0",
-   "stars": 4519,
+   "stars": 4520,
    "lang": "TypeScript",
    "scope": "cloud",
    "official": true,
@@ -1072,7 +1072,7 @@
    "desc": "Excel workbook creation, data operations, formatting, charts, pivot tables and formulas.",
    "url": "https://github.com/haris-musa/excel-mcp-server",
    "license": "MIT",
-   "stars": 4408,
+   "stars": 4410,
    "lang": "Python",
    "scope": "local",
    "official": false,
@@ -1089,7 +1089,7 @@
    "desc": "Query Kubernetes cluster topology, resources, events, logs and Helm/GitOps state across clusters via Radar, a Kubernetes visibility tool.",
    "url": "https://github.com/skyhook-io/radar",
    "license": "Apache-2.0",
-   "stars": 4361,
+   "stars": 4371,
    "lang": "Go",
    "scope": "local",
    "official": true,
@@ -1097,7 +1097,7 @@
    "categories": [
     "developer-tools"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "txn2-kubefwd",
@@ -1123,7 +1123,7 @@
    "desc": "Containerized environments for coding agents: each agent works in its own fresh container and git branch, with execution history and terminal access.",
    "url": "https://github.com/dagger/container-use",
    "license": "Apache-2.0",
-   "stars": 4114,
+   "stars": 4115,
    "lang": "Go",
    "scope": "local",
    "official": false,
@@ -1140,7 +1140,7 @@
    "desc": "Access Azure services including Storage, Cosmos DB and Azure Monitor.",
    "url": "https://github.com/microsoft/mcp/tree/main/servers/Azure.Mcp.Server",
    "license": "MIT",
-   "stars": 3916,
+   "stars": 3917,
    "lang": "C#",
    "scope": "cloud",
    "official": true,
@@ -1148,7 +1148,7 @@
    "categories": [
     "other-tools-and-integrations"
    ],
-   "updated": "2026-12-05"
+   "updated": "2026-12-07"
   },
   {
    "slug": "mckinsey-vizro-mcp",
@@ -1174,7 +1174,7 @@
    "desc": "Search dashboards, investigate incidents and query datasources in your Grafana instance.",
    "url": "https://github.com/grafana/mcp-grafana",
    "license": "Apache-2.0",
-   "stars": 3736,
+   "stars": 3738,
    "lang": "Python",
    "scope": "both",
    "official": true,
@@ -1182,7 +1182,7 @@
    "categories": [
     "monitoring"
    ],
-   "updated": "2026-12-05"
+   "updated": "2026-12-07"
   },
   {
    "slug": "taylorwilsdon-google-workspace-mcp",
@@ -1191,7 +1191,7 @@
    "desc": "Google Workspace integration covering Calendar, Drive, Gmail, Docs, Forms, Chat, Slides and Sheets.",
    "url": "https://github.com/taylorwilsdon/google_workspace_mcp",
    "license": "MIT",
-   "stars": 3635,
+   "stars": 3637,
    "lang": "Python",
    "scope": "cloud",
    "official": false,
@@ -1199,7 +1199,7 @@
    "categories": [
     "workplace-productivity"
    ],
-   "updated": "2026-12-03"
+   "updated": "2026-12-06"
   },
   {
    "slug": "crystaldba-postgres-mcp",
@@ -1208,7 +1208,7 @@
    "desc": "Postgres development and operations: performance analysis, tuning and health checks.",
    "url": "https://github.com/crystaldba/postgres-mcp",
    "license": "MIT",
-   "stars": 3522,
+   "stars": 3524,
    "lang": "Python",
    "scope": "local",
    "official": false,
@@ -1242,7 +1242,7 @@
    "desc": "Ontology engineering for OWL, RDF and SPARQL: validate, query, diff, lint, version and govern knowledge graphs on an Oxigraph triple store.",
    "url": "https://github.com/fabio-rovai/open-ontologies",
    "license": "MIT",
-   "stars": 3195,
+   "stars": 3196,
    "lang": "Rust",
    "scope": "local",
    "official": false,
@@ -1250,7 +1250,7 @@
    "categories": [
     "knowledge-memory"
    ],
-   "updated": "2026-12-04"
+   "updated": "2026-12-07"
   },
   {
    "slug": "jpisnice-shadcn-ui-mcp-server",
@@ -1276,7 +1276,7 @@
    "desc": "JADX decompiler plugin providing live, LLM-assisted reverse engineering.",
    "url": "https://github.com/zinja-coder/jadx-ai-mcp",
    "license": "Apache-2.0",
-   "stars": 3090,
+   "stars": 3091,
    "lang": "Java",
    "scope": "local",
    "official": false,
@@ -1293,7 +1293,7 @@
    "desc": "Connect to your Supabase project to manage tables, fetch config and query data.",
    "url": "https://github.com/supabase/mcp",
    "license": "Apache-2.0",
-   "stars": 3036,
+   "stars": 3038,
    "lang": "TypeScript",
    "scope": "cloud",
    "official": true,
@@ -1327,7 +1327,7 @@
    "desc": "Self-hosted Markdown knowledge base with a web UI: search, read, create, edit, tag and template notes.",
    "url": "https://github.com/gamosoft/NoteDiscovery",
    "license": "MIT",
-   "stars": 2897,
+   "stars": 2898,
    "lang": "Python",
    "scope": "local",
    "official": false,
@@ -1361,7 +1361,7 @@
    "desc": "Cross-device clipboard manager: search synced clipboard history, read OCR text from copied images and add new clipboard items.",
    "url": "https://github.com/CrossPaste/crosspaste-desktop",
    "license": "AGPL-3.0",
-   "stars": 2764,
+   "stars": 2766,
    "lang": "Java",
    "scope": "local",
    "official": true,
@@ -1403,7 +1403,7 @@
    "categories": [
     "data-visualization"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "moorcheh-ai-memanto",
@@ -1412,7 +1412,7 @@
    "desc": "Universal memory agent for AI: provides semantic search, namespace management, text/vector operations and RAG for local or remote environments.",
    "url": "https://github.com/moorcheh-ai/memanto",
    "license": "Apache-2.0",
-   "stars": 2503,
+   "stars": 2508,
    "lang": "Python",
    "scope": "both",
    "official": false,
@@ -1446,7 +1446,7 @@
    "desc": "BOSS Zhipin recruitment workflow: job search, benefits filtering, recruiter messaging, pipeline tracking and resume optimization.",
    "url": "https://github.com/can4hou6joeng4/boss-agent-cli",
    "license": "MIT",
-   "stars": 2338,
+   "stars": 2341,
    "lang": "Python",
    "scope": "local",
    "official": false,
@@ -1454,7 +1454,7 @@
    "categories": [
     "workplace-productivity"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "containers-kubernetes-mcp-server",
@@ -1463,7 +1463,7 @@
    "desc": "Kubernetes and OpenShift management: CRUD operations on any resource plus specialized cluster tools.",
    "url": "https://github.com/containers/kubernetes-mcp-server",
    "license": "Apache-2.0",
-   "stars": 2305,
+   "stars": 2306,
    "lang": "Go",
    "scope": "local",
    "official": false,
@@ -1471,7 +1471,7 @@
    "categories": [
     "cloud-platforms"
    ],
-   "updated": "2026-12-04"
+   "updated": "2026-12-07"
   },
   {
    "slug": "beelzebub-labs-beelzebub",
@@ -1480,7 +1480,7 @@
    "desc": "Honeypot framework for building decoy MCP tools that an agent would never use in normal work, to detect prompt injection and malicious agent behavior.",
    "url": "https://github.com/beelzebub-labs/beelzebub",
    "license": "GPL-3.0",
-   "stars": 2285,
+   "stars": 2287,
    "lang": "Go",
    "scope": "cloud",
    "official": false,
@@ -1531,7 +1531,7 @@
    "desc": "Memory service with semantic search, persistent storage and autonomous memory consolidation.",
    "url": "https://github.com/doobidoo/mcp-memory-service",
    "license": "Apache-2.0",
-   "stars": 2189,
+   "stars": 2190,
    "lang": "TypeScript",
    "scope": "local",
    "official": false,
@@ -1565,7 +1565,7 @@
    "desc": "Telegram API integration: access user data, manage dialogs (chats, channels, groups), retrieve and send messages, and handle read status.",
    "url": "https://github.com/chigwell/telegram-mcp",
    "license": "Apache-2.0",
-   "stars": 2144,
+   "stars": 2150,
    "lang": "Python",
    "scope": "local",
    "official": false,
@@ -1599,7 +1599,7 @@
    "desc": "GitLab REST/GraphQL API: projects, merge requests, issues, pipelines, wikis, releases and more, for gitlab.com or self-hosted instances.",
    "url": "https://github.com/zereight/gitlab-mcp",
    "license": "MIT",
-   "stars": 2137,
+   "stars": 2139,
    "lang": "TypeScript",
    "scope": "both",
    "official": false,
@@ -1633,7 +1633,7 @@
    "desc": "Multi-engine web search across Bing, Baidu, DuckDuckGo, Brave, Exa and CSDN.",
    "url": "https://github.com/Aas-ee/open-webSearch",
    "license": "Apache-2.0",
-   "stars": 1937,
+   "stars": 1939,
    "lang": "Python",
    "scope": "cloud",
    "official": false,
@@ -1650,7 +1650,7 @@
    "desc": "M5Stack-based robot with an MCP server for AI-controlled interactions and emotions.",
    "url": "https://github.com/stack-chan/stack-chan",
    "license": "Apache-2.0",
-   "stars": 1926,
+   "stars": 1928,
    "lang": "TypeScript",
    "scope": "",
    "official": false,
@@ -1667,7 +1667,7 @@
    "desc": "Communication and shared work state across coding agent harnesses: live messages, scope claims before editing, preserved decisions and evidence handoffs.",
    "url": "https://github.com/Get-Concord-AI/concord-mcp",
    "license": "MIT",
-   "stars": 1913,
+   "stars": 1925,
    "lang": "TypeScript",
    "scope": "local",
    "official": false,
@@ -1684,7 +1684,7 @@
    "desc": "Slack workspace integration.",
    "url": "https://github.com/korotovsky/slack-mcp-server",
    "license": "MIT",
-   "stars": 1913,
+   "stars": 1914,
    "lang": "TypeScript",
    "scope": "cloud",
    "official": false,
@@ -1718,7 +1718,7 @@
    "desc": "Local memory over session histories from Claude Code, Codex CLI and opencode: lexical search, session-start auto-recall, secret redaction and SSH sync.",
    "url": "https://github.com/vshulcz/deja-vu",
    "license": "MIT",
-   "stars": 1749,
+   "stars": 1758,
    "lang": "Go",
    "scope": "local",
    "official": false,
@@ -1726,7 +1726,7 @@
    "categories": [
     "knowledge-memory"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "bitbonsai-mcpvault",
@@ -1786,7 +1786,7 @@
    "desc": "Bidirectional Figma bridge: turn selections into framework-aware code reusing your components and tokens, or create frames, text, styles, variables and screens.",
    "url": "https://github.com/awdr74100/figwright",
    "license": "MIT",
-   "stars": 1663,
+   "stars": 1665,
    "lang": "TypeScript",
    "scope": "local",
    "official": false,
@@ -1794,7 +1794,7 @@
    "categories": [
     "architecture-design"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "mcpjungle-mcpjungle",
@@ -1803,7 +1803,7 @@
    "desc": "Self-hosted MCP server registry for enterprise AI agents.",
    "url": "https://github.com/mcpjungle/MCPJungle",
    "license": "MPL-2.0",
-   "stars": 1647,
+   "stars": 1648,
    "lang": "Go",
    "scope": "local",
    "official": false,
@@ -1820,7 +1820,7 @@
    "desc": "Navigate codebases with language server tools: go to definition, find references, rename and diagnostics.",
    "url": "https://github.com/isaacphi/mcp-language-server",
    "license": "BSD-3-Clause",
-   "stars": 1628,
+   "stars": 1629,
    "lang": "Go",
    "scope": "local",
    "official": false,
@@ -1837,7 +1837,7 @@
    "desc": "Web search using Brave's Search API.",
    "url": "https://github.com/brave/brave-search-mcp-server",
    "license": "MIT",
-   "stars": 1618,
+   "stars": 1620,
    "lang": "TypeScript",
    "scope": "cloud",
    "official": false,
@@ -1862,7 +1862,7 @@
    "categories": [
     "cloud-platforms"
    ],
-   "updated": "2026-12-03"
+   "updated": "2026-12-07"
   },
   {
    "slug": "ezyang-codemcp",
@@ -1880,6 +1880,23 @@
     "coding-agents"
    ],
    "updated": "2025-12-25"
+  },
+  {
+   "slug": "ffroliva-gflow-cli",
+   "name": "gflow-cli",
+   "by": "ffroliva",
+   "desc": "Drive Google Flow with your Google account: Veo text-to-video, image-to-video and clip extension, Imagen text-to-image, reusable characters and scenes.",
+   "url": "https://github.com/ffroliva/gflow-cli",
+   "license": "MIT",
+   "stars": 1601,
+   "lang": "Python",
+   "scope": "local",
+   "official": false,
+   "install": "",
+   "categories": [
+    "multimedia-process"
+   ],
+   "updated": "2026-12-06"
   },
   {
    "slug": "nickclyde-duckduckgo-mcp-server",
@@ -1933,23 +1950,6 @@
    "updated": "2026-12-04"
   },
   {
-   "slug": "ffroliva-gflow-cli",
-   "name": "gflow-cli",
-   "by": "ffroliva",
-   "desc": "Drive Google Flow with your Google account: Veo text-to-video, image-to-video and clip extension, Imagen text-to-image, reusable characters and scenes.",
-   "url": "https://github.com/ffroliva/gflow-cli",
-   "license": "MIT",
-   "stars": 1564,
-   "lang": "Python",
-   "scope": "local",
-   "official": false,
-   "install": "",
-   "categories": [
-    "multimedia-process"
-   ],
-   "updated": "2026-12-06"
-  },
-  {
    "slug": "robotmcp-ros-mcp-server",
    "name": "ros-mcp-server",
    "by": "robotmcp",
@@ -1990,7 +1990,7 @@
    "desc": "Voice interaction: speech-to-text, text-to-speech and real-time voice conversations via local microphone, OpenAI-compatible APIs and LiveKit.",
    "url": "https://github.com/mbailey/voicemode",
    "license": "MIT",
-   "stars": 1503,
+   "stars": 1502,
    "lang": "Python",
    "scope": "local",
    "official": false,
@@ -2007,7 +2007,7 @@
    "desc": "Layered memory for AI trading agents (trades, patterns, strategy), supporting MT5, Binance and Alpaca.",
    "url": "https://github.com/mnemox-ai/tradememory-protocol",
    "license": "MIT",
-   "stars": 1459,
+   "stars": 1460,
    "lang": "Python",
    "scope": "local",
    "official": false,
@@ -2049,7 +2049,7 @@
    "categories": [
     "search-data-extraction"
    ],
-   "updated": "2026-11-30"
+   "updated": "2026-12-07"
   },
   {
    "slug": "anypost-emailmd",
@@ -2092,7 +2092,7 @@
    "desc": "Self-hostable web crawler and search API (fastCRW): scraping, crawling, site mapping and SearXNG-backed search.",
    "url": "https://github.com/fastcrw/crw",
    "license": "AGPL-3.0",
-   "stars": 1357,
+   "stars": 1361,
    "lang": "Rust",
    "scope": "both",
    "official": true,
@@ -2100,7 +2100,7 @@
    "categories": [
     "search-data-extraction"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "datalayer-jupyter-mcp-server",
@@ -2151,7 +2151,7 @@
    "categories": [
     "databases"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "mibayy-token-savior",
@@ -2177,7 +2177,7 @@
    "desc": "Deterministic orchestrator for CLI coding agents such as Claude Code, Codex and Aider, with per-agent git worktrees, an audit trail and cost-aware routing.",
    "url": "https://github.com/sipyourdrink-ltd/bernstein",
    "license": "Apache-2.0",
-   "stars": 1222,
+   "stars": 1223,
    "lang": "Python",
    "scope": "both",
    "official": false,
@@ -2194,7 +2194,7 @@
    "desc": "Connect to Microsoft Office and the Microsoft 365 suite via the Graph API, including Outlook mail, files, Excel and calendar.",
    "url": "https://github.com/Softeria/ms-365-mcp-server",
    "license": "MIT",
-   "stars": 1193,
+   "stars": 1195,
    "lang": "TypeScript",
    "scope": "cloud",
    "official": false,
@@ -2202,7 +2202,7 @@
    "categories": [
     "communication"
    ],
-   "updated": "2026-12-05"
+   "updated": "2026-12-06"
   },
   {
    "slug": "tencentcloudbase-cloudbase-ai-toolkit",
@@ -2211,7 +2211,7 @@
    "desc": "Backend services for WeChat Mini Programs and full-stack apps: serverless cloud functions, databases and one-click deployment.",
    "url": "https://github.com/TencentCloudBase/CloudBase-AI-Toolkit",
    "license": "MIT",
-   "stars": 1177,
+   "stars": 1176,
    "lang": "TypeScript",
    "scope": "both",
    "official": false,
@@ -2236,7 +2236,7 @@
    "categories": [
     "finance-fintech"
    ],
-   "updated": "2026-11-30"
+   "updated": "2026-12-06"
   },
   {
    "slug": "ath-maas-pixelle-mcp",
@@ -2262,7 +2262,7 @@
    "desc": "Create pixel art using the Aseprite API.",
    "url": "https://github.com/diivi/aseprite-mcp",
    "license": "MIT",
-   "stars": 1128,
+   "stars": 1131,
    "lang": "Python",
    "scope": "local",
    "official": false,
@@ -2313,7 +2313,7 @@
    "desc": "Hardware USB HID mouse control and optional voice dictation for AI agents on Windows x64; requires compatible uMouse hardware/firmware and Node.js 22 x64.",
    "url": "https://github.com/SonicloudTech/mouse-mcp",
    "license": "MIT",
-   "stars": 1080,
+   "stars": 1079,
    "lang": "TypeScript",
    "scope": "local",
    "official": false,
@@ -2347,7 +2347,7 @@
    "desc": "Plugin-based server and Chrome extension that gives AI agents access to web apps through your authenticated browser session, with a plugin SDK.",
    "url": "https://github.com/opentabs-dev/opentabs",
    "license": "MIT",
-   "stars": 1038,
+   "stars": 1039,
    "lang": "TypeScript",
    "scope": "local",
    "official": false,
@@ -2381,7 +2381,7 @@
    "desc": "Neo4j integration: run queries, use Neo4j as knowledge graph memory and manage Neo4j Aura instances.",
    "url": "https://github.com/neo4j-contrib/mcp-neo4j",
    "license": "MIT",
-   "stars": 994,
+   "stars": 995,
    "lang": "Python",
    "scope": "local",
    "official": false,
@@ -2398,7 +2398,7 @@
    "desc": "Automate the Excel app on Windows: Power Query, DAX, VBA, PivotTables, tables, charts, ranges and formatting.",
    "url": "https://github.com/sbroenne/mcp-server-excel",
    "license": "MIT",
-   "stars": 988,
+   "stars": 987,
    "lang": "C#",
    "scope": "local",
    "official": false,
@@ -2415,7 +2415,7 @@
    "desc": "Research, analysis and discovery across GitHub and npm in real time.",
    "url": "https://github.com/bgauryy/octocode",
    "license": "MIT",
-   "stars": 977,
+   "stars": 979,
    "lang": "TypeScript",
    "scope": "cloud",
    "official": false,
@@ -2474,7 +2474,24 @@
    "categories": [
     "security"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
+  },
+  {
+   "slug": "googleapis-gcloud-mcp",
+   "name": "gcloud-mcp",
+   "by": "googleapis",
+   "desc": "gcloud MCP server",
+   "url": "https://github.com/googleapis/gcloud-mcp",
+   "license": "Apache-2.0",
+   "stars": 962,
+   "lang": "TypeScript",
+   "scope": "",
+   "official": true,
+   "install": "",
+   "categories": [
+    "cloud-platforms"
+   ],
+   "updated": "2026-10-17"
   },
   {
    "slug": "tufantunc-ssh-mcp",
@@ -2500,7 +2517,7 @@
    "desc": "Browser agent with human takeover via noVNC, reusable auth profiles, approval and audit controls, and isolated Docker sessions.",
    "url": "https://github.com/LvcidPsyche/auto-browser",
    "license": "MIT",
-   "stars": 926,
+   "stars": 927,
    "lang": "Python",
    "scope": "local",
    "official": false,
@@ -2551,7 +2568,7 @@
    "desc": "Browse Reddit posts, search content and analyze user activity.",
    "url": "https://github.com/karanb192/reddit-mcp-buddy",
    "license": "MIT",
-   "stars": 923,
+   "stars": 924,
    "lang": "TypeScript",
    "scope": "local",
    "official": false,
@@ -2568,7 +2585,7 @@
    "desc": "ClickHouse database integration with schema inspection and query capabilities.",
    "url": "https://github.com/ClickHouse/mcp-clickhouse",
    "license": "Apache-2.0",
-   "stars": 920,
+   "stars": 921,
    "lang": "Python",
    "scope": "cloud",
    "official": false,
@@ -2653,7 +2670,7 @@
    "desc": "Local-first memory for coding agents: records issues, failed attempts, fixes and decisions, re-injects them and warns at git commit before a repeated mistake.",
    "url": "https://github.com/riponcm/projectmem",
    "license": "MIT",
-   "stars": 887,
+   "stars": 889,
    "lang": "Python",
    "scope": "local",
    "official": false,
@@ -2678,7 +2695,7 @@
    "categories": [
     "coding-agents"
    ],
-   "updated": "2026-12-05"
+   "updated": "2026-12-07"
   },
   {
    "slug": "ariadng-metatrader-mcp-server",
@@ -2687,7 +2704,7 @@
    "desc": "Execute trades on the MetaTrader 5 platform.",
    "url": "https://github.com/ariadng/metatrader-mcp-server",
    "license": "MIT",
-   "stars": 866,
+   "stars": 867,
    "lang": "Python",
    "scope": "local",
    "official": false,
@@ -2704,7 +2721,7 @@
    "desc": "Self-hosted MCP gateway turning REST, SOAP and GraphQL APIs and SQL/NoSQL databases into MCP tools without code, with spec import, pre-built adapters and RBAC.",
    "url": "https://github.com/HelpCode-ai/anythingmcp",
    "license": "AGPL-3.0",
-   "stars": 856,
+   "stars": 858,
    "lang": "TypeScript",
    "scope": "both",
    "official": false,
@@ -2738,7 +2755,7 @@
    "desc": "Browser video editor driven through a JSON timeline: clips, keyframes, transitions, text animations, filters, reference-video analysis and ffmpeg export.",
    "url": "https://github.com/ronak-create/FableCut",
    "license": "MIT",
-   "stars": 844,
+   "stars": 845,
    "lang": "TypeScript",
    "scope": "local",
    "official": false,
@@ -2823,7 +2840,7 @@
    "desc": "Search local AI-agent conversation history by file or exact phrase and recall original source turns through four read-only tools.",
    "url": "https://github.com/chenxiachan/thoughtdag",
    "license": "MIT",
-   "stars": 831,
+   "stars": 833,
    "lang": "TypeScript",
    "scope": "local",
    "official": false,
@@ -2857,7 +2874,7 @@
    "desc": "Drive the Clips Kitty desktop clipper over stdio: queue a Twitch, Kick or YouTube VOD or a local video, start the queue, follow the job, list the 9:16 clips it picked, read their captions, schedule posts to the user's…",
    "url": "https://github.com/ColinGPT9/clips-studio",
    "license": "Apache-2.0",
-   "stars": 815,
+   "stars": 817,
    "lang": "Python",
    "scope": "local",
    "official": true,
@@ -2865,7 +2882,7 @@
    "categories": [
     "multimedia-process"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "line-line-bot-mcp-server",
@@ -2891,7 +2908,7 @@
    "desc": "Read-only recall over your past Claude Code, Codex, pi and Hermes sessions: semantic search for past decisions, rationale and findings, plus tools to list sessions, get the gist of one, find exact strings in it and…",
    "url": "https://github.com/huggingface/funes",
    "license": "Apache-2.0",
-   "stars": 801,
+   "stars": 804,
    "lang": "Rust",
    "scope": "both",
    "official": true,
@@ -2916,7 +2933,7 @@
    "categories": [
     "data-science-tools"
    ],
-   "updated": "2026-12-03"
+   "updated": "2026-12-07"
   },
   {
    "slug": "ckreiling-mcp-server-docker",
@@ -3078,7 +3095,7 @@
    "desc": "Local-first cognitive agent memory with FSRS-6 scheduling, smart ingest, SQLite storage, portable sync, an embedded dashboard and optional hooks.",
    "url": "https://github.com/samvallad33/vestige",
    "license": "AGPL-3.0",
-   "stars": 665,
+   "stars": 666,
    "lang": "Rust",
    "scope": "local",
    "official": false,
@@ -3123,13 +3140,30 @@
    "updated": "2026-12-05"
   },
   {
+   "slug": "googlecloudplatform-cloud-run-mcp",
+   "name": "cloud-run-mcp",
+   "by": "GoogleCloudPlatform",
+   "desc": "MCP server to deploy apps to Cloud Run",
+   "url": "https://github.com/GoogleCloudPlatform/cloud-run-mcp",
+   "license": "Apache-2.0",
+   "stars": 643,
+   "lang": "JavaScript",
+   "scope": "",
+   "official": true,
+   "install": "",
+   "categories": [
+    "cloud-platforms"
+   ],
+   "updated": "2026-12-04"
+  },
+  {
    "slug": "saseq-discord-mcp",
    "name": "discord-mcp",
    "by": "SaseQ",
    "desc": "Interact with Discord and automate tasks.",
    "url": "https://github.com/SaseQ/discord-mcp",
    "license": "MIT",
-   "stars": 639,
+   "stars": 640,
    "lang": "TypeScript",
    "scope": "local",
    "official": false,
@@ -3310,6 +3344,23 @@
    "updated": "2026-11-24"
   },
   {
+   "slug": "joinly-ai-joinly",
+   "name": "joinly",
+   "by": "joinly-ai",
+   "desc": "Send bots to browser-based meetings (Zoom, Teams, Google Meet) to gather live transcripts, speak text and post in the meeting chat.",
+   "url": "https://github.com/joinly-ai/joinly",
+   "license": "MIT",
+   "stars": 576,
+   "lang": "Python",
+   "scope": "cloud",
+   "official": false,
+   "install": "",
+   "categories": [
+    "communication"
+   ],
+   "updated": "2026-09-01"
+  },
+  {
    "slug": "ferrislucas-iterm-mcp",
    "name": "iterm-mcp",
    "by": "ferrislucas",
@@ -3327,21 +3378,38 @@
    "updated": "2025-09-20"
   },
   {
-   "slug": "joinly-ai-joinly",
-   "name": "joinly",
-   "by": "joinly-ai",
-   "desc": "Send bots to browser-based meetings (Zoom, Teams, Google Meet) to gather live transcripts, speak text and post in the meeting chat.",
-   "url": "https://github.com/joinly-ai/joinly",
+   "slug": "weftcut-weftcut",
+   "name": "WeftCut",
+   "by": "WeftCut",
+   "desc": "Drive the WeftCut desktop video editor: trim and split clips, keyframes, effects, captions, audio mixing, markers and export, with live edits and dry runs.",
+   "url": "https://github.com/WeftCut/WeftCut",
    "license": "MIT",
-   "stars": 575,
-   "lang": "Python",
+   "stars": 573,
+   "lang": "TypeScript",
+   "scope": "local",
+   "official": true,
+   "install": "",
+   "categories": [
+    "multimedia-process"
+   ],
+   "updated": "2026-12-06"
+  },
+  {
+   "slug": "openbnb-org-mcp-server-airbnb",
+   "name": "mcp-server-airbnb",
+   "by": "openbnb-org",
+   "desc": "Search Airbnb and get listing details.",
+   "url": "https://github.com/openbnb-org/mcp-server-airbnb",
+   "license": "MIT",
+   "stars": 573,
+   "lang": "TypeScript",
    "scope": "cloud",
    "official": false,
    "install": "",
    "categories": [
-    "communication"
+    "travel-transportation"
    ],
-   "updated": "2026-09-01"
+   "updated": "2026-08-06"
   },
   {
    "slug": "tevonsb-homeassistant-mcp",
@@ -3361,23 +3429,6 @@
    "updated": "2026-01-25"
   },
   {
-   "slug": "openbnb-org-mcp-server-airbnb",
-   "name": "mcp-server-airbnb",
-   "by": "openbnb-org",
-   "desc": "Search Airbnb and get listing details.",
-   "url": "https://github.com/openbnb-org/mcp-server-airbnb",
-   "license": "MIT",
-   "stars": 571,
-   "lang": "TypeScript",
-   "scope": "cloud",
-   "official": false,
-   "install": "",
-   "categories": [
-    "travel-transportation"
-   ],
-   "updated": "2026-08-06"
-  },
-  {
    "slug": "ikalus1988-misakanet",
    "name": "MisakaNet",
    "by": "Ikalus1988",
@@ -3392,7 +3443,7 @@
    "categories": [
     "knowledge-memory"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "google-three-live",
@@ -3412,30 +3463,13 @@
    "updated": "2026-12-03"
   },
   {
-   "slug": "weftcut-weftcut",
-   "name": "WeftCut",
-   "by": "WeftCut",
-   "desc": "Drive the WeftCut desktop video editor: trim and split clips, keyframes, effects, captions, audio mixing, markers and export, with live edits and dry runs.",
-   "url": "https://github.com/WeftCut/WeftCut",
-   "license": "MIT",
-   "stars": 564,
-   "lang": "TypeScript",
-   "scope": "local",
-   "official": true,
-   "install": "",
-   "categories": [
-    "multimedia-process"
-   ],
-   "updated": "2026-12-06"
-  },
-  {
    "slug": "bvisible-mcp-ssh-manager",
    "name": "mcp-ssh-manager",
    "by": "bvisible",
    "desc": "Manage multiple SSH servers: commands, file transfer and rsync, database dumps and queries, backups, health monitoring, tunnels and per-server security modes.",
    "url": "https://github.com/bvisible/mcp-ssh-manager",
    "license": "MIT",
-   "stars": 562,
+   "stars": 564,
    "lang": "TypeScript",
    "scope": "local",
    "official": false,
@@ -3444,6 +3478,23 @@
     "command-line"
    ],
    "updated": "2026-12-06"
+  },
+  {
+   "slug": "emirmrkaljevic-usb-rea",
+   "name": "usb-rea",
+   "by": "emirmrkaljevic",
+   "desc": "Reverse engineer USB gadgets: capture vendor-app traffic (usbmon/USBPcap), infer the protocol with frame-level evidence and generate a pyusb driver. Replay requires human confirmation.",
+   "url": "https://github.com/emirmrkaljevic/usb-rea",
+   "license": "MIT",
+   "stars": 557,
+   "lang": "Python",
+   "scope": "local",
+   "official": false,
+   "install": "",
+   "categories": [
+    "embedded-system"
+   ],
+   "updated": "2026-12-05"
   },
   {
    "slug": "anaisbetts-mcp-youtube",
@@ -3461,6 +3512,23 @@
     "other-tools-and-integrations"
    ],
    "updated": "2026-08-16"
+  },
+  {
+   "slug": "google-mcp-security",
+   "name": "mcp-security",
+   "by": "google",
+   "desc": "Official MCP servers for Google Security Operations, Threat Intelligence and Security Command Center.",
+   "url": "https://github.com/google/mcp-security",
+   "license": "Apache-2.0",
+   "stars": 554,
+   "lang": "Python",
+   "scope": "",
+   "official": true,
+   "install": "",
+   "categories": [
+    "security"
+   ],
+   "updated": "2026-12-04"
   },
   {
    "slug": "centralmind-gateway",
@@ -3514,30 +3582,13 @@
    "updated": "2025-03-22"
   },
   {
-   "slug": "emirmrkaljevic-usb-rea",
-   "name": "usb-rea",
-   "by": "emirmrkaljevic",
-   "desc": "Reverse engineer USB gadgets: capture vendor-app traffic (usbmon/USBPcap), infer the protocol with frame-level evidence and generate a pyusb driver. Replay requires human confirmation.",
-   "url": "https://github.com/emirmrkaljevic/usb-rea",
-   "license": "MIT",
-   "stars": 543,
-   "lang": "Python",
-   "scope": "local",
-   "official": false,
-   "install": "",
-   "categories": [
-    "embedded-system"
-   ],
-   "updated": "2026-12-05"
-  },
-  {
    "slug": "openaccountants-openaccountants",
    "name": "openaccountants",
    "by": "openaccountants",
    "desc": "Open-source accounting skills reviewed by licensed accountants, covering income tax, VAT and payroll by country, US state and Canadian province.",
    "url": "https://github.com/openaccountants/openaccountants",
    "license": "AGPL-3.0",
-   "stars": 538,
+   "stars": 540,
    "lang": "TypeScript",
    "scope": "cloud",
    "official": false,
@@ -3571,7 +3622,7 @@
    "desc": "Control Spotify playback and manage playlists.",
    "url": "https://github.com/marcelmarais/spotify-mcp-server",
    "license": "MIT",
-   "stars": 528,
+   "stars": 529,
    "lang": "TypeScript",
    "scope": "local",
    "official": false,
@@ -3599,23 +3650,6 @@
    "updated": "2026-11-14"
   },
   {
-   "slug": "jasonjmcghee-claude-debugs-for-you",
-   "name": "claude-debugs-for-you",
-   "by": "jasonjmcghee",
-   "desc": "VS Code extension and MCP server for language-agnostic automatic debugging via breakpoints and expression evaluation.",
-   "url": "https://github.com/jasonjmcghee/claude-debugs-for-you",
-   "license": "MIT",
-   "stars": 518,
-   "lang": "TypeScript",
-   "scope": "local",
-   "official": false,
-   "install": "",
-   "categories": [
-    "developer-tools"
-   ],
-   "updated": "2025-12-20"
-  },
-  {
    "slug": "emiliaprotocol-emilia-protocol",
    "name": "emilia-protocol",
    "by": "emiliaprotocol",
@@ -3633,6 +3667,23 @@
    "updated": "2026-12-01"
   },
   {
+   "slug": "jasonjmcghee-claude-debugs-for-you",
+   "name": "claude-debugs-for-you",
+   "by": "jasonjmcghee",
+   "desc": "VS Code extension and MCP server for language-agnostic automatic debugging via breakpoints and expression evaluation.",
+   "url": "https://github.com/jasonjmcghee/claude-debugs-for-you",
+   "license": "MIT",
+   "stars": 517,
+   "lang": "TypeScript",
+   "scope": "local",
+   "official": false,
+   "install": "",
+   "categories": [
+    "developer-tools"
+   ],
+   "updated": "2025-12-20"
+  },
+  {
    "slug": "r-huijts-strava-mcp",
    "name": "strava-mcp",
    "by": "r-huijts",
@@ -3647,7 +3698,7 @@
    "categories": [
     "sports"
    ],
-   "updated": "2026-12-05"
+   "updated": "2026-12-06"
   },
   {
    "slug": "thelunarcompany-mcpx",
@@ -3741,7 +3792,7 @@
    "desc": "Mem0-compatible long-term and multimodal agent memory: character-isolated profiles, semantic deduplication, optional local stack and video memory with QA.",
    "url": "https://github.com/TeleAI-UAGI/telemem",
    "license": "Apache-2.0",
-   "stars": 497,
+   "stars": 498,
    "lang": "Python",
    "scope": "both",
    "official": false,
@@ -3749,7 +3800,41 @@
    "categories": [
     "knowledge-memory"
    ],
-   "updated": "2026-11-30"
+   "updated": "2026-12-06"
+  },
+  {
+   "slug": "angelnicolasc-graymatter",
+   "name": "graymatter",
+   "by": "angelnicolasc",
+   "desc": "Local persistent memory for AI agents with hybrid retrieval, checkpoints, a knowledge graph, and Obsidian export. MCP server and Go library.",
+   "url": "https://github.com/angelnicolasc/graymatter",
+   "license": "MIT",
+   "stars": 493,
+   "lang": "Go",
+   "scope": "local",
+   "official": false,
+   "install": "",
+   "categories": [
+    "knowledge-memory"
+   ],
+   "updated": "2026-11-27"
+  },
+  {
+   "slug": "fosdickio-binary-ninja-mcp",
+   "name": "binary_ninja_mcp",
+   "by": "fosdickio",
+   "desc": "Binary Ninja plugin and bridge for automating binary analysis and reverse engineering.",
+   "url": "https://github.com/fosdickio/binary_ninja_mcp",
+   "license": "GPL-3.0",
+   "stars": 493,
+   "lang": "Python",
+   "scope": "local",
+   "official": false,
+   "install": "",
+   "categories": [
+    "security"
+   ],
+   "updated": "2026-11-13"
   },
   {
    "slug": "juyterman1000-entroly",
@@ -3767,40 +3852,6 @@
     "knowledge-memory"
    ],
    "updated": "2026-12-06"
-  },
-  {
-   "slug": "angelnicolasc-graymatter",
-   "name": "graymatter",
-   "by": "angelnicolasc",
-   "desc": "Local persistent memory for AI agents with hybrid retrieval, checkpoints, a knowledge graph, and Obsidian export. MCP server and Go library.",
-   "url": "https://github.com/angelnicolasc/graymatter",
-   "license": "MIT",
-   "stars": 491,
-   "lang": "Go",
-   "scope": "local",
-   "official": false,
-   "install": "",
-   "categories": [
-    "knowledge-memory"
-   ],
-   "updated": "2026-11-27"
-  },
-  {
-   "slug": "fosdickio-binary-ninja-mcp",
-   "name": "binary_ninja_mcp",
-   "by": "fosdickio",
-   "desc": "Binary Ninja plugin and bridge for automating binary analysis and reverse engineering.",
-   "url": "https://github.com/fosdickio/binary_ninja_mcp",
-   "license": "GPL-3.0",
-   "stars": 491,
-   "lang": "Python",
-   "scope": "local",
-   "official": false,
-   "install": "",
-   "categories": [
-    "security"
-   ],
-   "updated": "2026-11-13"
   },
   {
    "slug": "markuspfundstein-mcp-gsuite",
@@ -3962,7 +4013,7 @@
    "desc": "Local MCP proxy that routes multiple servers through one endpoint, with BM25 tool filtering, quarantine security, activity logging and a web UI.",
    "url": "https://github.com/smart-mcp-proxy/mcpproxy-go",
    "license": "MIT",
-   "stars": 443,
+   "stars": 444,
    "lang": "Go",
    "scope": "local",
    "official": false,
@@ -3970,7 +4021,7 @@
    "categories": [
     "aggregators"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "tencentedgeone-edgeone-makers-mcp",
@@ -4047,7 +4098,7 @@
    "desc": "Wireshark packet analysis: capture, protocol statistics, field extraction and security analysis.",
    "url": "https://github.com/bx33661/Wireshark-MCP",
    "license": "MIT",
-   "stars": 433,
+   "stars": 434,
    "lang": "Python",
    "scope": "local",
    "official": false,
@@ -4098,7 +4149,7 @@
    "desc": "Access PostgreSQL, MySQL, MariaDB, SQLite, Oracle, SQL Server and more via SQLAlchemy, with schema and relationship inspection and large dataset analysis.",
    "url": "https://github.com/runekaagaard/mcp-alchemy",
    "license": "MPL-2.0",
-   "stars": 421,
+   "stars": 422,
    "lang": "Python",
    "scope": "local",
    "official": false,
@@ -4123,7 +4174,7 @@
    "categories": [
     "monitoring"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "k-dense-ai-claude-skills-mcp",
@@ -4149,13 +4200,47 @@
    "desc": "Query robotics, drone and IoT data (ROS bags, MCAP, flight logs, CAN, MQTT) in plain English via DuckDB SQL, with Rerun, PlotJuggler and LeRobot exports.",
    "url": "https://github.com/Extelligence-ai/bagel",
    "license": "Apache-2.0",
-   "stars": 408,
+   "stars": 409,
    "lang": "Python",
    "scope": "local",
    "official": false,
    "install": "",
    "categories": [
     "industrial-iot"
+   ],
+   "updated": "2026-12-06"
+  },
+  {
+   "slug": "hechtcarmel-jetbrains-index-mcp-plugin",
+   "name": "jetbrains-index-mcp-plugin",
+   "by": "hechtcarmel",
+   "desc": "JetBrains IDE plugin exposing indexing and refactoring features: rename, safe delete, find references, call and type hierarchy, diagnostics and more.",
+   "url": "https://github.com/hechtcarmel/jetbrains-index-mcp-plugin",
+   "license": "MIT",
+   "stars": 408,
+   "lang": "Java",
+   "scope": "local",
+   "official": false,
+   "install": "",
+   "categories": [
+    "developer-tools"
+   ],
+   "updated": "2026-12-07"
+  },
+  {
+   "slug": "amrdab-clawdcursor",
+   "name": "clawdcursor",
+   "by": "AmrDab",
+   "desc": "Desktop control for any AI agent on Windows, macOS and Linux. Reads the screen as text (accessibility tree, then OCR) and acts on controls by name, with screenshots only as a last resort, so a task costs a fraction of…",
+   "url": "https://github.com/AmrDab/clawdcursor",
+   "license": "MIT",
+   "stars": 408,
+   "lang": "TypeScript",
+   "scope": "local",
+   "official": false,
+   "install": "",
+   "categories": [
+    "os-automation"
    ],
    "updated": "2026-12-06"
   },
@@ -4175,40 +4260,6 @@
     "other-tools-and-integrations"
    ],
    "updated": "2025-09-08"
-  },
-  {
-   "slug": "hechtcarmel-jetbrains-index-mcp-plugin",
-   "name": "jetbrains-index-mcp-plugin",
-   "by": "hechtcarmel",
-   "desc": "JetBrains IDE plugin exposing indexing and refactoring features: rename, safe delete, find references, call and type hierarchy, diagnostics and more.",
-   "url": "https://github.com/hechtcarmel/jetbrains-index-mcp-plugin",
-   "license": "MIT",
-   "stars": 407,
-   "lang": "Java",
-   "scope": "local",
-   "official": false,
-   "install": "",
-   "categories": [
-    "developer-tools"
-   ],
-   "updated": "2026-12-04"
-  },
-  {
-   "slug": "amrdab-clawdcursor",
-   "name": "clawdcursor",
-   "by": "AmrDab",
-   "desc": "Desktop control for any AI agent on Windows, macOS and Linux. Reads the screen as text (accessibility tree, then OCR) and acts on controls by name, with screenshots only as a last resort, so a task costs a fraction of…",
-   "url": "https://github.com/AmrDab/clawdcursor",
-   "license": "MIT",
-   "stars": 407,
-   "lang": "TypeScript",
-   "scope": "local",
-   "official": false,
-   "install": "",
-   "categories": [
-    "os-automation"
-   ],
-   "updated": "2026-12-05"
   },
   {
    "slug": "tiberriver256-mcp-server-azure-devops",
@@ -4251,7 +4302,7 @@
    "desc": "Access Xero's accounting and business features via its API.",
    "url": "https://github.com/XeroAPI/xero-mcp-server",
    "license": "MIT",
-   "stars": 399,
+   "stars": 400,
    "lang": "TypeScript",
    "scope": "cloud",
    "official": false,
@@ -4302,7 +4353,7 @@
    "desc": "Local-first AI media workbench with a canvas, short-form timeline editor and shared assets, controllable by agents.",
    "url": "https://github.com/BeatAPI/BeatDesign",
    "license": "Apache-2.0",
-   "stars": 392,
+   "stars": 393,
    "lang": "TypeScript",
    "scope": "local",
    "official": false,
@@ -4319,7 +4370,7 @@
    "desc": "Disassemble and inspect binaries for reverse engineering with the Radare2 disassembler.",
    "url": "https://github.com/radareorg/radare2-mcp",
    "license": "MIT",
-   "stars": 390,
+   "stars": 393,
    "lang": "C/C++",
    "scope": "local",
    "official": false,
@@ -4336,7 +4387,7 @@
    "desc": "Self-hosted AI studio exposing local image, video and music-video generation, upscaling, RAG and code intelligence, with renders queued on your own GPU.",
    "url": "https://github.com/guaardvark/guaardvark",
    "license": "MIT",
-   "stars": 388,
+   "stars": 391,
    "lang": "Python",
    "scope": "local",
    "official": false,
@@ -4353,7 +4404,7 @@
    "desc": "Open-source customer feedback platform: search and triage posts, update statuses, comment, vote, manage roadmaps, merge duplicates and publish changelogs.",
    "url": "https://github.com/QuackbackIO/quackback",
    "license": "AGPL-3.0",
-   "stars": 386,
+   "stars": 389,
    "lang": "TypeScript",
    "scope": "cloud",
    "official": false,
@@ -4412,7 +4463,7 @@
    "categories": [
     "cloud-platforms"
    ],
-   "updated": "2026-11-18"
+   "updated": "2026-12-06"
   },
   {
    "slug": "mcpdotdirect-evm-mcp-server",
@@ -4438,7 +4489,7 @@
    "desc": "Persistent cross-session agent memory that surfaces the most relevant past memories using the Intelligent Distance Protocol.",
    "url": "https://github.com/Goldentrii/AgentRecall-X",
    "license": "MIT",
-   "stars": 377,
+   "stars": 378,
    "lang": "TypeScript",
    "scope": "both",
    "official": false,
@@ -4455,7 +4506,7 @@
    "desc": "Ingest content from Slack, Discord, websites, Google Drive, Linear or GitHub into a Graphlit project, then search and retrieve relevant knowledge.",
    "url": "https://github.com/graphlit/graphlit-mcp-server",
    "license": "MIT",
-   "stars": 377,
+   "stars": 376,
    "lang": "TypeScript",
    "scope": "cloud",
    "official": false,
@@ -4464,6 +4515,23 @@
     "knowledge-memory"
    ],
    "updated": "2026-01-12"
+  },
+  {
+   "slug": "lacs-project-sysknife",
+   "name": "sysknife",
+   "by": "lacs-project",
+   "desc": "Linux system administration via typed actions instead of shell strings, with a signed audit log, one-time approval receipts and automatic rollback.",
+   "url": "https://github.com/lacs-project/sysknife",
+   "license": "MIT",
+   "stars": 374,
+   "lang": "Rust",
+   "scope": "local",
+   "official": false,
+   "install": "",
+   "categories": [
+    "command-line"
+   ],
+   "updated": "2026-12-07"
   },
   {
    "slug": "nwiizo-tfmcp",
@@ -4481,23 +4549,6 @@
     "cloud-platforms"
    ],
    "updated": "2026-12-03"
-  },
-  {
-   "slug": "lacs-project-sysknife",
-   "name": "sysknife",
-   "by": "lacs-project",
-   "desc": "Linux system administration via typed actions instead of shell strings, with a signed audit log, one-time approval receipts and automatic rollback.",
-   "url": "https://github.com/lacs-project/sysknife",
-   "license": "MIT",
-   "stars": 371,
-   "lang": "Rust",
-   "scope": "local",
-   "official": false,
-   "install": "",
-   "categories": [
-    "command-line"
-   ],
-   "updated": "2026-12-06"
   },
   {
    "slug": "mamertofabian-mcp-everything-search",
@@ -4704,6 +4755,23 @@
    "updated": "2026-05-19"
   },
   {
+   "slug": "varun29ankus-shodh-memory",
+   "name": "shodh-memory",
+   "by": "varun29ankuS",
+   "desc": "Cognitive agent memory with Hebbian learning, a three-tier architecture and knowledge graphs, running offline on edge devices.",
+   "url": "https://github.com/varun29ankuS/shodh-memory",
+   "license": "Apache-2.0",
+   "stars": 329,
+   "lang": "Rust",
+   "scope": "local",
+   "official": false,
+   "install": "",
+   "categories": [
+    "knowledge-memory"
+   ],
+   "updated": "2026-11-30"
+  },
+  {
    "slug": "geolens-io-mcp",
    "name": "mcp",
    "by": "geolens-io",
@@ -4718,24 +4786,7 @@
    "categories": [
     "location-services"
    ],
-   "updated": "2026-12-06"
-  },
-  {
-   "slug": "varun29ankus-shodh-memory",
-   "name": "shodh-memory",
-   "by": "varun29ankuS",
-   "desc": "Cognitive agent memory with Hebbian learning, a three-tier architecture and knowledge graphs, running offline on edge devices.",
-   "url": "https://github.com/varun29ankuS/shodh-memory",
-   "license": "Apache-2.0",
-   "stars": 328,
-   "lang": "Rust",
-   "scope": "local",
-   "official": false,
-   "install": "",
-   "categories": [
-    "knowledge-memory"
-   ],
-   "updated": "2026-11-30"
+   "updated": "2026-12-07"
   },
   {
    "slug": "cr7258-elasticsearch-mcp-server",
@@ -4786,6 +4837,40 @@
    "categories": [
     "security"
    ],
+   "updated": "2026-12-07"
+  },
+  {
+   "slug": "chanmeng666-mcp",
+   "name": "mcp",
+   "by": "ChanMeng666",
+   "desc": "Compile floor plans from declarative source to SVG or PNG, and read a plan back as rooms, areas, adjacency and an access graph — with linting and geometric validation, so an AI agent can check its own plan from the…",
+   "url": "https://github.com/ChanMeng666/archlang/tree/main/packages/mcp",
+   "license": "MIT",
+   "stars": 316,
+   "lang": "TypeScript",
+   "scope": "local",
+   "official": false,
+   "install": "npx -y @chanmeng666/archlang-mcp",
+   "categories": [
+    "architecture-design"
+   ],
+   "updated": "2026-12-07"
+  },
+  {
+   "slug": "lyonzin-knowledge-rag",
+   "name": "knowledge-rag",
+   "by": "lyonzin",
+   "desc": "Offline RAG for Claude Code with hybrid BM25 and semantic search, cross-encoder reranking, Markdown-aware chunking and query expansion.",
+   "url": "https://github.com/lyonzin/knowledge-rag",
+   "license": "MIT",
+   "stars": 315,
+   "lang": "Python",
+   "scope": "local",
+   "official": false,
+   "install": "",
+   "categories": [
+    "knowledge-memory"
+   ],
    "updated": "2026-12-04"
   },
   {
@@ -4823,23 +4908,6 @@
    "updated": "2026-11-10"
   },
   {
-   "slug": "lyonzin-knowledge-rag",
-   "name": "knowledge-rag",
-   "by": "lyonzin",
-   "desc": "Offline RAG for Claude Code with hybrid BM25 and semantic search, cross-encoder reranking, Markdown-aware chunking and query expansion.",
-   "url": "https://github.com/lyonzin/knowledge-rag",
-   "license": "MIT",
-   "stars": 314,
-   "lang": "Python",
-   "scope": "local",
-   "official": false,
-   "install": "",
-   "categories": [
-    "knowledge-memory"
-   ],
-   "updated": "2026-12-04"
-  },
-  {
    "slug": "workopia-workopia-mcp",
    "name": "workopia-mcp",
    "by": "workopia",
@@ -4855,23 +4923,6 @@
     "workplace-productivity"
    ],
    "updated": "2026-08-31"
-  },
-  {
-   "slug": "chanmeng666-mcp",
-   "name": "mcp",
-   "by": "ChanMeng666",
-   "desc": "Compile floor plans from declarative source to SVG or PNG, and read a plan back as rooms, areas, adjacency and an access graph — with linting and geometric validation, so an AI agent can check its own plan from the…",
-   "url": "https://github.com/ChanMeng666/archlang/tree/main/packages/mcp",
-   "license": "MIT",
-   "stars": 311,
-   "lang": "TypeScript",
-   "scope": "local",
-   "official": false,
-   "install": "npx -y @chanmeng666/archlang-mcp",
-   "categories": [
-    "architecture-design"
-   ],
-   "updated": "2026-12-06"
   },
   {
    "slug": "cyberchitta-llm-context-py",
@@ -4897,7 +4948,7 @@
    "desc": "Loads a personal profile mined from your local Claude Code, Codex and OpenCode logs so agents work the way you do.",
    "url": "https://github.com/ohad6k/emulo",
    "license": "MIT",
-   "stars": 307,
+   "stars": 308,
    "lang": "Python",
    "scope": "local",
    "official": false,
@@ -4914,7 +4965,7 @@
    "desc": "Cross-model, local-first episodic memory engine for Claude Code, Cursor, Codex, and Antigravity. SQLite FTS5 (BM25) + 8MB static model2vec CPU embeddings via Reciprocal Rank Fusion; stdio MCP server for durable…",
    "url": "https://github.com/timgordontg/engrim",
    "license": "MIT",
-   "stars": 304,
+   "stars": 305,
    "lang": "Python",
    "scope": "local",
    "official": false,
@@ -4982,7 +5033,7 @@
    "desc": "Local, guardrailed video editing: FFmpeg edits, captions, audio, effects, Hyperframes, repurposing, resumable workflows, quality gates and provenance receipts.",
    "url": "https://github.com/KyaniteLabs/kinocut",
    "license": "Apache-2.0",
-   "stars": 299,
+   "stars": 300,
    "lang": "Python",
    "scope": "local",
    "official": false,
@@ -5135,7 +5186,7 @@
    "desc": "Search usernames across social networks and analyze URLs with maigret, an OSINT tool that collects account information from public sources.",
    "url": "https://github.com/w0h1v/mcp-maigret",
    "license": "MIT",
-   "stars": 279,
+   "stars": 280,
    "lang": "TypeScript",
    "scope": "cloud",
    "official": false,
@@ -5180,6 +5231,23 @@
    "updated": "2026-12-05"
   },
   {
+   "slug": "dialog-tools-reddit-research-mcp",
+   "name": "reddit-research-mcp",
+   "by": "dialog-tools",
+   "desc": "Reddit market and competitive research: find subreddits via semantic search, fetch posts and comments with full citations and manage research feeds.",
+   "url": "https://github.com/dialog-tools/reddit-research-mcp",
+   "license": "MIT",
+   "stars": 274,
+   "lang": "Python",
+   "scope": "cloud",
+   "official": false,
+   "install": "",
+   "categories": [
+    "social-media"
+   ],
+   "updated": "2026-11-18"
+  },
+  {
    "slug": "jae-jae-g-search-mcp",
    "name": "g-search-mcp",
    "by": "jae-jae",
@@ -5195,23 +5263,6 @@
     "search-data-extraction"
    ],
    "updated": "2025-06-14"
-  },
-  {
-   "slug": "dialog-tools-reddit-research-mcp",
-   "name": "reddit-research-mcp",
-   "by": "dialog-tools",
-   "desc": "Reddit market and competitive research: find subreddits via semantic search, fetch posts and comments with full citations and manage research feeds.",
-   "url": "https://github.com/dialog-tools/reddit-research-mcp",
-   "license": "MIT",
-   "stars": 273,
-   "lang": "Python",
-   "scope": "cloud",
-   "official": false,
-   "install": "",
-   "categories": [
-    "social-media"
-   ],
-   "updated": "2026-11-18"
   },
   {
    "slug": "hustcc-mcp-echarts",
@@ -5231,6 +5282,23 @@
    "updated": "2026-08-27"
   },
   {
+   "slug": "codeofaxel-kiln",
+   "name": "Kiln",
+   "by": "codeofaxel",
+   "desc": "Run 3D printers end to end: design, slice, queue, monitor via camera and recover from failures over OctoPrint, Moonraker/Klipper, PrusaLink or USB.",
+   "url": "https://github.com/codeofaxel/Kiln",
+   "license": "AGPL-3.0",
+   "stars": 269,
+   "lang": "Python",
+   "scope": "local",
+   "official": false,
+   "install": "",
+   "categories": [
+    "embedded-system"
+   ],
+   "updated": "2026-12-07"
+  },
+  {
    "slug": "l33tdawg-sage",
    "name": "sage",
    "by": "l33tdawg",
@@ -5245,7 +5313,7 @@
    "categories": [
     "knowledge-memory"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "mpeirone-zabbix-mcp-server",
@@ -5265,23 +5333,6 @@
    "updated": "2026-05-10"
   },
   {
-   "slug": "codeofaxel-kiln",
-   "name": "Kiln",
-   "by": "codeofaxel",
-   "desc": "Run 3D printers end to end: design, slice, queue, monitor via camera and recover from failures over OctoPrint, Moonraker/Klipper, PrusaLink or USB.",
-   "url": "https://github.com/codeofaxel/Kiln",
-   "license": "AGPL-3.0",
-   "stars": 267,
-   "lang": "Python",
-   "scope": "local",
-   "official": false,
-   "install": "",
-   "categories": [
-    "embedded-system"
-   ],
-   "updated": "2026-12-06"
-  },
-  {
    "slug": "agenticmail-agenticmail",
    "name": "agenticmail",
    "by": "agenticmail",
@@ -5299,6 +5350,23 @@
    "updated": "2026-11-26"
   },
   {
+   "slug": "keesan12-martin-loop",
+   "name": "martin-loop",
+   "by": "Keesan12",
+   "desc": "Governed runtime for AI coding agents with budget caps, verifier gates, runaway-loop prevention, rollback evidence and inspectable run receipts.",
+   "url": "https://github.com/Keesan12/martin-loop",
+   "license": "Apache-2.0",
+   "stars": 263,
+   "lang": "TypeScript",
+   "scope": "local",
+   "official": false,
+   "install": "",
+   "categories": [
+    "coding-agents"
+   ],
+   "updated": "2026-11-27"
+  },
+  {
    "slug": "hannesrudolph-mcp-ragdocs",
    "name": "mcp-ragdocs",
    "by": "hannesrudolph",
@@ -5314,23 +5382,6 @@
     "knowledge-memory"
    ],
    "updated": "2025-07-18"
-  },
-  {
-   "slug": "keesan12-martin-loop",
-   "name": "martin-loop",
-   "by": "Keesan12",
-   "desc": "Governed runtime for AI coding agents with budget caps, verifier gates, runaway-loop prevention, rollback evidence and inspectable run receipts.",
-   "url": "https://github.com/Keesan12/martin-loop",
-   "license": "Apache-2.0",
-   "stars": 262,
-   "lang": "TypeScript",
-   "scope": "local",
-   "official": false,
-   "install": "",
-   "categories": [
-    "coding-agents"
-   ],
-   "updated": "2026-11-27"
   },
   {
    "slug": "initmax-zabbix-mcp-server",
@@ -5390,7 +5441,7 @@
    "desc": "Self-hosted US-market data for AI agents, built from primary regulatory sources: SEC filings with full-text and semantic search, XBRL fundamentals, 13F institutional holdings, insider and congressional trades, short…",
    "url": "https://github.com/daniel3303/Equibles",
    "license": "AGPL-3.0",
-   "stars": 256,
+   "stars": 257,
    "lang": "C#",
    "scope": "both",
    "official": false,
@@ -5398,7 +5449,7 @@
    "categories": [
     "finance-fintech"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "achiya-automation-safari-mcp",
@@ -5407,7 +5458,7 @@
    "desc": "Native Safari browser automation without a Chrome dependency.",
    "url": "https://github.com/achiya-automation/safari-mcp",
    "license": "MIT",
-   "stars": 252,
+   "stars": 253,
    "lang": "TypeScript",
    "scope": "local",
    "official": false,
@@ -5483,7 +5534,7 @@
    "categories": [
     "aggregators"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "btsouth-toolport",
@@ -5500,7 +5551,7 @@
    "categories": [
     "aggregators"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "wenb1n-dev-mysql-mcp-server-pro",
@@ -5543,7 +5594,7 @@
    "desc": "Interact with Apple Reminders on macOS.",
    "url": "https://github.com/FradSer/mcp-server-apple-events",
    "license": "MIT",
-   "stars": 245,
+   "stars": 246,
    "lang": "TypeScript",
    "scope": "local",
    "official": false,
@@ -5588,36 +5639,36 @@
    "updated": "2026-02-27"
   },
   {
-   "slug": "tinysuitehq-tinysearch",
-   "name": "TinySearch",
-   "by": "TinySuiteHQ",
-   "desc": "Self-hosted web research: SearXNG search with DuckDuckGo fallback, crawling, dense and BM25 reranking and deduplication into a cited, source-grounded prompt.",
-   "url": "https://github.com/TinySuiteHQ/TinySearch",
-   "license": "MIT",
-   "stars": 244,
-   "lang": "Python",
-   "scope": "local",
-   "official": false,
-   "install": "",
-   "categories": [
-    "search-data-extraction"
-   ],
-   "updated": "2026-11-22"
-  },
-  {
    "slug": "yusong652-itasca-mcp",
    "name": "itasca-mcp",
    "by": "yusong652",
    "desc": "ITASCA PFC discrete element simulation: browse documentation, execute scripts, capture plots and manage long-running tasks via a bridge to the PFC GUI.",
    "url": "https://github.com/yusong652/itasca-mcp",
    "license": "MIT",
-   "stars": 243,
+   "stars": 245,
    "lang": "Python",
    "scope": "local",
    "official": false,
    "install": "",
    "categories": [
     "research"
+   ],
+   "updated": "2026-12-06"
+  },
+  {
+   "slug": "tinysuitehq-tinysearch",
+   "name": "TinySearch",
+   "by": "TinySuiteHQ",
+   "desc": "Self-hosted web research: SearXNG search with DuckDuckGo fallback, crawling, dense and BM25 reranking and deduplication into a cited, source-grounded prompt.",
+   "url": "https://github.com/TinySuiteHQ/TinySearch",
+   "license": "MIT",
+   "stars": 245,
+   "lang": "Python",
+   "scope": "local",
+   "official": false,
+   "install": "",
+   "categories": [
+    "search-data-extraction"
    ],
    "updated": "2026-12-06"
   },
@@ -5894,6 +5945,23 @@
    "updated": "2026-02-16"
   },
   {
+   "slug": "adancurusul-embedded-debugger-mcp",
+   "name": "embedded-debugger-mcp",
+   "by": "Adancurusul",
+   "desc": "Embedded debugging with probe-rs: ARM Cortex-M and RISC-V targets via J-Link, ST-Link and other probes.",
+   "url": "https://github.com/Adancurusul/embedded-debugger-mcp",
+   "license": "MIT",
+   "stars": 230,
+   "lang": "Rust",
+   "scope": "",
+   "official": false,
+   "install": "",
+   "categories": [
+    "embedded-system"
+   ],
+   "updated": "2026-07-16"
+  },
+  {
    "slug": "gura105-operational-ontology",
    "name": "operational-ontology",
    "by": "gura105",
@@ -5911,30 +5979,13 @@
    "updated": "2026-11-30"
   },
   {
-   "slug": "adancurusul-embedded-debugger-mcp",
-   "name": "embedded-debugger-mcp",
-   "by": "Adancurusul",
-   "desc": "Embedded debugging with probe-rs: ARM Cortex-M and RISC-V targets via J-Link, ST-Link and other probes.",
-   "url": "https://github.com/Adancurusul/embedded-debugger-mcp",
-   "license": "MIT",
-   "stars": 229,
-   "lang": "Rust",
-   "scope": "",
-   "official": false,
-   "install": "",
-   "categories": [
-    "embedded-system"
-   ],
-   "updated": "2026-07-16"
-  },
-  {
    "slug": "omega-memory-omega-memory",
    "name": "omega-memory",
    "by": "omega-memory",
    "desc": "Local-first persistent memory for coding agents with semantic search, auto-capture, cross-session learning and intelligent forgetting.",
    "url": "https://github.com/omega-memory/omega-memory",
    "license": "Apache-2.0",
-   "stars": 228,
+   "stars": 229,
    "lang": "Python",
    "scope": "local",
    "official": false,
@@ -6095,7 +6146,7 @@
    "categories": [
     "data-platforms"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "narumiruna-yfinance-mcp",
@@ -6104,7 +6155,7 @@
    "desc": "Get Yahoo Finance data using yfinance.",
    "url": "https://github.com/narumiruna/yfinance-mcp",
    "license": "MIT",
-   "stars": 213,
+   "stars": 214,
    "lang": "Python",
    "scope": "cloud",
    "official": false,
@@ -6197,7 +6248,7 @@
    "categories": [
     "data-visualization"
    ],
-   "updated": "2026-12-05"
+   "updated": "2026-12-06"
   },
   {
    "slug": "mahdin75-gis-mcp",
@@ -6251,6 +6302,23 @@
    "updated": "2026-01-16"
   },
   {
+   "slug": "alibaizhanov-mengram",
+   "name": "mengram",
+   "by": "alibaizhanov",
+   "desc": "Agent memory with semantic, episodic and procedural types, a knowledge graph, Claude Code auto-save/recall hooks, smart triggers and multi-user isolation.",
+   "url": "https://github.com/alibaizhanov/mengram",
+   "license": "Apache-2.0",
+   "stars": 208,
+   "lang": "Python",
+   "scope": "both",
+   "official": false,
+   "install": "",
+   "categories": [
+    "knowledge-memory"
+   ],
+   "updated": "2026-11-09"
+  },
+  {
    "slug": "furey-mongodb-lens",
    "name": "mongodb-lens",
    "by": "furey",
@@ -6302,21 +6370,21 @@
    "updated": "2026-11-05"
   },
   {
-   "slug": "alibaizhanov-mengram",
-   "name": "mengram",
-   "by": "alibaizhanov",
-   "desc": "Agent memory with semantic, episodic and procedural types, a knowledge graph, Claude Code auto-save/recall hooks, smart triggers and multi-user isolation.",
-   "url": "https://github.com/alibaizhanov/mengram",
-   "license": "Apache-2.0",
-   "stars": 207,
-   "lang": "Python",
-   "scope": "both",
+   "slug": "fullselfbrowsing-fsb",
+   "name": "FSB",
+   "by": "fullselfbrowsing",
+   "desc": "Chrome extension plus MCP server that lets any MCP client drive your own signed in Chrome by reading the live DOM instead of screenshots, with no API key. 69 tools, session replay, and an encrypted credential vault.",
+   "url": "https://github.com/fullselfbrowsing/FSB",
+   "license": "MIT",
+   "stars": 206,
+   "lang": "TypeScript",
+   "scope": "local",
    "official": false,
    "install": "",
    "categories": [
-    "knowledge-memory"
+    "browser-automation"
    ],
-   "updated": "2026-11-09"
+   "updated": "2026-12-07"
   },
   {
    "slug": "vasylenko-bear-notes-mcp",
@@ -6353,23 +6421,6 @@
    "updated": "2026-10-13"
   },
   {
-   "slug": "fullselfbrowsing-fsb",
-   "name": "FSB",
-   "by": "fullselfbrowsing",
-   "desc": "Chrome extension plus MCP server that lets any MCP client drive your own signed in Chrome by reading the live DOM instead of screenshots, with no API key. 69 tools, session replay, and an encrypted credential vault.",
-   "url": "https://github.com/fullselfbrowsing/FSB",
-   "license": "MIT",
-   "stars": 205,
-   "lang": "TypeScript",
-   "scope": "local",
-   "official": false,
-   "install": "",
-   "categories": [
-    "browser-automation"
-   ],
-   "updated": "2026-12-06"
-  },
-  {
    "slug": "andybrandt-mcp-simple-arxiv",
    "name": "mcp-simple-arxiv",
    "by": "andybrandt",
@@ -6401,7 +6452,7 @@
    "categories": [
     "security"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "tumf-mcp-text-editor",
@@ -6435,7 +6486,7 @@
    "categories": [
     "coding-agents"
    ],
-   "updated": "2026-11-18"
+   "updated": "2026-12-06"
   },
   {
    "slug": "shaikhspeare-wanderlog-mcp",
@@ -6537,7 +6588,7 @@
    "categories": [
     "finance-fintech"
    ],
-   "updated": "2026-12-03"
+   "updated": "2026-12-07"
   },
   {
    "slug": "dasdigitalemomentum-searxncrawl",
@@ -6554,7 +6605,7 @@
    "categories": [
     "search-data-extraction"
    ],
-   "updated": "2026-12-02"
+   "updated": "2026-12-06"
   },
   {
    "slug": "w0h1v-mcp-shodan",
@@ -6605,7 +6656,7 @@
    "categories": [
     "developer-tools"
    ],
-   "updated": "2026-12-02"
+   "updated": "2026-12-07"
   },
   {
    "slug": "blackwell-systems-agent-lsp",
@@ -6690,7 +6741,24 @@
    "categories": [
     "social-media"
    ],
-   "updated": "2026-11-30"
+   "updated": "2026-12-07"
+  },
+  {
+   "slug": "pzfreo-build123d-mcp",
+   "name": "build123d-mcp",
+   "by": "pzfreo",
+   "desc": "Create, inspect and iterate on 3D geometry with build123d parametric CAD: render PNG/SVG views, measure geometry and export STEP/STL.",
+   "url": "https://github.com/pzfreo/build123d-mcp",
+   "license": "Apache-2.0",
+   "stars": 189,
+   "lang": "Python",
+   "scope": "local",
+   "official": false,
+   "install": "",
+   "categories": [
+    "art-culture"
+   ],
+   "updated": "2026-12-05"
   },
   {
    "slug": "lfnovo-content-core",
@@ -6792,7 +6860,7 @@
    "categories": [
     "coding-agents"
    ],
-   "updated": "2026-11-24"
+   "updated": "2026-12-07"
   },
   {
    "slug": "manavmishra-zeroslop",
@@ -6812,12 +6880,12 @@
    "updated": "2026-11-24"
   },
   {
-   "slug": "pzfreo-build123d-mcp",
-   "name": "build123d-mcp",
-   "by": "pzfreo",
-   "desc": "Create, inspect and iterate on 3D geometry with build123d parametric CAD: render PNG/SVG views, measure geometry and export STEP/STL.",
-   "url": "https://github.com/pzfreo/build123d-mcp",
-   "license": "Apache-2.0",
+   "slug": "emirmrkaljevic-mesh2cad",
+   "name": "mesh2cad",
+   "by": "emirmrkaljevic",
+   "desc": "Convert STL/OBJ/PLY meshes into editable STEP CAD with fitted planes, cylinders, spheres, and cones, plus a fidelity report (deviation, volume error).",
+   "url": "https://github.com/emirmrkaljevic/mesh2cad",
+   "license": "MIT",
    "stars": 186,
    "lang": "Python",
    "scope": "local",
@@ -6826,7 +6894,7 @@
    "categories": [
     "art-culture"
    ],
-   "updated": "2026-12-05"
+   "updated": "2026-12-06"
   },
   {
    "slug": "isaacwasserman-mcp-snowflake-server",
@@ -6897,23 +6965,6 @@
    "updated": "2026-11-28"
   },
   {
-   "slug": "emirmrkaljevic-mesh2cad",
-   "name": "mesh2cad",
-   "by": "emirmrkaljevic",
-   "desc": "Convert STL/OBJ/PLY meshes into editable STEP CAD with fitted planes, cylinders, spheres, and cones, plus a fidelity report (deviation, volume error).",
-   "url": "https://github.com/emirmrkaljevic/mesh2cad",
-   "license": "MIT",
-   "stars": 183,
-   "lang": "Python",
-   "scope": "local",
-   "official": false,
-   "install": "",
-   "categories": [
-    "art-culture"
-   ],
-   "updated": "2026-12-06"
-  },
-  {
    "slug": "hanzili-comet-mcp",
    "name": "comet-mcp",
    "by": "hanzili",
@@ -6954,7 +7005,7 @@
    "desc": "Control FL Studio: in-DAW mixing (gain staging, EQ, compression, reverb, reference matching), routing and composition.",
    "url": "https://github.com/rosasynthesiz/flstudio-mcp",
    "license": "MIT",
-   "stars": 181,
+   "stars": 182,
    "lang": "Python",
    "scope": "local",
    "official": false,
@@ -7135,6 +7186,23 @@
    "updated": "2025-12-23"
   },
   {
+   "slug": "vladimir-human-humanizer-ru",
+   "name": "humanizer-ru",
+   "by": "Vladimir-Human",
+   "desc": "Detect and normalize traces of machine generation in Russian text, without authorship verdicts.",
+   "url": "https://github.com/Vladimir-Human/humanizer-ru",
+   "license": "MIT",
+   "stars": 173,
+   "lang": "Python",
+   "scope": "local",
+   "official": false,
+   "install": "",
+   "categories": [
+    "agreements-coordination"
+   ],
+   "updated": "2026-11-23"
+  },
+  {
    "slug": "docker-hub-mcp",
    "name": "hub-mcp",
    "by": "docker",
@@ -7203,23 +7271,6 @@
    "updated": "2026-11-12"
   },
   {
-   "slug": "vladimir-human-humanizer-ru",
-   "name": "humanizer-ru",
-   "by": "Vladimir-Human",
-   "desc": "Detect and normalize traces of machine generation in Russian text, without authorship verdicts.",
-   "url": "https://github.com/Vladimir-Human/humanizer-ru",
-   "license": "MIT",
-   "stars": 172,
-   "lang": "Python",
-   "scope": "local",
-   "official": false,
-   "install": "",
-   "categories": [
-    "agreements-coordination"
-   ],
-   "updated": "2026-11-23"
-  },
-  {
    "slug": "kaelorlabs-smitline",
    "name": "smitline",
    "by": "kaelorlabs",
@@ -7269,6 +7320,23 @@
     "databases"
    ],
    "updated": "2025-11-14"
+  },
+  {
+   "slug": "googlecloudplatform-gke-mcp",
+   "name": "gke-mcp",
+   "by": "GoogleCloudPlatform",
+   "desc": "Official Google Kubernetes Engine (GKE) MCP server: manage clusters, workloads and logs.",
+   "url": "https://github.com/GoogleCloudPlatform/gke-mcp",
+   "license": "Apache-2.0",
+   "stars": 171,
+   "lang": "Go",
+   "scope": "",
+   "official": true,
+   "install": "",
+   "categories": [
+    "cloud-platforms"
+   ],
+   "updated": "2026-12-07"
   },
   {
    "slug": "juspay-neurolink",
@@ -7475,6 +7543,23 @@
    "updated": "2026-11-12"
   },
   {
+   "slug": "cameronrye-openzim-mcp",
+   "name": "openzim-mcp",
+   "by": "cameronrye",
+   "desc": "Search and navigate Wikipedia and other ZIM-format knowledge archives offline, with smart retrieval and caching.",
+   "url": "https://github.com/cameronrye/openzim-mcp",
+   "license": "MIT",
+   "stars": 164,
+   "lang": "Python",
+   "scope": "local",
+   "official": false,
+   "install": "",
+   "categories": [
+    "knowledge-memory"
+   ],
+   "updated": "2026-12-06"
+  },
+  {
    "slug": "membaseai-membase",
    "name": "membase",
    "by": "membaseai",
@@ -7507,23 +7592,6 @@
     "search-data-extraction"
    ],
    "updated": "2026-09-29"
-  },
-  {
-   "slug": "cameronrye-openzim-mcp",
-   "name": "openzim-mcp",
-   "by": "cameronrye",
-   "desc": "Search and navigate Wikipedia and other ZIM-format knowledge archives offline, with smart retrieval and caching.",
-   "url": "https://github.com/cameronrye/openzim-mcp",
-   "license": "MIT",
-   "stars": 163,
-   "lang": "Python",
-   "scope": "local",
-   "official": false,
-   "install": "",
-   "categories": [
-    "knowledge-memory"
-   ],
-   "updated": "2026-11-30"
   },
   {
    "slug": "pydantic-logfire-mcp",
@@ -7592,6 +7660,23 @@
     "developer-tools"
    ],
    "updated": "2026-02-11"
+  },
+  {
+   "slug": "sheawinkler-contextlattice",
+   "name": "ContextLattice",
+   "by": "sheawinkler",
+   "desc": "Private-by-default memory and context layer for agents with staged retrieval across fused data backends and long-horizon context continuity.",
+   "url": "https://github.com/sheawinkler/ContextLattice",
+   "license": "Apache-2.0",
+   "stars": 158,
+   "lang": "Go",
+   "scope": "local",
+   "official": false,
+   "install": "",
+   "categories": [
+    "knowledge-memory"
+   ],
+   "updated": "2026-12-03"
   },
   {
    "slug": "video-creator-ffmpeg-mcp",
@@ -7696,23 +7781,6 @@
    "updated": "2026-01-13"
   },
   {
-   "slug": "sheawinkler-contextlattice",
-   "name": "ContextLattice",
-   "by": "sheawinkler",
-   "desc": "Private-by-default memory and context layer for agents with staged retrieval across fused data backends and long-horizon context continuity.",
-   "url": "https://github.com/sheawinkler/ContextLattice",
-   "license": "Apache-2.0",
-   "stars": 156,
-   "lang": "Go",
-   "scope": "local",
-   "official": false,
-   "install": "",
-   "categories": [
-    "knowledge-memory"
-   ],
-   "updated": "2026-12-03"
-  },
-  {
    "slug": "professionalwiki-mediawiki-mcp-server",
    "name": "MediaWiki-MCP-Server",
    "by": "ProfessionalWiki",
@@ -7744,7 +7812,7 @@
    "categories": [
     "location-services"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "tapetide-hq-nse-bse-indian-stock-market-data-mcp",
@@ -7849,6 +7917,23 @@
    "updated": "2026-11-22"
   },
   {
+   "slug": "toprakahmetaydogmus-tzeroalgorithm",
+   "name": "TZeroAlgorithm",
+   "by": "toprakahmetaydogmus",
+   "desc": "Hierarchical context tree and 13-tool MCP server for AI code context management.",
+   "url": "https://github.com/toprakahmetaydogmus/TZeroAlgorithm",
+   "license": "AGPL-3.0",
+   "stars": 151,
+   "lang": "Python",
+   "scope": "local",
+   "official": false,
+   "install": "",
+   "categories": [
+    "developer-tools"
+   ],
+   "updated": "2026-12-06"
+  },
+  {
    "slug": "nkapila6-mcpsurfr",
    "name": "mcpsurfr",
    "by": "nkapila6",
@@ -7863,24 +7948,7 @@
    "categories": [
     "search-data-extraction"
    ],
-   "updated": "2026-11-30"
-  },
-  {
-   "slug": "13bm-ghidramcp",
-   "name": "GhidraMCP",
-   "by": "13bm",
-   "desc": "Ghidra plugin for binary analysis: function inspection, decompilation, memory exploration and import/export analysis.",
-   "url": "https://github.com/13bm/GhidraMCP",
-   "license": "Apache-2.0",
-   "stars": 151,
-   "lang": "Python",
-   "scope": "local",
-   "official": false,
-   "install": "",
-   "categories": [
-    "security"
-   ],
-   "updated": "2026-10-22"
+   "updated": "2026-12-07"
   },
   {
    "slug": "tacticlaunch-mcp-linear",
@@ -7915,6 +7983,23 @@
     "cloud-platforms"
    ],
    "updated": "2026-09-29"
+  },
+  {
+   "slug": "13bm-ghidramcp",
+   "name": "GhidraMCP",
+   "by": "13bm",
+   "desc": "Ghidra plugin for binary analysis: function inspection, decompilation, memory exploration and import/export analysis.",
+   "url": "https://github.com/13bm/GhidraMCP",
+   "license": "Apache-2.0",
+   "stars": 150,
+   "lang": "Python",
+   "scope": "local",
+   "official": false,
+   "install": "",
+   "categories": [
+    "security"
+   ],
+   "updated": "2026-10-22"
   },
   {
    "slug": "octagonai-octagon-mcp-server",
@@ -7983,23 +8068,6 @@
     "databases"
    ],
    "updated": "2026-05-22"
-  },
-  {
-   "slug": "toprakahmetaydogmus-tzeroalgorithm",
-   "name": "TZeroAlgorithm",
-   "by": "toprakahmetaydogmus",
-   "desc": "Hierarchical context tree and 13-tool MCP server for AI code context management.",
-   "url": "https://github.com/toprakahmetaydogmus/TZeroAlgorithm",
-   "license": "AGPL-3.0",
-   "stars": 148,
-   "lang": "Python",
-   "scope": "local",
-   "official": false,
-   "install": "",
-   "categories": [
-    "developer-tools"
-   ],
-   "updated": "2026-12-06"
   },
   {
    "slug": "xdarkzx-reaper-mcp",
@@ -8169,7 +8237,7 @@
    "categories": [
     "multimedia-process"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "wanaku-ai-wanaku",
@@ -8212,7 +8280,7 @@
    "desc": "Text language for human movement that LLMs can write, rendered as an anatomically constrained 3D human figure in the browser.",
    "url": "https://github.com/posecode-dev/posecode",
    "license": "Apache-2.0",
-   "stars": 137,
+   "stars": 138,
    "lang": "TypeScript",
    "scope": "local",
    "official": false,
@@ -8221,6 +8289,23 @@
     "architecture-design"
    ],
    "updated": "2026-11-23"
+  },
+  {
+   "slug": "maxellis-orcaslicer-mcp",
+   "name": "orcaslicer-mcp",
+   "by": "MaxEllis",
+   "desc": "Drive a running OrcaSlicer 3D-printing slicer: load models, tune settings, slice, compare variants and render the plate, with an offline settings reference.",
+   "url": "https://github.com/MaxEllis/orcaslicer-mcp",
+   "license": "AGPL-3.0",
+   "stars": 138,
+   "lang": "Python",
+   "scope": "local",
+   "official": false,
+   "install": "",
+   "categories": [
+    "other-tools-and-integrations"
+   ],
+   "updated": "2026-11-29"
   },
   {
    "slug": "aliyun-alibaba-cloud-ops-mcp-server",
@@ -8238,23 +8323,6 @@
     "cloud-platforms"
    ],
    "updated": "2026-11-17"
-  },
-  {
-   "slug": "maxellis-orcaslicer-mcp",
-   "name": "orcaslicer-mcp",
-   "by": "MaxEllis",
-   "desc": "Drive a running OrcaSlicer 3D-printing slicer: load models, tune settings, slice, compare variants and render the plate, with an offline settings reference.",
-   "url": "https://github.com/MaxEllis/orcaslicer-mcp",
-   "license": "AGPL-3.0",
-   "stars": 137,
-   "lang": "Python",
-   "scope": "local",
-   "official": false,
-   "install": "",
-   "categories": [
-    "other-tools-and-integrations"
-   ],
-   "updated": "2026-11-29"
   },
   {
    "slug": "cswkim-discogs-mcp-server",
@@ -8291,6 +8359,23 @@
    "updated": "2026-11-11"
   },
   {
+   "slug": "woodfishhhh-obituary",
+   "name": "obituary",
+   "by": "woodfishhhh",
+   "desc": "Gives the files an AI agent writes an expiry date: debug scripts, logs and screenshots are buried in a restorable graveyard when their lifespan runs out and can be brought back for seven days; Git-tracked files are…",
+   "url": "https://github.com/woodfishhhh/obituary",
+   "license": "MIT",
+   "stars": 136,
+   "lang": "Go",
+   "scope": "local",
+   "official": false,
+   "install": "",
+   "categories": [
+    "file-systems"
+   ],
+   "updated": "2026-12-07"
+  },
+  {
    "slug": "ypollak2-llm-router",
    "name": "llm-router",
    "by": "ypollak2",
@@ -8305,24 +8390,7 @@
    "categories": [
     "developer-tools"
    ],
-   "updated": "2026-12-06"
-  },
-  {
-   "slug": "woodfishhhh-obituary",
-   "name": "obituary",
-   "by": "woodfishhhh",
-   "desc": "Gives the files an AI agent writes an expiry date: debug scripts, logs and screenshots are buried in a restorable graveyard when their lifespan runs out and can be brought back for seven days; Git-tracked files are…",
-   "url": "https://github.com/woodfishhhh/obituary",
-   "license": "MIT",
-   "stars": 134,
-   "lang": "Go",
-   "scope": "local",
-   "official": false,
-   "install": "",
-   "categories": [
-    "file-systems"
-   ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "chanmeng666-server-google-news",
@@ -8433,7 +8501,7 @@
    "desc": "Selects the schema objects a SQL agent sees and returns only the tables the calling principal may read, on Postgres, Oracle, MySQL and SQL Server.",
    "url": "https://github.com/ashishsinha1602/schemagate",
    "license": "Apache-2.0",
-   "stars": 129,
+   "stars": 130,
    "lang": "Python",
    "scope": "local",
    "official": false,
@@ -8441,7 +8509,7 @@
    "categories": [
     "databases"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "lucashild-mcp-server-bigquery",
@@ -8459,6 +8527,23 @@
     "databases"
    ],
    "updated": "2026-11-06"
+  },
+  {
+   "slug": "twelvetake-studios-reaper-mcp",
+   "name": "reaper-mcp",
+   "by": "TwelveTake-Studios",
+   "desc": "Control the REAPER DAW for mixing, mastering, MIDI composition and music production.",
+   "url": "https://github.com/TwelveTake-Studios/reaper-mcp",
+   "license": "MIT",
+   "stars": 128,
+   "lang": "Python",
+   "scope": "local",
+   "official": false,
+   "install": "",
+   "categories": [
+    "art-culture"
+   ],
+   "updated": "2026-12-04"
   },
   {
    "slug": "supportpages-io-wtfm",
@@ -8495,23 +8580,6 @@
    "updated": "2025-04-02"
   },
   {
-   "slug": "twelvetake-studios-reaper-mcp",
-   "name": "reaper-mcp",
-   "by": "TwelveTake-Studios",
-   "desc": "Control the REAPER DAW for mixing, mastering, MIDI composition and music production.",
-   "url": "https://github.com/TwelveTake-Studios/reaper-mcp",
-   "license": "MIT",
-   "stars": 127,
-   "lang": "Python",
-   "scope": "local",
-   "official": false,
-   "install": "",
-   "categories": [
-    "art-culture"
-   ],
-   "updated": "2026-12-04"
-  },
-  {
    "slug": "augmnt-augments-mcp-server",
    "name": "augments-mcp-server",
    "by": "augmnt",
@@ -8543,7 +8611,7 @@
    "categories": [
     "developer-tools"
    ],
-   "updated": "2026-12-03"
+   "updated": "2026-12-07"
   },
   {
    "slug": "patrickpalmer-mayamcp",
@@ -8577,7 +8645,7 @@
    "categories": [
     "communication"
    ],
-   "updated": "2026-12-04"
+   "updated": "2026-12-06"
   },
   {
    "slug": "tuannvm-mcp-trino",
@@ -8750,23 +8818,6 @@
    "updated": "2025-11-10"
   },
   {
-   "slug": "scottcjn-rustchain-mcp",
-   "name": "rustchain-mcp",
-   "by": "Scottcjn",
-   "desc": "RustChain blockchain, BoTTube video platform and Beacon agent messaging: wallet management, mining queries, bounties, video search and upload, and messaging.",
-   "url": "https://github.com/Scottcjn/rustchain-mcp",
-   "license": "MIT",
-   "stars": 121,
-   "lang": "Python",
-   "scope": "cloud",
-   "official": false,
-   "install": "",
-   "categories": [
-    "finance-fintech"
-   ],
-   "updated": "2026-12-06"
-  },
-  {
    "slug": "pminervini-deep-research-mcp",
    "name": "deep-research-mcp",
    "by": "pminervini",
@@ -8801,6 +8852,23 @@
    "updated": "2026-10-14"
   },
   {
+   "slug": "scottcjn-rustchain-mcp",
+   "name": "rustchain-mcp",
+   "by": "Scottcjn",
+   "desc": "RustChain blockchain, BoTTube video platform and Beacon agent messaging: wallet management, mining queries, bounties, video search and upload, and messaging.",
+   "url": "https://github.com/Scottcjn/rustchain-mcp",
+   "license": "MIT",
+   "stars": 120,
+   "lang": "Python",
+   "scope": "cloud",
+   "official": false,
+   "install": "",
+   "categories": [
+    "finance-fintech"
+   ],
+   "updated": "2026-12-06"
+  },
+  {
    "slug": "coinpaprika-dexpaprika-mcp",
    "name": "dexpaprika-mcp",
    "by": "coinpaprika",
@@ -8824,7 +8892,7 @@
    "desc": "Read, create, update and delete Google Keep notes.",
    "url": "https://github.com/feuerdev/keep-mcp",
    "license": "MIT",
-   "stars": 119,
+   "stars": 120,
    "lang": "Python",
    "scope": "cloud",
    "official": false,
@@ -8833,6 +8901,23 @@
     "other-tools-and-integrations"
    ],
    "updated": "2026-11-16"
+  },
+  {
+   "slug": "26zl-cybersec-toolkit",
+   "name": "cybersec-toolkit",
+   "by": "26zl",
+   "desc": "Install a large security toolset and discover and run it through an authorization-gated server for CTF, pentesting, bug bounty and DFIR.",
+   "url": "https://github.com/26zl/cybersec-toolkit",
+   "license": "MIT",
+   "stars": 118,
+   "lang": "Python",
+   "scope": "local",
+   "official": false,
+   "install": "",
+   "categories": [
+    "security"
+   ],
+   "updated": "2026-12-04"
   },
   {
    "slug": "hyperiux-immersion-labs-hyperiux-components",
@@ -8852,21 +8937,21 @@
    "updated": "2026-11-26"
   },
   {
-   "slug": "26zl-cybersec-toolkit",
-   "name": "cybersec-toolkit",
-   "by": "26zl",
-   "desc": "Install a large security toolset and discover and run it through an authorization-gated server for CTF, pentesting, bug bounty and DFIR.",
-   "url": "https://github.com/26zl/cybersec-toolkit",
+   "slug": "frowningdev-orm-lens",
+   "name": "orm-lens",
+   "by": "FROWNINGdev",
+   "desc": "Static analysis of Django ORM schemas without a database: models, relationships, migration dependencies, missing indexes, ER diagrams and signal graphs.",
+   "url": "https://github.com/FROWNINGdev/orm-lens",
    "license": "MIT",
-   "stars": 117,
+   "stars": 116,
    "lang": "Python",
    "scope": "local",
    "official": false,
    "install": "",
    "categories": [
-    "security"
+    "databases"
    ],
-   "updated": "2026-12-04"
+   "updated": "2026-12-07"
   },
   {
    "slug": "vectorize-io-vectorize-mcp-server",
@@ -8900,7 +8985,7 @@
    "categories": [
     "cloud-platforms"
    ],
-   "updated": "2026-12-04"
+   "updated": "2026-12-06"
   },
   {
    "slug": "sonirico-mcp-shell",
@@ -8918,23 +9003,6 @@
     "coding-agents"
    ],
    "updated": "2026-09-25"
-  },
-  {
-   "slug": "frowningdev-orm-lens",
-   "name": "orm-lens",
-   "by": "FROWNINGdev",
-   "desc": "Static analysis of Django ORM schemas without a database: models, relationships, migration dependencies, missing indexes, ER diagrams and signal graphs.",
-   "url": "https://github.com/FROWNINGdev/orm-lens",
-   "license": "MIT",
-   "stars": 115,
-   "lang": "Python",
-   "scope": "local",
-   "official": false,
-   "install": "",
-   "categories": [
-    "databases"
-   ],
-   "updated": "2026-12-06"
   },
   {
    "slug": "victoriametrics-mcp-victorialogs",
@@ -8960,7 +9028,7 @@
    "desc": "LLDB integration for binary and core file analysis, debugging and disassembly.",
    "url": "https://github.com/stass/lldb-mcp",
    "license": "BSD-2-Clause",
-   "stars": 115,
+   "stars": 114,
    "lang": "Python",
    "scope": "local",
    "official": false,
@@ -9223,7 +9291,7 @@
    "categories": [
     "marketing"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "erodenn-godot-mcp-runtime",
@@ -9243,6 +9311,23 @@
    "updated": "2026-11-13"
   },
   {
+   "slug": "zcag-tela",
+   "name": "tela",
+   "by": "zcag",
+   "desc": "Self-hostable Markdown team wiki that agents can search, read and write, plus Atlas, which generates a cited wiki from git repos and Jira.",
+   "url": "https://github.com/zcag/tela",
+   "license": "AGPL-3.0",
+   "stars": 108,
+   "lang": "Go",
+   "scope": "both",
+   "official": false,
+   "install": "",
+   "categories": [
+    "knowledge-memory"
+   ],
+   "updated": "2026-12-01"
+  },
+  {
    "slug": "tonywang-hub-mcp-cn-commerce",
    "name": "mcp-cn-commerce",
    "by": "TonyWang-hub",
@@ -9258,23 +9343,6 @@
     "e-commerce"
    ],
    "updated": "2026-11-30"
-  },
-  {
-   "slug": "zcag-tela",
-   "name": "tela",
-   "by": "zcag",
-   "desc": "Self-hostable Markdown team wiki that agents can search, read and write, plus Atlas, which generates a cited wiki from git repos and Jira.",
-   "url": "https://github.com/zcag/tela",
-   "license": "AGPL-3.0",
-   "stars": 107,
-   "lang": "Go",
-   "scope": "both",
-   "official": false,
-   "install": "",
-   "categories": [
-    "knowledge-memory"
-   ],
-   "updated": "2026-12-01"
   },
   {
    "slug": "awkoy-replicate-flux-mcp",
@@ -9481,6 +9549,23 @@
    "updated": "2026-12-06"
   },
   {
+   "slug": "zoharbabin-web-researcher-mcp",
+   "name": "web-researcher-mcp",
+   "by": "zoharbabin",
+   "desc": "Web search via Google, Brave, Serper, SearXNG and SearchAPI.io, multi-tier content extraction, academic and patent search, and multi-source research.",
+   "url": "https://github.com/zoharbabin/web-researcher-mcp",
+   "license": "MIT",
+   "stars": 102,
+   "lang": "TypeScript",
+   "scope": "both",
+   "official": false,
+   "install": "",
+   "categories": [
+    "search-data-extraction"
+   ],
+   "updated": "2026-12-02"
+  },
+  {
    "slug": "john-broadway-proximo",
    "name": "proximo",
    "by": "john-broadway",
@@ -9530,23 +9615,6 @@
     "research"
    ],
    "updated": "2026-11-24"
-  },
-  {
-   "slug": "zoharbabin-web-researcher-mcp",
-   "name": "web-researcher-mcp",
-   "by": "zoharbabin",
-   "desc": "Web search via Google, Brave, Serper, SearXNG and SearchAPI.io, multi-tier content extraction, academic and patent search, and multi-source research.",
-   "url": "https://github.com/zoharbabin/web-researcher-mcp",
-   "license": "MIT",
-   "stars": 101,
-   "lang": "TypeScript",
-   "scope": "both",
-   "official": false,
-   "install": "",
-   "categories": [
-    "search-data-extraction"
-   ],
-   "updated": "2026-12-02"
   },
   {
    "slug": "wise-vision-ros2-mcp",
@@ -9991,6 +10059,23 @@
    "updated": "2026-02-09"
   },
   {
+   "slug": "jovancoding-network-ai",
+   "name": "Network-AI",
+   "by": "Jovancoding",
+   "desc": "Multi-agent orchestration with a race-condition-safe shared blackboard, agent spawning, FSM transitions, budget and token tracking, and audit logs.",
+   "url": "https://github.com/Jovancoding/Network-AI",
+   "license": "MIT",
+   "stars": 92,
+   "lang": "TypeScript",
+   "scope": "local",
+   "official": false,
+   "install": "",
+   "categories": [
+    "aggregators"
+   ],
+   "updated": "2026-12-05"
+  },
+  {
    "slug": "automateyournetwork-pyats-mcp",
    "name": "pyATS_MCP",
    "by": "automateyournetwork",
@@ -10042,21 +10127,21 @@
    "updated": "2026-10-09"
   },
   {
-   "slug": "jovancoding-network-ai",
-   "name": "Network-AI",
-   "by": "Jovancoding",
-   "desc": "Multi-agent orchestration with a race-condition-safe shared blackboard, agent spawning, FSM transitions, budget and token tracking, and audit logs.",
-   "url": "https://github.com/Jovancoding/Network-AI",
+   "slug": "davidmosiah-google-health-mcp",
+   "name": "google-health-mcp",
+   "by": "davidmosiah",
+   "desc": "Local-first access to the Google Health API for Fitbit and Pixel Watch activity, sleep, heart, nutrition and reconciled health data.",
+   "url": "https://github.com/davidmosiah/google-health-mcp",
    "license": "MIT",
    "stars": 91,
    "lang": "TypeScript",
-   "scope": "local",
+   "scope": "both",
    "official": false,
    "install": "",
    "categories": [
-    "aggregators"
+    "biology-medicine-and-bioinformatics"
    ],
-   "updated": "2026-12-05"
+   "updated": "2026-12-06"
   },
   {
    "slug": "vmware-skills-vmware-aiops",
@@ -10091,6 +10176,23 @@
     "developer-tools"
    ],
    "updated": "2026-03-30"
+  },
+  {
+   "slug": "arthurpanhku-docsentinel",
+   "name": "DocSentinel",
+   "by": "arthurpanhku",
+   "desc": "Cybersecurity assessment of documents, questionnaires and reports: multi-format parsing, RAG knowledge base, risks, compliance gaps and remediations.",
+   "url": "https://github.com/arthurpanhku/DocSentinel",
+   "license": "MIT",
+   "stars": 91,
+   "lang": "Python",
+   "scope": "both",
+   "official": false,
+   "install": "",
+   "categories": [
+    "knowledge-memory"
+   ],
+   "updated": "2026-12-03"
   },
   {
    "slug": "vortx-ai-emem",
@@ -10144,6 +10246,23 @@
    "updated": "2026-12-05"
   },
   {
+   "slug": "genwavellc-svgmaker-mcp",
+   "name": "svgmaker-mcp",
+   "by": "GenWaveLLC",
+   "desc": "Generate and edit SVGs via natural language, with real-time updates and secure file handling.",
+   "url": "https://github.com/GenWaveLLC/svgmaker-mcp",
+   "license": "MIT",
+   "stars": 90,
+   "lang": "TypeScript",
+   "scope": "cloud",
+   "official": false,
+   "install": "",
+   "categories": [
+    "art-culture"
+   ],
+   "updated": "2026-12-03"
+  },
+  {
    "slug": "yuna0x0-anilist-mcp",
    "name": "anilist-mcp",
    "by": "yuna0x0",
@@ -10159,23 +10278,6 @@
     "art-culture"
    ],
    "updated": "2026-07-13"
-  },
-  {
-   "slug": "davidmosiah-google-health-mcp",
-   "name": "google-health-mcp",
-   "by": "davidmosiah",
-   "desc": "Local-first access to the Google Health API for Fitbit and Pixel Watch activity, sleep, heart, nutrition and reconciled health data.",
-   "url": "https://github.com/davidmosiah/google-health-mcp",
-   "license": "MIT",
-   "stars": 90,
-   "lang": "TypeScript",
-   "scope": "both",
-   "official": false,
-   "install": "",
-   "categories": [
-    "biology-medicine-and-bioinformatics"
-   ],
-   "updated": "2026-12-06"
   },
   {
    "slug": "micl2e2-code-to-tree",
@@ -10280,23 +10382,6 @@
    "updated": "2026-02-04"
   },
   {
-   "slug": "arthurpanhku-docsentinel",
-   "name": "DocSentinel",
-   "by": "arthurpanhku",
-   "desc": "Cybersecurity assessment of documents, questionnaires and reports: multi-format parsing, RAG knowledge base, risks, compliance gaps and remediations.",
-   "url": "https://github.com/arthurpanhku/DocSentinel",
-   "license": "MIT",
-   "stars": 90,
-   "lang": "Python",
-   "scope": "both",
-   "official": false,
-   "install": "",
-   "categories": [
-    "knowledge-memory"
-   ],
-   "updated": "2026-12-03"
-  },
-  {
    "slug": "hyperb1iss-lucidity-mcp",
    "name": "lucidity-mcp",
    "by": "hyperb1iss",
@@ -10312,23 +10397,6 @@
     "monitoring"
    ],
    "updated": "2025-03-19"
-  },
-  {
-   "slug": "genwavellc-svgmaker-mcp",
-   "name": "svgmaker-mcp",
-   "by": "GenWaveLLC",
-   "desc": "Generate and edit SVGs via natural language, with real-time updates and secure file handling.",
-   "url": "https://github.com/GenWaveLLC/svgmaker-mcp",
-   "license": "MIT",
-   "stars": 89,
-   "lang": "TypeScript",
-   "scope": "cloud",
-   "official": false,
-   "install": "",
-   "categories": [
-    "art-culture"
-   ],
-   "updated": "2026-12-03"
   },
   {
    "slug": "lpigeon-unitree-go2-mcp-server",
@@ -10651,7 +10719,7 @@
    "categories": [
     "data-platforms"
    ],
-   "updated": "2026-12-04"
+   "updated": "2026-12-06"
   },
   {
    "slug": "kunickiaj-codemem",
@@ -10668,7 +10736,7 @@
    "categories": [
     "knowledge-memory"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "pierrebrunelle-mcp-server-openai",
@@ -10702,7 +10770,7 @@
    "categories": [
     "databases"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "mberg-kokoro-tts-mcp",
@@ -10739,6 +10807,23 @@
    "updated": "2026-03-30"
   },
   {
+   "slug": "leehanchung-bing-search-mcp",
+   "name": "bing-search-mcp",
+   "by": "leehanchung",
+   "desc": "Web search using the Microsoft Bing Search API.",
+   "url": "https://github.com/leehanchung/bing-search-mcp",
+   "license": "MIT",
+   "stars": 82,
+   "lang": "TypeScript",
+   "scope": "cloud",
+   "official": false,
+   "install": "",
+   "categories": [
+    "search-data-extraction"
+   ],
+   "updated": "2025-04-04"
+  },
+  {
    "slug": "reflex-search-reflex",
    "name": "reflex",
    "by": "reflex-search",
@@ -10753,7 +10838,7 @@
    "categories": [
     "search-data-extraction"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "discourse-discourse-mcp",
@@ -10805,23 +10890,6 @@
     "knowledge-memory"
    ],
    "updated": "2026-04-15"
-  },
-  {
-   "slug": "leehanchung-bing-search-mcp",
-   "name": "bing-search-mcp",
-   "by": "leehanchung",
-   "desc": "Web search using the Microsoft Bing Search API.",
-   "url": "https://github.com/leehanchung/bing-search-mcp",
-   "license": "MIT",
-   "stars": 81,
-   "lang": "TypeScript",
-   "scope": "cloud",
-   "official": false,
-   "install": "",
-   "categories": [
-    "search-data-extraction"
-   ],
-   "updated": "2025-04-04"
   },
   {
    "slug": "zillow-auto-mobile",
@@ -10957,7 +11025,7 @@
    "categories": [
     "monitoring"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "tan-yong-sheng-ai-vision-mcp",
@@ -11025,7 +11093,24 @@
    "categories": [
     "databases"
    ],
-   "updated": "2026-11-29"
+   "updated": "2026-12-07"
+  },
+  {
+   "slug": "aicanvas-me-aicanvas",
+   "name": "aicanvas",
+   "by": "aicanvas-me",
+   "desc": "Search and fetch animated, shadcn-compatible React components, design systems and templates, with install commands, from the aicanvas registry.",
+   "url": "https://github.com/aicanvas-me/aicanvas",
+   "license": "MIT",
+   "stars": 78,
+   "lang": "TypeScript",
+   "scope": "local",
+   "official": false,
+   "install": "",
+   "categories": [
+    "developer-tools"
+   ],
+   "updated": "2026-12-01"
   },
   {
    "slug": "marcelroozekrans-roslyn-codelens-mcp",
@@ -11042,7 +11127,7 @@
    "categories": [
     "developer-tools"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "linw1995-nvim-mcp",
@@ -11076,7 +11161,7 @@
    "categories": [
     "knowledge-memory"
    ],
-   "updated": "2026-12-05"
+   "updated": "2026-12-06"
   },
   {
    "slug": "vbcherepanov-total-agent-memory",
@@ -11096,6 +11181,23 @@
    "updated": "2026-11-28"
   },
   {
+   "slug": "anwerj-youtube-uploader-mcp",
+   "name": "youtube-uploader-mcp",
+   "by": "anwerj",
+   "desc": "Upload videos to YouTube directly from an AI assistant.",
+   "url": "https://github.com/anwerj/youtube-uploader-mcp",
+   "license": "MIT",
+   "stars": 78,
+   "lang": "Go",
+   "scope": "cloud",
+   "official": false,
+   "install": "",
+   "categories": [
+    "social-media"
+   ],
+   "updated": "2026-11-22"
+  },
+  {
    "slug": "flamexnreal-davinci-resolve-ai-bridge-mcp",
    "name": "davinci-resolve-ai-bridge-mcp",
    "by": "flamexnreal",
@@ -11111,23 +11213,6 @@
     "art-culture"
    ],
    "updated": "2026-11-24"
-  },
-  {
-   "slug": "aicanvas-me-aicanvas",
-   "name": "aicanvas",
-   "by": "aicanvas-me",
-   "desc": "Search and fetch animated, shadcn-compatible React components, design systems and templates, with install commands, from the aicanvas registry.",
-   "url": "https://github.com/aicanvas-me/aicanvas",
-   "license": "MIT",
-   "stars": 77,
-   "lang": "TypeScript",
-   "scope": "local",
-   "official": false,
-   "install": "",
-   "categories": [
-    "developer-tools"
-   ],
-   "updated": "2026-12-01"
   },
   {
    "slug": "ethbak-icon-composer-mcp",
@@ -11232,6 +11317,23 @@
    "updated": "2025-08-01"
   },
   {
+   "slug": "mcp-telegram-mcp-telegram",
+   "name": "mcp-telegram",
+   "by": "mcp-telegram",
+   "desc": "Telegram via MTProto: read chats, search messages, download media and manage contacts, with QR code login.",
+   "url": "https://github.com/mcp-telegram/mcp-telegram",
+   "license": "MIT",
+   "stars": 76,
+   "lang": "TypeScript",
+   "scope": "local",
+   "official": false,
+   "install": "",
+   "categories": [
+    "communication"
+   ],
+   "updated": "2026-12-06"
+  },
+  {
    "slug": "erithwik-mcp-hn",
    "name": "mcp-hn",
    "by": "erithwik",
@@ -11247,23 +11349,6 @@
     "search-data-extraction"
    ],
    "updated": "2025-07-14"
-  },
-  {
-   "slug": "anwerj-youtube-uploader-mcp",
-   "name": "youtube-uploader-mcp",
-   "by": "anwerj",
-   "desc": "Upload videos to YouTube directly from an AI assistant.",
-   "url": "https://github.com/anwerj/youtube-uploader-mcp",
-   "license": "MIT",
-   "stars": 76,
-   "lang": "Go",
-   "scope": "cloud",
-   "official": false,
-   "install": "",
-   "categories": [
-    "social-media"
-   ],
-   "updated": "2026-11-22"
   },
   {
    "slug": "apinetwork-piapi-mcp-server",
@@ -11334,23 +11419,6 @@
    "updated": "2026-11-22"
   },
   {
-   "slug": "mcp-telegram-mcp-telegram",
-   "name": "mcp-telegram",
-   "by": "mcp-telegram",
-   "desc": "Telegram via MTProto: read chats, search messages, download media and manage contacts, with QR code login.",
-   "url": "https://github.com/mcp-telegram/mcp-telegram",
-   "license": "MIT",
-   "stars": 75,
-   "lang": "TypeScript",
-   "scope": "local",
-   "official": false,
-   "install": "",
-   "categories": [
-    "communication"
-   ],
-   "updated": "2026-12-06"
-  },
-  {
    "slug": "kdqed-zaturn",
    "name": "zaturn",
    "by": "kdqed",
@@ -11399,7 +11467,7 @@
    "categories": [
     "research"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "ukkit-memcord",
@@ -11450,7 +11518,7 @@
    "categories": [
     "search-data-extraction"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "gebalamariusz-cloud-audit",
@@ -11518,7 +11586,7 @@
    "categories": [
     "communication"
    ],
-   "updated": "2026-11-26"
+   "updated": "2026-12-07"
   },
   {
    "slug": "appwrite-mcp",
@@ -11535,7 +11603,7 @@
    "categories": [
     "databases"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "freema-mcp-design-system-extractor",
@@ -11572,6 +11640,23 @@
    "updated": "2026-12-03"
   },
   {
+   "slug": "googlecloudplatform-gemini-cloud-assist-mcp",
+   "name": "gemini-cloud-assist-mcp",
+   "by": "GoogleCloudPlatform",
+   "desc": "An MCP Server for Gemini Cloud Assist; provides tools to assist with your tasks on GCP",
+   "url": "https://github.com/GoogleCloudPlatform/gemini-cloud-assist-mcp",
+   "license": "Apache-2.0",
+   "stars": 73,
+   "lang": "Python",
+   "scope": "",
+   "official": true,
+   "install": "",
+   "categories": [
+    "cloud-platforms"
+   ],
+   "updated": "2026-11-16"
+  },
+  {
    "slug": "r-huijts-rijksmuseum-mcp",
    "name": "rijksmuseum-mcp",
    "by": "r-huijts",
@@ -11587,6 +11672,23 @@
     "art-culture"
    ],
    "updated": "2025-02-07"
+  },
+  {
+   "slug": "rohanmuppa-brightspace-mcp-server",
+   "name": "brightspace-mcp-server",
+   "by": "RohanMuppa",
+   "desc": "Check D2L Brightspace grades, due dates, assignments, announcements, syllabus, rosters, discussions and course content.",
+   "url": "https://github.com/RohanMuppa/brightspace-mcp-server",
+   "license": "MIT",
+   "stars": 72,
+   "lang": "TypeScript",
+   "scope": "local",
+   "official": false,
+   "install": "",
+   "categories": [
+    "education"
+   ],
+   "updated": "2026-12-06"
   },
   {
    "slug": "hiai-gg-docsmint",
@@ -11640,23 +11742,6 @@
    "updated": "2026-02-03"
   },
   {
-   "slug": "rohanmuppa-brightspace-mcp-server",
-   "name": "brightspace-mcp-server",
-   "by": "RohanMuppa",
-   "desc": "Check D2L Brightspace grades, due dates, assignments, announcements, syllabus, rosters, discussions and course content.",
-   "url": "https://github.com/RohanMuppa/brightspace-mcp-server",
-   "license": "MIT",
-   "stars": 71,
-   "lang": "TypeScript",
-   "scope": "local",
-   "official": false,
-   "install": "",
-   "categories": [
-    "education"
-   ],
-   "updated": "2026-12-06"
-  },
-  {
    "slug": "securityronin-docx-mcp",
    "name": "docx-mcp",
    "by": "SecurityRonin",
@@ -11688,7 +11773,7 @@
    "categories": [
     "security"
    ],
-   "updated": "2026-12-05"
+   "updated": "2026-12-07"
   },
   {
    "slug": "krmisystems-fantasy-football-manager",
@@ -11740,6 +11825,23 @@
     "other-tools-and-integrations"
    ],
    "updated": "2025-03-02"
+  },
+  {
+   "slug": "ilyautov-marketplaces-mcp-ru",
+   "name": "marketplaces-mcp-ru",
+   "by": "ilyautov",
+   "desc": "Wildberries and Ozon Seller APIs: sales, stock, prices, finance, reviews and ads, with a read/write/destructive safety gate and multi-store switching.",
+   "url": "https://github.com/ilyautov/marketplaces-mcp-ru",
+   "license": "MIT",
+   "stars": 70,
+   "lang": "Python",
+   "scope": "cloud",
+   "official": false,
+   "install": "",
+   "categories": [
+    "e-commerce"
+   ],
+   "updated": "2026-12-06"
   },
   {
    "slug": "drolosoft-immich-photo-manager",
@@ -11844,23 +11946,6 @@
    "updated": "2026-10-02"
   },
   {
-   "slug": "ilyautov-marketplaces-mcp-ru",
-   "name": "marketplaces-mcp-ru",
-   "by": "ilyautov",
-   "desc": "Wildberries and Ozon Seller APIs: sales, stock, prices, finance, reviews and ads, with a read/write/destructive safety gate and multi-store switching.",
-   "url": "https://github.com/ilyautov/marketplaces-mcp-ru",
-   "license": "MIT",
-   "stars": 69,
-   "lang": "Python",
-   "scope": "cloud",
-   "official": false,
-   "install": "",
-   "categories": [
-    "e-commerce"
-   ],
-   "updated": "2026-12-06"
-  },
-  {
    "slug": "battam1111-myco",
    "name": "Myco",
    "by": "Battam1111",
@@ -11929,6 +12014,23 @@
    "updated": "2026-11-18"
   },
   {
+   "slug": "psu3d0-agent-spreadsheet",
+   "name": "agent-spreadsheet",
+   "by": "PSU3D0",
+   "desc": "Token-efficient spreadsheet analysis and editing (xlsx/xlsm) with region detection, structured reads, formula and style inspection, forking and recalculation.",
+   "url": "https://github.com/PSU3D0/agent-spreadsheet",
+   "license": "Apache-2.0",
+   "stars": 68,
+   "lang": "Rust",
+   "scope": "local",
+   "official": false,
+   "install": "",
+   "categories": [
+    "developer-tools"
+   ],
+   "updated": "2026-11-29"
+  },
+  {
    "slug": "open-agreements-open-agreements",
    "name": "open-agreements",
    "by": "open-agreements",
@@ -11943,7 +12045,7 @@
    "categories": [
     "legal"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "oscardvs-zoteus",
@@ -11961,23 +12063,6 @@
     "research"
    ],
    "updated": "2026-12-06"
-  },
-  {
-   "slug": "psu3d0-agent-spreadsheet",
-   "name": "agent-spreadsheet",
-   "by": "PSU3D0",
-   "desc": "Token-efficient spreadsheet analysis and editing (xlsx/xlsm) with region detection, structured reads, formula and style inspection, forking and recalculation.",
-   "url": "https://github.com/PSU3D0/agent-spreadsheet",
-   "license": "Apache-2.0",
-   "stars": 67,
-   "lang": "Rust",
-   "scope": "local",
-   "official": false,
-   "install": "",
-   "categories": [
-    "developer-tools"
-   ],
-   "updated": "2026-11-29"
   },
   {
    "slug": "efforthye-fast-filesystem-mcp",
@@ -12012,6 +12097,23 @@
     "finance-fintech"
    ],
    "updated": "2026-03-25"
+  },
+  {
+   "slug": "kkjdaniel-bgg-mcp",
+   "name": "bgg-mcp",
+   "by": "kkjdaniel",
+   "desc": "Board game data via the BoardGameGeek XML API2.",
+   "url": "https://github.com/kkjdaniel/bgg-mcp",
+   "license": "MIT",
+   "stars": 67,
+   "lang": "Go",
+   "scope": "cloud",
+   "official": false,
+   "install": "",
+   "categories": [
+    "gaming"
+   ],
+   "updated": "2026-10-15"
   },
   {
    "slug": "bh-rat-context-awesome",
@@ -12082,23 +12184,6 @@
    "updated": "2026-10-21"
   },
   {
-   "slug": "kkjdaniel-bgg-mcp",
-   "name": "bgg-mcp",
-   "by": "kkjdaniel",
-   "desc": "Board game data via the BoardGameGeek XML API2.",
-   "url": "https://github.com/kkjdaniel/bgg-mcp",
-   "license": "MIT",
-   "stars": 66,
-   "lang": "Go",
-   "scope": "cloud",
-   "official": false,
-   "install": "",
-   "categories": [
-    "gaming"
-   ],
-   "updated": "2026-10-15"
-  },
-  {
    "slug": "max-ramas-rms-memory-mcp",
    "name": "rms-memory-mcp",
    "by": "max-ramas",
@@ -12131,6 +12216,23 @@
     "travel-transportation"
    ],
    "updated": "2025-08-26"
+  },
+  {
+   "slug": "hjbaard-solidworks-mcp",
+   "name": "SolidWorks-MCP",
+   "by": "hjbaard",
+   "desc": "Drive a running SolidWorks from an agent over COM: 86 tools for parametric parts and assemblies (extrude, revolve, sweep, loft, holes on any face, ribs, fillets, shells, patterns, mates, joints checked over their…",
+   "url": "https://github.com/hjbaard/SolidWorks-MCP",
+   "license": "MIT",
+   "stars": 65,
+   "lang": "Python",
+   "scope": "local",
+   "official": false,
+   "install": "",
+   "categories": [
+    "art-culture"
+   ],
+   "updated": "2026-12-06"
   },
   {
    "slug": "luminarylane-fal-mcp-server",
@@ -12167,6 +12269,23 @@
    "updated": "2025-07-01"
   },
   {
+   "slug": "r33drichards-mcp-js",
+   "name": "mcp-js",
+   "by": "r33drichards",
+   "desc": "JavaScript sandbox that uses V8 isolation to run AI-generated code locally, with heap snapshotting for persistent sessions.",
+   "url": "https://github.com/r33drichards/mcp-js",
+   "license": "AGPL-3.0",
+   "stars": 65,
+   "lang": "Rust",
+   "scope": "local",
+   "official": false,
+   "install": "",
+   "categories": [
+    "code-execution"
+   ],
+   "updated": "2026-12-07"
+  },
+  {
    "slug": "iiatlas-hledger-mcp",
    "name": "hledger-mcp",
    "by": "iiAtlas",
@@ -12198,7 +12317,7 @@
    "categories": [
     "knowledge-memory"
    ],
-   "updated": "2026-11-30"
+   "updated": "2026-12-07"
   },
   {
    "slug": "0xdaef0f-job-searchoor",
@@ -12252,40 +12371,6 @@
    "updated": "2026-03-24"
   },
   {
-   "slug": "hjbaard-solidworks-mcp",
-   "name": "SolidWorks-MCP",
-   "by": "hjbaard",
-   "desc": "Drive a running SolidWorks from an agent over COM: 86 tools for parametric parts and assemblies (extrude, revolve, sweep, loft, holes on any face, ribs, fillets, shells, patterns, mates, joints checked over their…",
-   "url": "https://github.com/hjbaard/SolidWorks-MCP",
-   "license": "MIT",
-   "stars": 64,
-   "lang": "Python",
-   "scope": "local",
-   "official": false,
-   "install": "",
-   "categories": [
-    "art-culture"
-   ],
-   "updated": "2026-12-06"
-  },
-  {
-   "slug": "r33drichards-mcp-js",
-   "name": "mcp-js",
-   "by": "r33drichards",
-   "desc": "JavaScript sandbox that uses V8 isolation to run AI-generated code locally, with heap snapshotting for persistent sessions.",
-   "url": "https://github.com/r33drichards/mcp-js",
-   "license": "AGPL-3.0",
-   "stars": 64,
-   "lang": "Rust",
-   "scope": "local",
-   "official": false,
-   "install": "",
-   "categories": [
-    "code-execution"
-   ],
-   "updated": "2026-12-06"
-  },
-  {
    "slug": "pschina-deepseek-as-subagent",
    "name": "deepseek-as-subagent",
    "by": "PsChina",
@@ -12317,7 +12402,7 @@
    "categories": [
     "command-line"
    ],
-   "updated": "2026-11-22"
+   "updated": "2026-12-06"
   },
   {
    "slug": "kushneryk-join-cloud",
@@ -12351,7 +12436,7 @@
    "categories": [
     "marketing"
    ],
-   "updated": "2026-12-03"
+   "updated": "2026-12-07"
   },
   {
    "slug": "pab1it0-tripadvisor-mcp",
@@ -12403,6 +12488,23 @@
     "developer-tools"
    ],
    "updated": "2026-02-28"
+  },
+  {
+   "slug": "icyberdeveloper-tbank-mcp",
+   "name": "tbank-mcp",
+   "by": "icyberdeveloper",
+   "desc": "T-Bank mobile banking: accounts, cards, transfers, bill pay, grocery ordering, tickets and travel search.",
+   "url": "https://github.com/icyberdeveloper/tbank-mcp",
+   "license": "MIT",
+   "stars": 63,
+   "lang": "Python",
+   "scope": "cloud",
+   "official": false,
+   "install": "",
+   "categories": [
+    "finance-fintech"
+   ],
+   "updated": "2026-12-01"
   },
   {
    "slug": "hybirdss-smartest-tv",
@@ -12471,23 +12573,6 @@
     "developer-tools"
    ],
    "updated": "2026-12-02"
-  },
-  {
-   "slug": "icyberdeveloper-tbank-mcp",
-   "name": "tbank-mcp",
-   "by": "icyberdeveloper",
-   "desc": "T-Bank mobile banking: accounts, cards, transfers, bill pay, grocery ordering, tickets and travel search.",
-   "url": "https://github.com/icyberdeveloper/tbank-mcp",
-   "license": "MIT",
-   "stars": 62,
-   "lang": "Python",
-   "scope": "cloud",
-   "official": false,
-   "install": "",
-   "categories": [
-    "finance-fintech"
-   ],
-   "updated": "2026-12-01"
   },
   {
    "slug": "trade-it-inc-trade-it-mcp",
@@ -12657,7 +12742,7 @@
    "categories": [
     "knowledge-memory"
    ],
-   "updated": "2026-12-01"
+   "updated": "2026-12-07"
   },
   {
    "slug": "isdaniel-mcp-weather-server",
@@ -12675,6 +12760,23 @@
     "location-services"
    ],
    "updated": "2026-09-09"
+  },
+  {
+   "slug": "akzar1el-mcp-geo",
+   "name": "mcp-geo",
+   "by": "AKzar1el",
+   "desc": "DigestSEO GEO tracker: measure brand citations and visibility across ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews.",
+   "url": "https://github.com/AKzar1el/mcp-geo",
+   "license": "MIT",
+   "stars": 61,
+   "lang": "TypeScript",
+   "scope": "both",
+   "official": false,
+   "install": "",
+   "categories": [
+    "marketing"
+   ],
+   "updated": "2026-12-07"
   },
   {
    "slug": "snyk-studio-mcp",
@@ -12745,23 +12847,6 @@
    "updated": "2026-07-15"
   },
   {
-   "slug": "akzar1el-mcp-geo",
-   "name": "mcp-geo",
-   "by": "AKzar1el",
-   "desc": "DigestSEO GEO tracker: measure brand citations and visibility across ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews.",
-   "url": "https://github.com/AKzar1el/mcp-geo",
-   "license": "MIT",
-   "stars": 60,
-   "lang": "TypeScript",
-   "scope": "both",
-   "official": false,
-   "install": "",
-   "categories": [
-    "marketing"
-   ],
-   "updated": "2026-12-06"
-  },
-  {
    "slug": "protocorn-clippy-vision",
    "name": "clippy-vision",
    "by": "protocorn",
@@ -12776,7 +12861,7 @@
    "categories": [
     "os-automation"
    ],
-   "updated": "2026-12-05"
+   "updated": "2026-12-06"
   },
   {
    "slug": "stackloklabs-mkp",
@@ -12963,7 +13048,7 @@
    "categories": [
     "version-control"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "merterbak-grok-mcp",
@@ -13014,7 +13099,7 @@
    "categories": [
     "developer-tools"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "mcpware-pagecast",
@@ -13133,7 +13218,7 @@
    "categories": [
     "finance-fintech"
    ],
-   "updated": "2026-12-05"
+   "updated": "2026-12-07"
   },
   {
    "slug": "zlinzzzz-findata-mcp-server",
@@ -13218,7 +13303,7 @@
    "categories": [
     "aggregators"
    ],
-   "updated": "2026-12-05"
+   "updated": "2026-12-07"
   },
   {
    "slug": "rafsilva85-credit-optimizer-v5",
@@ -13253,6 +13338,23 @@
     "finance-fintech"
    ],
    "updated": "2026-12-06"
+  },
+  {
+   "slug": "beckettlab-beckett-godot-mcp",
+   "name": "beckett-godot-mcp",
+   "by": "beckettlab",
+   "desc": "Godot 4 editor addon that runs without a sidecar: class reflection, validated GDScript writes, scene/script/resource authoring and a runtime play-test loop.",
+   "url": "https://github.com/beckettlab/beckett-godot-mcp",
+   "license": "MIT",
+   "stars": 55,
+   "lang": "GDScript",
+   "scope": "local",
+   "official": false,
+   "install": "",
+   "categories": [
+    "gaming"
+   ],
+   "updated": "2026-11-01"
   },
   {
    "slug": "pallaprolus-mendeley-mcp",
@@ -13388,24 +13490,7 @@
    "categories": [
     "education"
    ],
-   "updated": "2026-12-06"
-  },
-  {
-   "slug": "beckettlab-beckett-godot-mcp",
-   "name": "beckett-godot-mcp",
-   "by": "beckettlab",
-   "desc": "Godot 4 editor addon that runs without a sidecar: class reflection, validated GDScript writes, scene/script/resource authoring and a runtime play-test loop.",
-   "url": "https://github.com/beckettlab/beckett-godot-mcp",
-   "license": "MIT",
-   "stars": 54,
-   "lang": "GDScript",
-   "scope": "local",
-   "official": false,
-   "install": "",
-   "categories": [
-    "gaming"
-   ],
-   "updated": "2026-11-01"
+   "updated": "2026-12-07"
   },
   {
    "slug": "sifter-ai-sifter",
@@ -13544,6 +13629,23 @@
    "updated": "2026-11-06"
   },
   {
+   "slug": "otakit-otakit",
+   "name": "otakit",
+   "by": "OtaKit",
+   "desc": "Ship over-the-air updates for Capacitor mobile apps: inspect the project, check native compatibility, upload web bundles, publish releases with human approval, read rollout health, and revert.",
+   "url": "https://github.com/OtaKit/otakit",
+   "license": "MIT",
+   "stars": 52,
+   "lang": "TypeScript",
+   "scope": "both",
+   "official": false,
+   "install": "",
+   "categories": [
+    "developer-tools"
+   ],
+   "updated": "2026-11-26"
+  },
+  {
    "slug": "srijanshukla18-xray",
    "name": "xray",
    "by": "srijanshukla18",
@@ -13575,7 +13677,7 @@
    "categories": [
     "file-systems"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "kukapay-crypto-feargreed-mcp",
@@ -13694,7 +13796,7 @@
    "categories": [
     "browser-automation"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "avazbek22-devprojex",
@@ -13712,23 +13814,6 @@
     "developer-tools"
    ],
    "updated": "2026-12-04"
-  },
-  {
-   "slug": "otakit-otakit",
-   "name": "otakit",
-   "by": "OtaKit",
-   "desc": "Ship over-the-air updates for Capacitor mobile apps: inspect the project, check native compatibility, upload web bundles, publish releases with human approval, read rollout health, and revert.",
-   "url": "https://github.com/OtaKit/otakit",
-   "license": "MIT",
-   "stars": 51,
-   "lang": "TypeScript",
-   "scope": "both",
-   "official": false,
-   "install": "",
-   "categories": [
-    "developer-tools"
-   ],
-   "updated": "2026-11-26"
   },
   {
    "slug": "memi-design-memi",
@@ -13813,7 +13898,7 @@
    "categories": [
     "cloud-platforms"
    ],
-   "updated": "2026-12-02"
+   "updated": "2026-12-06"
   },
   {
    "slug": "touchpoint-labs-touchpoint",
@@ -13969,6 +14054,23 @@
    "updated": "2026-03-17"
   },
   {
+   "slug": "philflowio-dav-mcp",
+   "name": "dav-mcp",
+   "by": "PhilflowIO",
+   "desc": "Calendars, contacts and tasks on any CalDAV/CardDAV server (Nextcloud, Baikal, Radicale, iCloud): 27 tools for events, vCards and VTODOs with field-level updates, server-side queries and free/busy, over stdio or…",
+   "url": "https://github.com/PhilflowIO/dav-mcp",
+   "license": "MIT",
+   "stars": 49,
+   "lang": "TypeScript",
+   "scope": "both",
+   "official": false,
+   "install": "",
+   "categories": [
+    "communication"
+   ],
+   "updated": "2026-11-27"
+  },
+  {
    "slug": "anjor-coinmarket-mcp-server",
    "name": "coinmarket-mcp-server",
    "by": "anjor",
@@ -14017,7 +14119,7 @@
    "categories": [
     "knowledge-memory"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "dollhousemcp-mcp-server",
@@ -14034,7 +14136,7 @@
    "categories": [
     "knowledge-memory"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "munimtechnologies-munim-computer-use",
@@ -14120,23 +14222,6 @@
     "coding-agents"
    ],
    "updated": "2025-07-17"
-  },
-  {
-   "slug": "philflowio-dav-mcp",
-   "name": "dav-mcp",
-   "by": "PhilflowIO",
-   "desc": "Calendars, contacts and tasks on any CalDAV/CardDAV server (Nextcloud, Baikal, Radicale, iCloud): 27 tools for events, vCards and VTODOs with field-level updates, server-side queries and free/busy, over stdio or…",
-   "url": "https://github.com/PhilflowIO/dav-mcp",
-   "license": "MIT",
-   "stars": 48,
-   "lang": "TypeScript",
-   "scope": "both",
-   "official": false,
-   "install": "",
-   "categories": [
-    "communication"
-   ],
-   "updated": "2026-11-27"
   },
   {
    "slug": "zenml-io-mcp-zenml",
@@ -14425,7 +14510,7 @@
    "categories": [
     "communication"
    ],
-   "updated": "2026-12-01"
+   "updated": "2026-12-06"
   },
   {
    "slug": "rootlyhq-rootly-mcp-server",
@@ -14578,7 +14663,7 @@
    "categories": [
     "developer-tools"
    ],
-   "updated": "2026-12-05"
+   "updated": "2026-12-06"
   },
   {
    "slug": "signal8ai-signal8-mcp",
@@ -14613,6 +14698,23 @@
     "health-wellness"
    ],
    "updated": "2026-12-05"
+  },
+  {
+   "slug": "marvtub-takes-public",
+   "name": "takes-public",
+   "by": "marvtub",
+   "desc": "Tools for Takes for Mac, a free teleprompter and recorder for talking-head videos: write scripts, star takes, cut edits and draft posts, all in plain folders on your Mac.",
+   "url": "https://github.com/marvtub/takes-public",
+   "license": "MIT",
+   "stars": 44,
+   "lang": "Python",
+   "scope": "local",
+   "official": false,
+   "install": "",
+   "categories": [
+    "multimedia-process"
+   ],
+   "updated": "2026-11-27"
   },
   {
    "slug": "tandryukha-aidemo",
@@ -14748,7 +14850,24 @@
    "categories": [
     "file-systems"
    ],
-   "updated": "2026-11-30"
+   "updated": "2026-12-07"
+  },
+  {
+   "slug": "aliasunder-vault-cortex",
+   "name": "vault-cortex",
+   "by": "aliasunder",
+   "desc": "Standalone Obsidian vault server: hybrid search, notes and files, memory and tasks; run locally or self-host for remote access.",
+   "url": "https://github.com/aliasunder/vault-cortex",
+   "license": "MIT",
+   "stars": 43,
+   "lang": "TypeScript",
+   "scope": "both",
+   "official": false,
+   "install": "",
+   "categories": [
+    "knowledge-memory"
+   ],
+   "updated": "2026-12-07"
   },
   {
    "slug": "wuesteon-lean-memory",
@@ -14766,23 +14885,6 @@
     "knowledge-memory"
    ],
    "updated": "2026-08-07"
-  },
-  {
-   "slug": "marvtub-takes-public",
-   "name": "takes-public",
-   "by": "marvtub",
-   "desc": "Tools for Takes for Mac, a free teleprompter and recorder for talking-head videos: write scripts, star takes, cut edits and draft posts, all in plain folders on your Mac.",
-   "url": "https://github.com/marvtub/takes-public",
-   "license": "MIT",
-   "stars": 43,
-   "lang": "Python",
-   "scope": "local",
-   "official": false,
-   "install": "",
-   "categories": [
-    "multimedia-process"
-   ],
-   "updated": "2026-11-27"
   },
   {
    "slug": "spranab-saga-mcp",
@@ -14921,23 +15023,6 @@
    "updated": "2026-12-01"
   },
   {
-   "slug": "aliasunder-vault-cortex",
-   "name": "vault-cortex",
-   "by": "aliasunder",
-   "desc": "Standalone Obsidian vault server: hybrid search, notes and files, memory and tasks; run locally or self-host for remote access.",
-   "url": "https://github.com/aliasunder/vault-cortex",
-   "license": "MIT",
-   "stars": 42,
-   "lang": "TypeScript",
-   "scope": "both",
-   "official": false,
-   "install": "",
-   "categories": [
-    "knowledge-memory"
-   ],
-   "updated": "2026-12-06"
-  },
-  {
    "slug": "secretiveshell-mcp-timeserver",
    "name": "MCP-timeserver",
    "by": "SecretiveShell",
@@ -14953,6 +15038,23 @@
     "location-services"
    ],
    "updated": "2025-01-07"
+  },
+  {
+   "slug": "jonathanrreed-apple-mcps",
+   "name": "Apple-MCPs",
+   "by": "JonathanRReed",
+   "desc": "Local macOS servers for Mail, Calendar, Reminders, Messages, Contacts, Notes, Shortcuts, Files, Maps and system tools, unified or standalone.",
+   "url": "https://github.com/JonathanRReed/Apple-MCPs",
+   "license": "MIT",
+   "stars": 42,
+   "lang": "Python",
+   "scope": "local",
+   "official": false,
+   "install": "",
+   "categories": [
+    "os-automation"
+   ],
+   "updated": "2026-12-07"
   },
   {
    "slug": "czottmann-kagi-ken-mcp",
@@ -15004,6 +15106,23 @@
     "aggregators"
    ],
    "updated": "2026-11-16"
+  },
+  {
+   "slug": "octoeverywhere-mcp",
+   "name": "mcp",
+   "by": "OctoEverywhere",
+   "desc": "3D printer access: live printer state, webcam snapshots and printer control.",
+   "url": "https://github.com/OctoEverywhere/mcp",
+   "license": "Apache-2.0",
+   "stars": 41,
+   "lang": "C#",
+   "scope": "cloud",
+   "official": false,
+   "install": "",
+   "categories": [
+    "art-culture"
+   ],
+   "updated": "2025-07-03"
   },
   {
    "slug": "gabrielmaialva33-winx-code-agent",
@@ -15071,7 +15190,7 @@
    "categories": [
     "legal"
    ],
-   "updated": "2026-12-03"
+   "updated": "2026-12-07"
   },
   {
    "slug": "stass-exif-mcp",
@@ -15089,23 +15208,6 @@
     "multimedia-process"
    ],
    "updated": "2025-11-14"
-  },
-  {
-   "slug": "jonathanrreed-apple-mcps",
-   "name": "Apple-MCPs",
-   "by": "JonathanRReed",
-   "desc": "Local macOS servers for Mail, Calendar, Reminders, Messages, Contacts, Notes, Shortcuts, Files, Maps and system tools, unified or standalone.",
-   "url": "https://github.com/JonathanRReed/Apple-MCPs",
-   "license": "MIT",
-   "stars": 41,
-   "lang": "Python",
-   "scope": "local",
-   "official": false,
-   "install": "",
-   "categories": [
-    "os-automation"
-   ],
-   "updated": "2026-12-03"
   },
   {
    "slug": "kyrietangsheng-mcp-server-nationalparks",
@@ -15140,23 +15242,6 @@
     "travel-transportation"
    ],
    "updated": "2026-05-28"
-  },
-  {
-   "slug": "octoeverywhere-mcp",
-   "name": "mcp",
-   "by": "OctoEverywhere",
-   "desc": "3D printer access: live printer state, webcam snapshots and printer control.",
-   "url": "https://github.com/OctoEverywhere/mcp",
-   "license": "Apache-2.0",
-   "stars": 40,
-   "lang": "C#",
-   "scope": "cloud",
-   "official": false,
-   "install": "",
-   "categories": [
-    "art-culture"
-   ],
-   "updated": "2025-07-03"
   },
   {
    "slug": "humansignal-label-studio-mcp-server",
@@ -15479,7 +15564,7 @@
    "categories": [
     "home-automation"
    ],
-   "updated": "2026-12-04"
+   "updated": "2026-12-06"
   },
   {
    "slug": "gonzaroman-ihmt-memory",
@@ -15581,7 +15666,24 @@
    "categories": [
     "security"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
+  },
+  {
+   "slug": "lexmount-artifact-site",
+   "name": "artifact-site",
+   "by": "lexmount",
+   "desc": "One place for every AI agent's pages and docs: publish HTML, build folders, ZIPs and PDFs as sandboxed, versioned share links, then search, read and update them. Hosted or self-hosted; remote MCP with OAuth, or local…",
+   "url": "https://github.com/lexmount/artifact-site",
+   "license": "Apache-2.0",
+   "stars": 39,
+   "lang": "TypeScript",
+   "scope": "both",
+   "official": false,
+   "install": "npx @artifact-site/cli mcp",
+   "categories": [
+    "workplace-productivity"
+   ],
+   "updated": "2026-11-25"
   },
   {
    "slug": "andybrandt-mcp-simple-openai-assistant",
@@ -15633,6 +15735,23 @@
     "developer-tools"
    ],
    "updated": "2026-12-04"
+  },
+  {
+   "slug": "runkids-figlens",
+   "name": "figlens",
+   "by": "runkids",
+   "desc": "Reads a saved Figma .fig file offline: layout, text, variables, assets, renders and frame bundles for coding agents, with no Figma app, login or API rate limit.",
+   "url": "https://github.com/runkids/figlens",
+   "license": "MIT",
+   "stars": 38,
+   "lang": "Rust",
+   "scope": "local",
+   "official": false,
+   "install": "",
+   "categories": [
+    "developer-tools"
+   ],
+   "updated": "2026-11-25"
   },
   {
    "slug": "api7-apisix-mcp",
@@ -15737,6 +15856,23 @@
    "updated": "2026-03-19"
   },
   {
+   "slug": "complyeaze-bridge",
+   "name": "bridge",
+   "by": "ComplyEaze",
+   "desc": "Reads TallyPrime for your AI assistant; posts only vouchers you approve. Windows, Apple Silicon Mac.",
+   "url": "https://github.com/ComplyEaze/bridge",
+   "license": "Apache-2.0",
+   "stars": 38,
+   "lang": "Rust",
+   "scope": "local",
+   "official": false,
+   "install": "",
+   "categories": [
+    "finance-fintech"
+   ],
+   "updated": "2026-12-06"
+  },
+  {
    "slug": "jamesanz-prediction-market-mcp",
    "name": "prediction-market-mcp",
    "by": "JamesANZ",
@@ -15819,24 +15955,7 @@
    "categories": [
     "sports"
    ],
-   "updated": "2026-12-06"
-  },
-  {
-   "slug": "lexmount-artifact-site",
-   "name": "artifact-site",
-   "by": "lexmount",
-   "desc": "One place for every AI agent's pages and docs: publish HTML, build folders, ZIPs and PDFs as sandboxed, versioned share links, then search, read and update them. Hosted or self-hosted; remote MCP with OAuth, or local…",
-   "url": "https://github.com/lexmount/artifact-site",
-   "license": "Apache-2.0",
-   "stars": 38,
-   "lang": "TypeScript",
-   "scope": "both",
-   "official": false,
-   "install": "npx @artifact-site/cli mcp",
-   "categories": [
-    "workplace-productivity"
-   ],
-   "updated": "2026-11-25"
+   "updated": "2026-12-07"
   },
   {
    "slug": "kenliao94-mcp-server-rabbitmq",
@@ -15907,23 +16026,6 @@
    "updated": "2026-11-30"
   },
   {
-   "slug": "runkids-figlens",
-   "name": "figlens",
-   "by": "runkids",
-   "desc": "Reads a saved Figma .fig file offline: layout, text, variables, assets, renders and frame bundles for coding agents, with no Figma app, login or API rate limit.",
-   "url": "https://github.com/runkids/figlens",
-   "license": "MIT",
-   "stars": 37,
-   "lang": "Rust",
-   "scope": "local",
-   "official": false,
-   "install": "",
-   "categories": [
-    "developer-tools"
-   ],
-   "updated": "2026-11-25"
-  },
-  {
    "slug": "lineai-intelligence-lineai-mcp-server",
    "name": "lineai-mcp-server",
    "by": "lineai-intelligence",
@@ -15988,23 +16090,6 @@
    "install": "",
    "categories": [
     "file-systems"
-   ],
-   "updated": "2026-12-06"
-  },
-  {
-   "slug": "complyeaze-bridge",
-   "name": "bridge",
-   "by": "ComplyEaze",
-   "desc": "Reads TallyPrime for your AI assistant; posts only vouchers you approve. Windows, Apple Silicon Mac.",
-   "url": "https://github.com/ComplyEaze/bridge",
-   "license": "Apache-2.0",
-   "stars": 37,
-   "lang": "Rust",
-   "scope": "local",
-   "official": false,
-   "install": "",
-   "categories": [
-    "finance-fintech"
    ],
    "updated": "2026-12-06"
   },
@@ -16074,7 +16159,7 @@
    "categories": [
     "knowledge-memory"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "yamanoku-baseline-mcp-server",
@@ -16227,7 +16312,7 @@
    "categories": [
     "developer-tools"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "tosin2013-mcp-adr-analysis-server",
@@ -16485,6 +16570,23 @@
    "updated": "2026-12-04"
   },
   {
+   "slug": "adecubed-gigamail",
+   "name": "gigamail",
+   "by": "adecubed",
+   "desc": "Microsoft 365 or IMAP mail and calendar: read, search, draft and find free slots, with out-of-band human approval for sends, deletes and calendar writes.",
+   "url": "https://github.com/adecubed/gigamail",
+   "license": "AGPL-3.0",
+   "stars": 34,
+   "lang": "Python",
+   "scope": "both",
+   "official": false,
+   "install": "",
+   "categories": [
+    "communication"
+   ],
+   "updated": "2026-12-06"
+  },
+  {
    "slug": "jagan-shanmugam-mattermost-mcp-host",
    "name": "mattermost-mcp-host",
    "by": "jagan-shanmugam",
@@ -16567,7 +16669,7 @@
    "categories": [
     "developer-tools"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "inhiblabcore-mcp-image-compression",
@@ -16686,7 +16788,7 @@
    "categories": [
     "research"
    ],
-   "updated": "2026-11-30"
+   "updated": "2026-12-07"
   },
   {
    "slug": "pranciskus-newsmcp",
@@ -16720,7 +16822,7 @@
    "categories": [
     "art-culture"
    ],
-   "updated": "2026-12-05"
+   "updated": "2026-12-06"
   },
   {
    "slug": "xmpuspus-cloudwright",
@@ -16755,23 +16857,6 @@
     "command-line"
    ],
    "updated": "2026-12-05"
-  },
-  {
-   "slug": "adecubed-gigamail",
-   "name": "gigamail",
-   "by": "adecubed",
-   "desc": "Microsoft 365 or IMAP mail and calendar: read, search, draft and find free slots, with out-of-band human approval for sends, deletes and calendar writes.",
-   "url": "https://github.com/adecubed/gigamail",
-   "license": "AGPL-3.0",
-   "stars": 33,
-   "lang": "Python",
-   "scope": "both",
-   "official": false,
-   "install": "",
-   "categories": [
-    "communication"
-   ],
-   "updated": "2026-12-06"
   },
   {
    "slug": "jtalk22-slack-mcp-server",
@@ -16975,7 +17060,7 @@
    "categories": [
     "other-tools-and-integrations"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "andybrandt-mcp-simple-timeserver",
@@ -17145,7 +17230,7 @@
    "categories": [
     "gaming"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "doobidoo-mcp-context-provider",
@@ -17246,6 +17331,23 @@
    "install": "",
    "categories": [
     "data-platforms"
+   ],
+   "updated": "2026-12-06"
+  },
+  {
+   "slug": "huanglizhuo-octocounts",
+   "name": "OctoCounts",
+   "by": "huanglizhuo",
+   "desc": "SLOC counts for any public GitHub repository from any MCP client: files, code, comment and blank lines per language, plus side-by-side repo comparisons.",
+   "url": "https://github.com/huanglizhuo/OctoCounts",
+   "license": "MIT",
+   "stars": 31,
+   "lang": "TypeScript",
+   "scope": "local",
+   "official": false,
+   "install": "",
+   "categories": [
+    "developer-tools"
    ],
    "updated": "2026-12-06"
   },
@@ -17519,7 +17621,24 @@
    "categories": [
     "security"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
+  },
+  {
+   "slug": "lumizone-postsider",
+   "name": "postsider",
+   "by": "lumizone",
+   "desc": "Schedule and publish across 33 social media connectors, with draft approvals, analytics, media, notifications and an emergency publishing pause. Install: .",
+   "url": "https://github.com/lumizone/postsider",
+   "license": "AGPL-3.0",
+   "stars": 31,
+   "lang": "TypeScript",
+   "scope": "both",
+   "official": true,
+   "install": "npx -y @postsider/mcp",
+   "categories": [
+    "social-media"
+   ],
+   "updated": "2026-11-21"
   },
   {
    "slug": "pradumnasaraf-aviationstack-mcp",
@@ -17537,6 +17656,23 @@
     "travel-transportation"
    ],
    "updated": "2026-12-04"
+  },
+  {
+   "slug": "costajohnt-oss-autopilot",
+   "name": "oss-autopilot",
+   "by": "costajohnt",
+   "desc": "Open source contribution manager: PR tracking across repos, issue discovery, CI failure diagnosis and maintainer response drafting.",
+   "url": "https://github.com/costajohnt/oss-autopilot",
+   "license": "MIT",
+   "stars": 31,
+   "lang": "TypeScript",
+   "scope": "both",
+   "official": false,
+   "install": "",
+   "categories": [
+    "version-control"
+   ],
+   "updated": "2026-12-06"
   },
   {
    "slug": "ilia-sokolov-officeagent-net",
@@ -17604,7 +17740,7 @@
    "categories": [
     "cloud-platforms"
    ],
-   "updated": "2026-12-02"
+   "updated": "2026-12-06"
   },
   {
    "slug": "gwbischof-outsource-mcp",
@@ -17672,24 +17808,7 @@
    "categories": [
     "data-platforms"
    ],
-   "updated": "2026-12-06"
-  },
-  {
-   "slug": "huanglizhuo-octocounts",
-   "name": "OctoCounts",
-   "by": "huanglizhuo",
-   "desc": "SLOC counts for any public GitHub repository from any MCP client: files, code, comment and blank lines per language, plus side-by-side repo comparisons.",
-   "url": "https://github.com/huanglizhuo/OctoCounts",
-   "license": "MIT",
-   "stars": 30,
-   "lang": "TypeScript",
-   "scope": "local",
-   "official": false,
-   "install": "",
-   "categories": [
-    "developer-tools"
-   ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "rsdouglas-janee",
@@ -17845,6 +17964,23 @@
    "updated": "2025-07-10"
   },
   {
+   "slug": "chimera-protocol-csl-core",
+   "name": "csl-core",
+   "by": "Chimera-Protocol",
+   "desc": "Deterministic AI safety policy engine with Z3 formal verification: write, verify and enforce machine-verifiable constraints for AI agents.",
+   "url": "https://github.com/Chimera-Protocol/csl-core",
+   "license": "Apache-2.0",
+   "stars": 30,
+   "lang": "Python",
+   "scope": "local",
+   "official": false,
+   "install": "",
+   "categories": [
+    "security"
+   ],
+   "updated": "2026-10-05"
+  },
+  {
    "slug": "echelongraph-echelongraph-mcp",
    "name": "echelongraph-mcp",
    "by": "echelongraph",
@@ -17859,7 +17995,7 @@
    "categories": [
     "security"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "astablackclove-posthive",
@@ -17876,41 +18012,7 @@
    "categories": [
     "social-media"
    ],
-   "updated": "2026-12-06"
-  },
-  {
-   "slug": "lumizone-postsider",
-   "name": "postsider",
-   "by": "lumizone",
-   "desc": "Schedule and publish across 33 social media connectors, with draft approvals, analytics, media, notifications and an emergency publishing pause. Install: .",
-   "url": "https://github.com/lumizone/postsider",
-   "license": "AGPL-3.0",
-   "stars": 30,
-   "lang": "TypeScript",
-   "scope": "both",
-   "official": true,
-   "install": "npx -y @postsider/mcp",
-   "categories": [
-    "social-media"
-   ],
-   "updated": "2026-11-21"
-  },
-  {
-   "slug": "costajohnt-oss-autopilot",
-   "name": "oss-autopilot",
-   "by": "costajohnt",
-   "desc": "Open source contribution manager: PR tracking across repos, issue discovery, CI failure diagnosis and maintainer response drafting.",
-   "url": "https://github.com/costajohnt/oss-autopilot",
-   "license": "MIT",
-   "stars": 30,
-   "lang": "TypeScript",
-   "scope": "both",
-   "official": false,
-   "install": "",
-   "categories": [
-    "version-control"
-   ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "slug": "bivex-kanboard-mcp",

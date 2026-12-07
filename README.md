@@ -31,11 +31,12 @@ Pick one, fill in the blanks, paste it into ChatGPT, Gemini, Claude or your vide
 | Video prompts | 1,851 | Seedance, Seedance 2.0 and 2.5, Wan 3.0, HappyHorse, Gemini Omni, MiniMax Hailuo 3, Grok Imagine |
 | Text prompts | 9,667 | ChatGPT, Claude, Gemini, any model (roles, system prompts, agents), sorted into 11 topics such as coding, marketing, writing and career |
 | Website templates | 1,271 | Hugo, Jekyll, Astro, Next.js, Gatsby, HTML and more (links to their own repositories) |
-| MCP servers | 1,044 | Claude, Cursor, ChatGPT and other MCP clients, in 49 categories (links to their own repositories) |
-| Claude Code plugins | 315 | Claude Code, from the official marketplace, with install commands |
+| MCP servers | 1,050 | Claude, Cursor, ChatGPT and other MCP clients, in 49 categories (links to their own repositories) |
+| Claude Code plugins | 320 | Claude Code, from the official marketplace and NVIDIA's, with install commands |
 | Claude Code hooks | 61 | Claude Code, in 11 categories such as security, formatting and notifications, with the JSON and install command of each |
 | Claude Code settings | 90 | Claude Code: status lines, permission sets, models, telemetry and providers, with the JSON and install command of each |
-| Agent skills | 230 | Claude Code, Codex and other agents, in 7 groups such as coding, design, motion, marketing and research (links to their own repositories) |
+| Agent skills | 236 | Claude Code, Codex and other agents, in 7 groups such as coding, design, motion, marketing and research (links to their own repositories) |
+| Companies | 15 | What Google, NVIDIA, Anthropic, OpenAI, AWS and others publish for AI agents, with the prompts for their models ([fillprompt.com/companies](https://fillprompt.com/companies)) |
 
 - **Sample results.** Image and video prompts show the output they produced, loaded from the original collection.
 - **Fill in the blanks.** Placeholders such as `[OBJECT]` or `{argument name="subject"}` become input fields, and the copy button gives the finished prompt.
@@ -199,7 +200,7 @@ Defined in `scripts/import.mjs` (`SOURCES`) and listed on the site's Credits pag
 
 The Skills page also links to community skill repositories; only their names, descriptions and licenses are shown.
 
-**MCP servers and plugins.** The MCP servers page lists servers from [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) (MIT) under its categories, keeping only those with an open-source license, at least 30 stars, an English description and a repository that is not archived; stars, license and language come from GitHub. The plugins page lists the [official Claude Code plugin marketplace](https://github.com/anthropics/claude-plugins-official) (Apache-2.0) with each plugin's install command. Both are rebuilt with `npm run tools` and link to each project's own repository.
+**MCP servers and plugins.** The MCP servers page lists servers from [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) (MIT) under its categories, keeping only those with an open-source license, at least 30 stars, an English description and a repository that is not archived; stars, license and language come from GitHub. The plugins page lists the [official Claude Code plugin marketplace](https://github.com/anthropics/claude-plugins-official) and [NVIDIA's marketplace](https://github.com/NVIDIA/skills) (both Apache-2.0) with each plugin's install command. A few official servers from Google's own GitHub organisations are added by hand in `scripts/tools.mjs`. The companies pages gather these catalogs by GitHub organisation, as set in [`src/lib/company-rules.mjs`](src/lib/company-rules.mjs). Both are rebuilt with `npm run tools` and link to each project's own repository.
 
 **Hooks and settings.** The hooks and settings pages list the hook and setting components of [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) (MIT): the description, the JSON each one adds to `settings.json`, any script it installs beside it, and its `npx claude-code-templates` install command. Example credentials in them are placeholders. They are rebuilt with `npm run claude-config`.
 

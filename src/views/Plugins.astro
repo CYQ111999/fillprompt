@@ -71,6 +71,7 @@ const crumbs: [string, string][] = cat ? [[m.title, '/plugins'], [label, `/plugi
               {p.license && ` / ${p.license}`}
             </p>
             <p class="line-clamp-3 text-sm text-muted">{p.desc}</p>
+            {p.addMarketplace && <CopyCommand lang={lang} command={p.addMarketplace} />}
             <CopyCommand lang={lang} command={p.install} />
             <p class="flex gap-4 text-sm">
               <a href={p.url} target="_blank" rel="noopener noreferrer nofollow" class="link">{m.source}</a>
@@ -85,7 +86,8 @@ const crumbs: [string, string][] = cat ? [[m.title, '/plugins'], [label, `/plugi
 
     <p class="mt-10 border-t border-ink pt-4 text-sm text-muted">
       {m.note}{' '}
-      <a href="https://github.com/anthropics/claude-plugins-official" target="_blank" rel="noopener noreferrer" class="link">anthropics/claude-plugins-official</a> (Apache-2.0).
+      <a href="https://github.com/anthropics/claude-plugins-official" target="_blank" rel="noopener noreferrer" class="link">anthropics/claude-plugins-official</a> (Apache-2.0) {m.andNvidia}{' '}
+      <a href="https://github.com/NVIDIA/skills" target="_blank" rel="noopener noreferrer" class="link">NVIDIA/skills</a> (Apache-2.0).
     </p>
   </div>
 </Base>

@@ -23,6 +23,8 @@ import {
 } from '../lib/data';
 import { packs } from '../lib/packs';
 import { templates, FRAMEWORK_LABELS } from '../lib/templates';
+import CompanyMark from '../components/CompanyMark.astro';
+import { companies, toolCount } from '../lib/companies';
 import { mcpServers, mcpCategoryLabel, plugins, pluginCategoryLabel, claudeConfig, configCategoryLabel, starsShort } from '../lib/tools';
 import { promptOfTheDay, todayKey } from '../lib/daily';
 import { ui, href, categoryLabels, type Lang } from '../i18n';
@@ -366,6 +368,33 @@ const no = () => pad(++sec);
         ))
       }
     </div>
+  </section>
+
+  {/* Companies: what Google, NVIDIA, Anthropic and others publish for AI agents, and prompts for their models. */}
+  <section class="wrap pt-14">
+    <div class="sec justify-between">
+      <div class="flex items-baseline gap-4">
+        <span class="label">{no()}</span>
+        <h2>{t.secCompanies}</h2>
+      </div>
+      <a href={href(lang, '/companies')} class="link text-sm font-semibold">{t.allCompanies(companies.length)}</a>
+    </div>
+    <p class="mt-2 max-w-2xl text-muted">{t.companiesLead}</p>
+    <ul class="mt-6 grid grid-cols-2 gap-px border border-ink bg-ink sm:grid-cols-4">
+      {
+        companies.slice(0, 8).map((c) => (
+          <li class="bg-paper">
+            <a href={href(lang, `/companies/${c.slug}`)} class="flex h-full items-center gap-3 p-4 transition-colors hover:bg-mark/60">
+              <CompanyMark name={c.name} logo={c.logo} size={32} />
+              <span class="min-w-0">
+                <span class="block truncate font-semibold">{c.name}</span>
+                <span class="block font-mono text-[11px] uppercase tracking-[0.1em] text-muted">{fmt(toolCount(c) + c.prompts)} {t.companyItems}</span>
+              </span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
   </section>
 
   <section class="wrap pt-14">

@@ -5,6 +5,7 @@ import { images, videos, texts, skills, communitySkills, textFilterCounts, webIm
 import { packs } from '../lib/packs';
 import { templates } from '../lib/templates';
 import { mcpServers, plugins, claudeHooks, claudeSettings } from '../lib/tools';
+import { companies } from '../lib/companies';
 import { ui, href, type Lang } from '../i18n';
 
 interface Props {
@@ -28,6 +29,7 @@ const ICON: Record<string, string> = {
   plugins: 'M9 4h6v4h3a2 2 0 0 1 2 2v3h-2a2 2 0 0 0 0 4h2v3a2 2 0 0 1-2 2h-3v-2a2 2 0 0 0-4 0v2H6a2 2 0 0 1-2-2v-3h2a2 2 0 0 0 0-4H4v-3a2 2 0 0 1 2-2h3z',
   skills: 'M12 3l2.6 5.6L20 9.5l-4 4 1 6-5-3-5 3 1-6-4-4 5.4-.9z',
   packs: 'M4 8l8-4 8 4-8 4z M4 12l8 4 8-4 M4 16l8 4 8-4',
+  companies: 'M4 21V7l6-3v17 M10 21V10l10-3v14 M3 21h18 M7 10h.01 M7 14h.01 M14 12h.01 M17 12h.01 M14 16h.01 M17 16h.01',
   sources: 'M4 5h6l2 2h8v12H4z',
   mcp: 'M9 3v5 M15 3v5 M6 8h12v4a6 6 0 0 1-12 0z M12 18v3',
   credits: 'M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z M9 12l2 2 4-4',
@@ -65,6 +67,7 @@ const groups: [string, Item[]][] = [
   [
     s.resources,
     [
+      { key: 'companies', path: '/companies', label: s.companies, n: companies.length },
       { key: 'sources', path: '/sources', label: s.sources, n: sourceStats.length },
       { key: 'mcp', path: '/mcp', label: s.mcp },
       { key: 'credits', path: '/credits', label: s.credits },

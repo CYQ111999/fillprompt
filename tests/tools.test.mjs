@@ -19,10 +19,13 @@ test('MCP servers have a repository, license, stars and a known category', () =>
   assert.equal(new Set(mcp.servers.map((s) => s.slug)).size, mcp.servers.length);
 });
 
-test('plugins have an install command for the marketplace', () => {
+test('plugins have an install command for their marketplace', () => {
   assert.ok(plugins.length > 100, `only ${plugins.length} plugins`);
   for (const p of plugins) {
-    assert.equal(p.install, `/plugin install ${p.name}@${marketplace}`);
+    assert.equal(p.install, `/plugin install ${p.name}@${p.marketplace}`);
+    // Plugins from another marketplace say how to add it; the official one is already in Claude Code.
+    if (p.marketplace === marketplace) assert.equal(p.addMarketplace, '', `${p.name}: addMarketplace`);
+    else assert.match(p.addMarketplace, /^\/plugin marketplace add [\w.-]+\/[\w.-]+$/, `${p.name}: addMarketplace`);
     assert.match(p.url, /^https:\/\//, `${p.name}: url`);
     assert.ok(p.desc && p.category, `${p.name}: desc and category`);
   }
