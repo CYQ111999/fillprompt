@@ -85,9 +85,10 @@ export const pluginCategoryPaths = (paginate: any) =>
 
 export const starsShort = (n: number) => (n >= 1000 ? `${(n / 1000).toFixed(n >= 10000 ? 0 : 1)}k` : String(n));
 
-// Claude Code hooks and settings, gathered by scripts/claude-config.mjs from davila7/claude-code-templates (MIT).
+// Claude Code hooks, settings, agents and commands, gathered by scripts/claude-config.mjs from davila7/claude-code-templates (MIT).
 
-export type ConfigKind = 'hooks' | 'settings';
+export type ConfigKind = 'hooks' | 'settings' | 'agents' | 'commands';
+export const CONFIG_KINDS: ConfigKind[] = ['agents', 'commands', 'hooks', 'settings'];
 export interface ConfigEntry {
   slug: string;
   name: string;
@@ -97,10 +98,16 @@ export interface ConfigEntry {
   desc: string;
   install: string;
   url: string;
-  /** Scripts installed beside the JSON, relative to its folder. */
-  files: string[];
-  /** The JSON the entry adds to settings.json, without its description. */
-  config: string;
+  /** Hooks and settings: scripts installed beside the JSON, relative to its folder. */
+  files?: string[];
+  /** Hooks and settings: the JSON the entry adds to settings.json, without its description. */
+  config?: string;
+  /** Agents and commands: the tools they may use. */
+  tools?: string[];
+  /** Agents: the model they ask for ('sonnet', 'inherit'…), or ''. */
+  model?: string;
+  /** Commands: how to call them, with the arguments they take. */
+  usage?: string;
   /** Hooks: the events they run on and the tools they match. */
   events?: string[];
   matchers?: string[];
@@ -112,9 +119,13 @@ export const CONFIG_TREE = configRaw.tree;
 export const claudeConfig: Record<ConfigKind, { entries: ConfigEntry[]; categories: { slug: string; label: string; count: number }[] }> = {
   hooks: { entries: configRaw.hooks as ConfigEntry[], categories: configRaw.hookCategories },
   settings: { entries: configRaw.settings as ConfigEntry[], categories: configRaw.settingCategories },
+  agents: { entries: configRaw.agents as ConfigEntry[], categories: configRaw.agentCategories },
+  commands: { entries: configRaw.commands as ConfigEntry[], categories: configRaw.commandCategories },
 };
 export const claudeHooks = claudeConfig.hooks.entries;
 export const claudeSettings = claudeConfig.settings.entries;
+export const claudeAgents = claudeConfig.agents.entries;
+export const claudeCommands = claudeConfig.commands.entries;
 export const configCategoryLabel = (kind: ConfigKind, slug: string) => claudeConfig[kind].categories.find((c) => c.slug === slug)?.label ?? slug;
 export const configListPaths = (kind: ConfigKind) => (paginate: any) => paginate(claudeConfig[kind].entries, { pageSize: TOOL_PAGE });
 export const configCategoryPaths = (kind: ConfigKind) => (paginate: any) =>

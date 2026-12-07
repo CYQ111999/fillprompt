@@ -4,6 +4,8 @@ Notable changes to [fillprompt.com](https://fillprompt.com) and this repository.
 
 ## Unreleased
 
+- Claude Code agents (`/agents`, 422 subagents) and commands (`/commands`, 343 slash commands) from claude-code-templates, with install commands.
+- Tabs across the tool catalogs, a Claude Code group in the sidebar, and links from MCP servers and plugins to their company's page.
 - About page (`/about`): what fillprompt is, where its content comes from, who runs it and how to help.
 - Privacy page (`/privacy`): what the site stores, measures and loads from other sites.
 - This changelog.

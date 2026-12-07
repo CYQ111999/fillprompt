@@ -63,7 +63,7 @@ export const SITEMAPS: Record<string, () => Entry[]> = {
       ...mcpCategories.flatMap((c) => paged(`/mcp-servers/category/${c.slug}`, c.count, TOOL_PAGE)),
       ...paged('/plugins', plugins.length, TOOL_PAGE),
       ...pluginCategories.flatMap((c) => paged(`/plugins/category/${c.slug}`, c.count, TOOL_PAGE)),
-      ...(['hooks', 'settings'] as const).flatMap((k) => [
+      ...(['agents', 'commands', 'hooks', 'settings'] as const).flatMap((k) => [
         ...paged(`/${k}`, claudeConfig[k].entries.length, TOOL_PAGE),
         ...claudeConfig[k].categories.flatMap((c) => paged(`/${k}/category/${c.slug}`, c.count, TOOL_PAGE)),
       ]),

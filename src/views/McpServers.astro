@@ -1,10 +1,12 @@
 ---
 // MCP servers: all of them or one category (`cat`), as rows that link to each repository.
 import Base from '../layouts/Base.astro';
+import CatalogTabs from '../components/CatalogTabs.astro';
 import Pagination from '../components/Pagination.astro';
 import CopyCommand from '../components/CopyCommand.astro';
 import { fmt } from '../lib/data';
 import { mcpServers, mcpCategories, mcpCategoryLabel, starsShort, type McpServer } from '../lib/tools';
+import { serverCompany } from '../lib/companies';
 import { ui, href, type Lang } from '../i18n';
 
 interface Props {
@@ -26,7 +28,8 @@ const crumbs: [string, string][] = cat ? [[m.title, '/mcp-servers'], [label, `/m
 ---
 
 <Base lang={lang} title={title} description={description} crumbs={crumbs}>
-  <div class="wrap pt-10">
+  <div class="wrap pt-6">
+    <div class="mb-8"><CatalogTabs lang={lang} current="mcp-servers" /></div>
     {
       cat ? (
         <p class="label">
@@ -93,6 +96,11 @@ const crumbs: [string, string][] = cat ? [[m.title, '/mcp-servers'], [label, `/m
               ))}
             </p>
             {s.install && <CopyCommand lang={lang} command={s.install} />}
+            {serverCompany(s) && (
+              <p class="text-sm">
+                <a href={href(lang, `/companies/${serverCompany(s)!.slug}`)} class="link">{m.moreFrom(serverCompany(s)!.name)}</a>
+              </p>
+            )}
           </li>
         ))
       }

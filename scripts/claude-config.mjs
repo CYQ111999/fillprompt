@@ -1,7 +1,9 @@
-// Collect Claude Code hooks and settings into src/data/claude-config.json.
-// Source: davila7/claude-code-templates (MIT), cli-tool/components/hooks and cli-tool/components/settings.
-// Each entry keeps its description, the JSON it adds to settings.json, the files it ships beside it,
-// the command that installs it, and a link back to the source file.
+// Collect Claude Code hooks, settings, agents and commands into src/data/claude-config.json.
+// Source: davila7/claude-code-templates (MIT), cli-tool/components/{hooks,settings,agents,commands}.
+// Hooks and settings keep their description, the JSON they add to settings.json, the files they ship
+// beside it, the command that installs them and a link to the source file. Agents and commands are
+// Markdown files with front matter: each keeps its description, tools, model or argument hint, the
+// install command and the link; the prompt itself stays in the source repository.
 // Needs a GitHub token for the tree listing: GITHUB_TOKEN, else the one `gh auth token` prints.
 // Usage: node scripts/claude-config.mjs
 import { writeFile } from 'node:fs/promises';
@@ -18,8 +20,52 @@ const RAW = `https://raw.githubusercontent.com/${REPO}/main/`;
 const BLOB = `https://github.com/${REPO}/blob/main/`;
 const TREE = `https://github.com/${REPO}/tree/main/`;
 
-// Hook categories that are about one company's service, not Claude Code itself.
+// Categories that are about one company's service, not Claude Code itself.
 const DROP_HOOK_CATS = new Set(['doordash']);
+const DROP_COMMAND_CATS = new Set(['doordash']);
+
+// Front matter of a Markdown file: simple `key: value` lines, values optionally quoted.
+function frontMatter(md) {
+  const m = md.replace(/^﻿/, '').match(/^---\r?\n([\s\S]*?)\r?\n---/);
+  const out = {};
+  if (!m) return out;
+  const lines = m[1].split(/\r?\n/);
+  for (let i = 0; i < lines.length; i++) {
+    const kv = lines[i].match(/^([\w-]+):\s*(.*)$/);
+    if (!kv) continue;
+    let v = kv[2].trim();
+    // A block scalar (| or >): the indented lines that follow, joined.
+    if (/^[|>][+-]?$/.test(v)) {
+      const block = [];
+      while (i + 1 < lines.length && (/^\s+\S/.test(lines[i + 1]) || lines[i + 1].trim() === '')) block.push(lines[++i].trim());
+      out[kv[1]] = block.join('\n').trim();
+      continue;
+    }
+    if (/^".*"$/.test(v)) {
+      try {
+        v = JSON.parse(v);
+      } catch {
+        v = v.slice(1, -1);
+      }
+    } else if (/^'.*'$/.test(v)) v = v.slice(1, -1).replace(/''/g, "'");
+    out[kv[1]] = v;
+  }
+  return out;
+}
+// A description without its worked examples, on one line and at most about 400 characters.
+function cleanDesc(s) {
+  let d = s.split(/<example>|\n\s*\n|\\n\\n|Examples?:/i)[0].replace(/\\n/g, ' ').replace(/\s+/g, ' ').trim();
+  // A lead-in to a list that was cut off ("…regression testing. Specifically:") goes too.
+  if (d.endsWith(':') && /[.!?]\s/.test(d)) d = d.slice(0, d.search(/[.!?]\s[^.!?]*:$/) + 1);
+  if (d.length > 400) d = d.slice(0, 400).replace(/\s+\S*$/, '') + '…';
+  return d;
+}
+const splitList = (s) =>
+  String(s)
+    .replace(/^\[|\]$/g, '')
+    .split(/,\s*/)
+    .map((x) => x.trim().replace(/^["']|["']$/g, ''))
+    .filter(Boolean);
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 async function get(url, json = true) {
@@ -40,7 +86,7 @@ const titleCase = (s) =>
     .replace(/\bNpm\b/g, 'npm')
     .replace(/^Env File\b/, '.env File');
 const catLabel = (s) =>
-  ({ 'pre-tool': 'Before a tool runs', 'post-tool': 'After a tool runs', 'quality-gates': 'Quality gates', 'git-workflow': 'Git workflow', 'development-tools': 'Developer tools', mcp: 'MCP', api: 'API providers' })[s] ??
+  ({ 'google-workspace': 'Google Workspace', 'nextjs-vercel': 'Next.js & Vercel', 'ai-specialists': 'AI specialists', 'data-ai': 'Data & AI', 'api-graphql': 'API & GraphQL', 'blockchain-web3': 'Blockchain & Web3', 'business-marketing': 'Business & marketing', 'devops-infrastructure': 'DevOps & infrastructure', 'ffmpeg-clip-team': 'FFmpeg clip team', 'mcp-dev-team': 'MCP dev team', 'ocr-extraction-team': 'OCR extraction team', 'ui-analysis': 'UI analysis', 'pre-tool': 'Before a tool runs', 'post-tool': 'After a tool runs', 'quality-gates': 'Quality gates', 'git-workflow': 'Git workflow', 'development-tools': 'Developer tools', mcp: 'MCP', api: 'API providers' })[s] ??
   titleCase(s);
 
 // Secrets in examples are placeholders already; this keeps it that way if one ever slips in.
@@ -99,11 +145,44 @@ async function main() {
   }
   const cats = (list) =>
     [...new Set(list.map((e) => e.category))].sort().map((slug) => ({ slug, label: catLabel(slug), count: list.filter((e) => e.category === slug).length }));
+  for (const kind of ['agents', 'commands']) {
+    // <category>/<name>.md, or <category>/<group>/<name>.md (Google Workspace personas and recipes).
+    const re = new RegExp(`^${BASE}${kind}/([^/]+)/((?:[^/]+/)?[^/]+)\\.md$`);
+    const entries = files.map((f) => [f, f.match(re)]).filter(([, m]) => m && !/(^|\/)README$/i.test(m[2]));
+    const list = (out[kind] = []);
+    for (const [file, [, cat, rel]] of entries) {
+      const name = rel.split('/').pop();
+      if (kind === 'commands' && DROP_COMMAND_CATS.has(cat)) continue;
+      const fm = frontMatter(await get(RAW + file, false));
+      const desc = cleanDesc(fm.description || '');
+      if (!desc) {
+        console.warn(`skip ${file}: no description`);
+        continue;
+      }
+      const hint = (fm['argument-hint'] || '').trim();
+      list.push({
+        slug: `${cat}--${rel.replaceAll('/', '--')}`,
+        name: titleCase(name),
+        id: `${cat}/${rel}`,
+        category: cat,
+        desc,
+        install: `npx claude-code-templates@latest --${kind === 'agents' ? 'agent' : 'command'} ${cat}/${rel}`,
+        url: BLOB + file,
+        tools: splitList(fm.tools || fm['allowed-tools'] || ''),
+        ...(kind === 'agents' ? { model: (fm.model || '').trim() } : { usage: hint ? `/${name} ${hint}` : `/${name}` }),
+      });
+    }
+    list.sort((a, b) => a.category.localeCompare(b.category) || a.name.localeCompare(b.name));
+  }
   out.hookCategories = cats(out.hooks);
   out.settingCategories = cats(out.settings);
+  out.agentCategories = cats(out.agents);
+  out.commandCategories = cats(out.commands);
   out.tree = TREE + BASE;
   await writeFile(OUT, JSON.stringify(out, null, 1) + '\n');
-  console.log(`${out.hooks.length} hooks in ${out.hookCategories.length} categories, ${out.settings.length} settings in ${out.settingCategories.length} categories -> ${path.relative(ROOT, OUT)}`);
+  console.log(
+    `${out.hooks.length} hooks, ${out.settings.length} settings, ${out.agents.length} agents in ${out.agentCategories.length} categories, ${out.commands.length} commands in ${out.commandCategories.length} categories -> ${path.relative(ROOT, OUT)}`,
+  );
 }
 
 main().catch((e) => {
