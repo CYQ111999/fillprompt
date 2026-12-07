@@ -29,6 +29,10 @@ export interface Plugin {
   url: string;
   homepage: string;
   install: string;
+  /** The marketplace the install command names. */
+  marketplace: string;
+  /** The command that adds that marketplace, or '' for the official one. */
+  addMarketplace: string;
   stars: number;
   license: string;
 }

@@ -7,6 +7,8 @@ Notable changes to [fillprompt.com](https://fillprompt.com) and this repository.
 - About page (`/about`): what fillprompt is, where its content comes from, who runs it and how to help.
 - Privacy page (`/privacy`): what the site stores, measures and loads from other sites.
 - This changelog.
+- Companies (`/companies`): one page each for Google, NVIDIA, Anthropic, OpenAI, AWS and 10 more, with their MCP servers, Claude Code plugins, agent skills and prompts for their models.
+- Google and NVIDIA sources: six official Google Cloud MCP servers, NVIDIA's Claude Code plugin marketplace (BioNeMo, DOCA, FLARE, TAO) and skill repositories from Google Gemini and NVIDIA.
 
 ## 1.1.0 (7 December 2026)
 

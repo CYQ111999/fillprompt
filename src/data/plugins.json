@@ -9,6 +9,8 @@
    "url": "https://github.com/42Crunch-AI/claude-plugins/tree/v1.5.5/plugins/api-security-testing",
    "homepage": "https://42crunch.com",
    "install": "/plugin install 42crunch-api-security-testing@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 1,
    "license": ""
   },
@@ -21,6 +23,8 @@
    "url": "https://github.com/ActiveCampaign/activecampaign-plugin",
    "homepage": "https://www.activecampaign.com",
    "install": "/plugin install activecampaign@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 6,
    "license": "MIT"
   },
@@ -33,6 +37,8 @@
    "url": "https://github.com/adobe/skills/tree/main/plugins/creative-cloud/adobe-for-creativity",
    "homepage": "https://github.com/adobe/skills/tree/main/plugins/creative-cloud/adobe-for-creativity",
    "install": "/plugin install adobe-for-creativity@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 346,
    "license": "Apache-2.0"
   },
@@ -45,7 +51,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/agent-sdk-dev",
    "homepage": "https://github.com/anthropics/claude-plugins-public/tree/main/plugins/agent-sdk-dev",
    "install": "/plugin install agent-sdk-dev@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -57,6 +65,8 @@
    "url": "https://github.com/forcedotcom/sf-skills/tree/main/plugins/builder/agentforce-adlc",
    "homepage": "https://github.com/forcedotcom/sf-skills/tree/main/plugins/builder/agentforce-adlc",
    "install": "/plugin install agentforce-adlc@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 1213,
    "license": "Apache-2.0"
   },
@@ -69,6 +79,8 @@
    "url": "https://github.com/endorlabs/ai-plugins",
    "homepage": "https://www.endorlabs.com",
    "install": "/plugin install ai-plugins@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 10,
    "license": "MIT"
   },
@@ -81,6 +93,8 @@
    "url": "https://github.com/AikidoSec/aikido-claude-plugin",
    "homepage": "https://github.com/AikidoSec/aikido-claude-plugin",
    "install": "/plugin install aikido@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 17,
    "license": ""
   },
@@ -93,6 +107,8 @@
    "url": "https://github.com/Airtable/skills/tree/main/plugins/airtable",
    "homepage": "https://www.airtable.com",
    "install": "/plugin install airtable@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 56,
    "license": "MIT"
   },
@@ -105,6 +121,8 @@
    "url": "https://github.com/airwallex/airwallex-marketplace/tree/master/plugins/airwallex-agentos",
    "homepage": "https://www.airwallex.com/docs",
    "install": "/plugin install airwallex-agentos@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 8,
    "license": "Apache-2.0"
   },
@@ -117,6 +135,8 @@
    "url": "https://github.com/aiven/aiven-ai-plugins",
    "homepage": "https://aiven.io",
    "install": "/plugin install aiven@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 1,
    "license": "Apache-2.0"
   },
@@ -129,6 +149,8 @@
    "url": "https://github.com/gemini-cli-extensions/alloydb",
    "homepage": "https://cloud.google.com/alloydb",
    "install": "/plugin install alloydb@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 25,
    "license": "Apache-2.0"
   },
@@ -141,6 +163,8 @@
    "url": "https://github.com/gemini-cli-extensions/alloydb-omni",
    "homepage": "https://github.com/gemini-cli-extensions/alloydb-omni",
    "install": "/plugin install alloydb-omni@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 4,
    "license": "Apache-2.0"
   },
@@ -153,6 +177,8 @@
    "url": "https://github.com/AltimateAI/altimate-claude-plugin/tree/main/plugins/altimate-code",
    "homepage": "https://www.altimate.ai",
    "install": "/plugin install altimate-code@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 5,
    "license": "MIT"
   },
@@ -165,6 +191,8 @@
    "url": "https://github.com/awslabs/agent-plugins/tree/main/plugins/amazon-location-service",
    "homepage": "https://github.com/awslabs/agent-plugins",
    "install": "/plugin install amazon-location-service@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 959,
    "license": "Apache-2.0"
   },
@@ -177,6 +205,8 @@
    "url": "https://github.com/amzn/selling-partner-agentic-toolkit",
    "homepage": "https://github.com/amzn/selling-partner-agentic-toolkit",
    "install": "/plugin install amazon-selling-partner@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 59,
    "license": ""
   },
@@ -189,6 +219,8 @@
    "url": "https://github.com/amd/skills/tree/main/skills",
    "homepage": "https://developer.amd.com/",
    "install": "/plugin install amd-skills@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 525,
    "license": "MIT"
   },
@@ -201,6 +233,8 @@
    "url": "https://github.com/amplitude/mcp-marketplace/tree/main/plugins/amplitude",
    "homepage": "https://github.com/amplitude/mcp-marketplace",
    "install": "/plugin install amplitude@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 50,
    "license": "MIT"
   },
@@ -213,6 +247,8 @@
    "url": "https://github.com/apolloio/apollo-mcp-plugin",
    "homepage": "https://www.apollo.io/",
    "install": "/plugin install apollo@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 45,
    "license": "MIT"
   },
@@ -225,6 +261,8 @@
    "url": "https://github.com/apollographql/skills",
    "homepage": "https://www.apollographql.com",
    "install": "/plugin install apollo-skills@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 139,
    "license": "MIT"
   },
@@ -237,6 +275,8 @@
    "url": "https://github.com/appwrite/claude-plugin",
    "homepage": "https://appwrite.io",
    "install": "/plugin install appwrite@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 11,
    "license": "BSD-3-Clause"
   },
@@ -249,7 +289,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/external_plugins/asana",
    "homepage": "https://github.com/anthropics/claude-plugins-public/tree/main/external_plugins/asana",
    "install": "/plugin install asana@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -261,6 +303,8 @@
    "url": "https://github.com/astronomer/agents",
    "homepage": "https://github.com/astronomer/agents",
    "install": "/plugin install astronomer-data-agents@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 466,
    "license": "Apache-2.0"
   },
@@ -273,6 +317,8 @@
    "url": "https://github.com/atlanhq/agent-toolkit",
    "homepage": "https://docs.atlan.com/",
    "install": "/plugin install atlan@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 43,
    "license": "MIT"
   },
@@ -285,7 +331,9 @@
    "url": "https://github.com/atlassian/atlassian-mcp-server",
    "homepage": "https://github.com/atlassian/atlassian-mcp-server",
    "install": "/plugin install atlassian@claude-plugins-official",
-   "stars": 1206,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 1207,
    "license": "Apache-2.0"
   },
   {
@@ -297,6 +345,8 @@
    "url": "https://github.com/atlassian-labs/twg-plugins",
    "homepage": "https://developer.atlassian.com/cloud/twg-cli/",
    "install": "/plugin install atlassian-twg-cli@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 5,
    "license": "Apache-2.0"
   },
@@ -309,6 +359,8 @@
    "url": "https://github.com/BrainBlend-AI/atomic-agents/tree/HEAD/claude-plugin/atomic-agents",
    "homepage": "https://github.com/BrainBlend-AI/atomic-agents",
    "install": "/plugin install atomic-agents@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 6354,
    "license": "MIT"
   },
@@ -321,6 +373,8 @@
    "url": "https://github.com/auth0/agent-skills/tree/main/plugins/auth0",
    "homepage": "https://auth0.com",
    "install": "/plugin install auth0@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 60,
    "license": "Apache-2.0"
   },
@@ -333,7 +387,9 @@
    "url": "https://github.com/aws/agent-toolkit-for-aws/tree/main/plugins/aws-agents",
    "homepage": "https://github.com/aws/agent-toolkit-for-aws",
    "install": "/plugin install aws-agents@claude-plugins-official",
-   "stars": 3777,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 3784,
    "license": "Apache-2.0"
   },
   {
@@ -345,7 +401,9 @@
    "url": "https://github.com/aws/agent-toolkit-for-aws/tree/main/plugins/aws-agents-for-devsecops",
    "homepage": "https://github.com/aws/agent-toolkit-for-aws",
    "install": "/plugin install aws-agents-for-devsecops@claude-plugins-official",
-   "stars": 3777,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 3784,
    "license": "Apache-2.0"
   },
   {
@@ -357,6 +415,8 @@
    "url": "https://github.com/awslabs/agent-plugins/tree/main/plugins/aws-amplify",
    "homepage": "https://github.com/awslabs/agent-plugins",
    "install": "/plugin install aws-amplify@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 959,
    "license": "Apache-2.0"
   },
@@ -369,7 +429,9 @@
    "url": "https://github.com/aws/agent-toolkit-for-aws/tree/main/plugins/aws-core",
    "homepage": "https://github.com/aws/agent-toolkit-for-aws",
    "install": "/plugin install aws-core@claude-plugins-official",
-   "stars": 3777,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 3784,
    "license": "Apache-2.0"
   },
   {
@@ -381,7 +443,9 @@
    "url": "https://github.com/aws/agent-toolkit-for-aws/tree/main/plugins/aws-data-analytics",
    "homepage": "https://github.com/aws/agent-toolkit-for-aws",
    "install": "/plugin install aws-data-analytics@claude-plugins-official",
-   "stars": 3777,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 3784,
    "license": "Apache-2.0"
   },
   {
@@ -393,6 +457,8 @@
    "url": "https://github.com/awslabs/agent-plugins/tree/main/plugins/aws-serverless",
    "homepage": "https://github.com/awslabs/agent-plugins",
    "install": "/plugin install aws-serverless@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 959,
    "license": "Apache-2.0"
   },
@@ -405,7 +471,9 @@
    "url": "https://github.com/aws/agent-toolkit-for-aws/tree/main/plugins/aws-startup-advisor",
    "homepage": "https://github.com/aws/agent-toolkit-for-aws",
    "install": "/plugin install aws-startup-advisor@claude-plugins-official",
-   "stars": 3777,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 3784,
    "license": "Apache-2.0"
   },
   {
@@ -417,6 +485,8 @@
    "url": "https://github.com/awslabs/agent-plugins/tree/main/plugins/aws-transform",
    "homepage": "https://github.com/awslabs/agent-plugins",
    "install": "/plugin install aws-transform@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 959,
    "license": "Apache-2.0"
   },
@@ -429,7 +499,9 @@
    "url": "https://github.com/microsoft/azure-skills",
    "homepage": "https://github.com/microsoft/azure-skills",
    "install": "/plugin install azure@claude-plugins-official",
-   "stars": 1694,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 1696,
    "license": "MIT"
   },
   {
@@ -441,6 +513,8 @@
    "url": "https://github.com/AzureCosmosDB/cosmosdb-claude-code-plugin",
    "homepage": "https://github.com/AzureCosmosDB/cosmosdb-claude-code-plugin",
    "install": "/plugin install azure-cosmos-db-assistant@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 2,
    "license": "MIT"
   },
@@ -453,6 +527,8 @@
    "url": "https://github.com/microsoft/azure-sql-database-container",
    "homepage": "https://github.com/microsoft/azure-sql-database-container",
    "install": "/plugin install azure-sql-developer@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 36,
    "license": ""
   },
@@ -465,6 +541,8 @@
    "url": "https://github.com/base44/skills",
    "homepage": "https://docs.base44.com",
    "install": "/plugin install base44@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 99,
    "license": "MIT"
   },
@@ -477,6 +555,8 @@
    "url": "https://github.com/Bigdata-com/bigdata-plugins-marketplace/tree/main/plugins/bigdata-com",
    "homepage": "https://docs.bigdata.com",
    "install": "/plugin install bigdata-com@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 2,
    "license": ""
   },
@@ -489,6 +569,8 @@
    "url": "https://github.com/GoogleCloudPlatform/bigquery-data-analytics-plugin",
    "homepage": "https://github.com/GoogleCloudPlatform/bigquery-data-analytics-plugin",
    "install": "/plugin install bigquery-data-analytics@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 55,
    "license": "Apache-2.0"
   },
@@ -501,6 +583,8 @@
    "url": "https://github.com/blackrock/advisor-center-agent-skills",
    "homepage": "https://github.com/blackrock/advisor-center-agent-skills",
    "install": "/plugin install blackrock-advisor-center-plugin@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 11,
    "license": "Apache-2.0"
   },
@@ -513,6 +597,8 @@
    "url": "https://github.com/boltz-bio/boltz-api-skills/tree/main/plugins/boltz",
    "homepage": "https://boltz.bio",
    "install": "/plugin install boltz@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 5,
    "license": "MIT"
   },
@@ -525,6 +611,8 @@
    "url": "https://github.com/box/skills",
    "homepage": "https://github.com/box/skills",
    "install": "/plugin install box@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 10,
    "license": "MIT"
   },
@@ -537,6 +625,8 @@
    "url": "https://github.com/brightdata/skills",
    "homepage": "https://docs.brightdata.com",
    "install": "/plugin install brightdata-plugin@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 272,
    "license": "MIT"
   },
@@ -549,6 +639,8 @@
    "url": "https://github.com/browser-use/plugins/tree/main/browser-use",
    "homepage": "https://browser-use.com",
    "install": "/plugin install browser-use@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 36,
    "license": ""
   },
@@ -561,6 +653,8 @@
    "url": "https://github.com/Automattic/claude-code-wordpress.com",
    "homepage": "https://developer.wordpress.com/wordpress-com-claude-code-plugin/",
    "install": "/plugin install build-with-wordpress@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 55,
    "license": "GPL-2.0"
   },
@@ -573,6 +667,8 @@
    "url": "https://github.com/buildkite/skills",
    "homepage": "https://buildkite.com",
    "install": "/plugin install buildkite@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 22,
    "license": "MIT"
   },
@@ -585,6 +681,8 @@
    "url": "https://github.com/canva-sdks/canva-skills/tree/main/plugins/canva",
    "homepage": "https://www.canva.com",
    "install": "/plugin install canva@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 191,
    "license": "Apache-2.0"
   },
@@ -597,6 +695,8 @@
    "url": "https://github.com/carboneio/carbone-skill",
    "homepage": "https://carbone.io",
    "install": "/plugin install carbone-skill@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 6,
    "license": "Apache-2.0"
   },
@@ -609,6 +709,8 @@
    "url": "https://github.com/carta/plugins/tree/main/plugins/carta-cap-table",
    "homepage": "https://carta.com",
    "install": "/plugin install carta-cap-table@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 16,
    "license": "Apache-2.0"
   },
@@ -621,6 +723,8 @@
    "url": "https://github.com/carta/plugins/tree/main/plugins/carta-crm",
    "homepage": "https://carta.com",
    "install": "/plugin install carta-crm@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 16,
    "license": "Apache-2.0"
   },
@@ -633,6 +737,8 @@
    "url": "https://github.com/carta/plugins/tree/main/plugins/carta-investors",
    "homepage": "https://carta.com",
    "install": "/plugin install carta-investors@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 16,
    "license": "Apache-2.0"
   },
@@ -645,6 +751,8 @@
    "url": "https://github.com/catalystbyzoho/claude-plugin",
    "homepage": "https://catalyst.zoho.com/",
    "install": "/plugin install catalyst-by-zoho@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 4,
    "license": "Apache-2.0"
   },
@@ -657,6 +765,8 @@
    "url": "https://github.com/cap-js/mcp-server",
    "homepage": "https://cap.cloud.sap/",
    "install": "/plugin install cds-mcp@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 120,
    "license": "Apache-2.0"
   },
@@ -669,7 +779,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/champion-kit",
    "homepage": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/champion-kit",
    "install": "/plugin install champion-kit@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -681,7 +793,9 @@
    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
    "homepage": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
    "install": "/plugin install chrome-devtools-mcp@claude-plugins-official",
-   "stars": 61261,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 61439,
    "license": "Apache-2.0"
   },
   {
@@ -693,6 +807,8 @@
    "url": "https://github.com/chronograph-pe/chronograph-gp-claude-plugin",
    "homepage": "https://www.chronograph.pe/",
    "install": "/plugin install chronograph-gp@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 0,
    "license": "Apache-2.0"
   },
@@ -705,6 +821,8 @@
    "url": "https://github.com/chronograph-pe/chronograph-lp-claude-plugin",
    "homepage": "https://www.chronograph.pe/",
    "install": "/plugin install chronograph-lp@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 1,
    "license": "Apache-2.0"
   },
@@ -717,7 +835,9 @@
    "url": "https://github.com/circlefin/skills/tree/master/plugins/circle",
    "homepage": "https://www.circle.com",
    "install": "/plugin install circle-skills@claude-plugins-official",
-   "stars": 172,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 173,
    "license": "Apache-2.0"
   },
   {
@@ -729,6 +849,8 @@
    "url": "https://github.com/circlebackai/claude-code-plugin",
    "homepage": "https://github.com/circlebackai/claude-code-plugin.git",
    "install": "/plugin install circleback@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 3,
    "license": ""
   },
@@ -741,6 +863,8 @@
    "url": "https://github.com/ckeditor/skills",
    "homepage": "https://ckeditor.com",
    "install": "/plugin install ckeditor@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 4,
    "license": "MIT"
   },
@@ -753,7 +877,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/clangd-lsp",
    "homepage": "",
    "install": "/plugin install clangd-lsp@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -765,7 +891,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/claude-code-setup",
    "homepage": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-code-setup",
    "install": "/plugin install claude-code-setup@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -777,7 +905,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/claude-md-management",
    "homepage": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-md-management",
    "install": "/plugin install claude-md-management@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -789,7 +919,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/claude-security",
    "homepage": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-security",
    "install": "/plugin install claude-security@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -801,7 +933,9 @@
    "url": "https://github.com/clay-run/agent-plugins/tree/main/clay",
    "homepage": "https://github.com/clay-run/agent-plugins/tree/main/clay",
    "install": "/plugin install clay@claude-plugins-official",
-   "stars": 160,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 162,
    "license": ""
   },
   {
@@ -813,6 +947,8 @@
    "url": "https://github.com/ClickHouse/clickhouse-claude-code-plugin",
    "homepage": "https://github.com/ClickHouse/clickhouse-claude-code-plugin",
    "install": "/plugin install clickhouse@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 8,
    "license": "Apache-2.0"
   },
@@ -825,6 +961,8 @@
    "url": "https://github.com/ClickHouse/agent-skills",
    "homepage": "https://clickhouse.com",
    "install": "/plugin install clickhouse-best-practices@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 582,
    "license": "Apache-2.0"
   },
@@ -837,6 +975,8 @@
    "url": "https://github.com/gemini-cli-extensions/cloud-sql-mysql",
    "homepage": "https://github.com/gemini-cli-extensions/cloud-sql-mysql",
    "install": "/plugin install cloud-sql-mysql@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 12,
    "license": "Apache-2.0"
   },
@@ -849,6 +989,8 @@
    "url": "https://github.com/gemini-cli-extensions/cloud-sql-postgresql",
    "homepage": "https://cloud.google.com/sql",
    "install": "/plugin install cloud-sql-postgresql@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 42,
    "license": "Apache-2.0"
   },
@@ -861,6 +1003,8 @@
    "url": "https://github.com/gemini-cli-extensions/cloud-sql-sqlserver",
    "homepage": "https://github.com/gemini-cli-extensions/cloud-sql-sqlserver",
    "install": "/plugin install cloud-sql-sqlserver@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 10,
    "license": "Apache-2.0"
   },
@@ -873,7 +1017,9 @@
    "url": "https://github.com/cloudflare/skills",
    "homepage": "https://github.com/cloudflare/skills",
    "install": "/plugin install cloudflare@claude-plugins-official",
-   "stars": 3607,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 3609,
    "license": "Apache-2.0"
   },
   {
@@ -885,6 +1031,8 @@
    "url": "https://github.com/cloudinary-devs/cloudinary-plugin",
    "homepage": "https://cloudinary.com/documentation",
    "install": "/plugin install cloudinary@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 2,
    "license": ""
   },
@@ -897,6 +1045,8 @@
    "url": "https://github.com/cockroachdb/claude-plugin",
    "homepage": "https://github.com/cockroachdb/claude-plugin",
    "install": "/plugin install cockroachdb@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 5,
    "license": "Apache-2.0"
   },
@@ -909,7 +1059,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/code-modernization",
    "homepage": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/code-modernization",
    "install": "/plugin install code-modernization@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -921,7 +1073,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/code-review",
    "homepage": "https://github.com/anthropics/claude-plugins-public/tree/main/plugins/code-review",
    "install": "/plugin install code-review@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -933,7 +1087,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/code-simplifier",
    "homepage": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/code-simplifier",
    "install": "/plugin install code-simplifier@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -945,6 +1101,8 @@
    "url": "https://github.com/coderabbitai/skills",
    "homepage": "https://github.com/coderabbitai/skills",
    "install": "/plugin install coderabbit@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 236,
    "license": "MIT"
   },
@@ -957,7 +1115,9 @@
    "url": "https://github.com/CodSpeedHQ/codspeed",
    "homepage": "https://codspeed.io",
    "install": "/plugin install codspeed@claude-plugins-official",
-   "stars": 401,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 418,
    "license": "Apache-2.0"
   },
   {
@@ -969,7 +1129,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/commit-commands",
    "homepage": "https://github.com/anthropics/claude-plugins-public/tree/main/plugins/commit-commands",
    "install": "/plugin install commit-commands@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -981,6 +1143,8 @@
    "url": "https://github.com/spotify/confidence-ai-plugins",
    "homepage": "https://confidence.spotify.com",
    "install": "/plugin install confidence@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 10,
    "license": "Apache-2.0"
   },
@@ -993,7 +1157,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/external_plugins/context7",
    "homepage": "https://github.com/anthropics/claude-plugins-public/tree/main/external_plugins/context7",
    "install": "/plugin install context7@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -1005,6 +1171,8 @@
    "url": "https://github.com/crowdsecurity/crowdsec-skill",
    "homepage": "https://www.crowdsec.net",
    "install": "/plugin install crowdsec@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 34,
    "license": "MIT"
   },
@@ -1017,6 +1185,8 @@
    "url": "https://github.com/CrowdStrike/foundry-skills",
    "homepage": "https://github.com/CrowdStrike/foundry-skills",
    "install": "/plugin install crowdstrike-falcon-foundry@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 40,
    "license": "MIT"
   },
@@ -1029,7 +1199,9 @@
    "url": "https://github.com/CrowdStrike/fusion-skills",
    "homepage": "https://github.com/CrowdStrike/fusion-skills",
    "install": "/plugin install crowdstrike-falcon-fusion@claude-plugins-official",
-   "stars": 34,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 35,
    "license": "MIT"
   },
   {
@@ -1041,7 +1213,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/csharp-lsp",
    "homepage": "",
    "install": "/plugin install csharp-lsp@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -1053,7 +1227,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/cwc-makers",
    "homepage": "https://claude.com/cwc-makers",
    "install": "/plugin install cwc-makers@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -1065,6 +1241,8 @@
    "url": "https://github.com/dash0hq/dash0-agent-plugin",
    "homepage": "https://dash0.com/",
    "install": "/plugin install dash0@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 7,
    "license": "Apache-2.0"
   },
@@ -1077,6 +1255,8 @@
    "url": "https://github.com/astronomer/agents",
    "homepage": "https://github.com/astronomer/agents",
    "install": "/plugin install data@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 466,
    "license": "Apache-2.0"
   },
@@ -1089,7 +1269,9 @@
    "url": "https://github.com/GoogleCloudPlatform/data-agent-kit-plugin",
    "homepage": "https://cloud.google.com/products/data-agent-kit",
    "install": "/plugin install data-agent-kit@claude-plugins-official",
-   "stars": 258,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 259,
    "license": "Apache-2.0"
   },
   {
@@ -1101,6 +1283,8 @@
    "url": "https://github.com/astronomer/agents",
    "homepage": "https://github.com/astronomer/agents",
    "install": "/plugin install data-engineering@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 466,
    "license": "Apache-2.0"
   },
@@ -1113,6 +1297,8 @@
    "url": "https://github.com/awslabs/agent-plugins/tree/main/plugins/databases-on-aws",
    "homepage": "https://github.com/awslabs/agent-plugins",
    "install": "/plugin install databases-on-aws@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 959,
    "license": "Apache-2.0"
   },
@@ -1125,7 +1311,9 @@
    "url": "https://github.com/databricks/databricks-agent-skills/tree/main/plugins/databricks/claude",
    "homepage": "https://developers.databricks.com/",
    "install": "/plugin install databricks@claude-plugins-official",
-   "stars": 426,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 427,
    "license": ""
   },
   {
@@ -1137,6 +1325,8 @@
    "url": "https://github.com/datadog-labs/claude-code-plugin",
    "homepage": "https://www.datadoghq.com/",
    "install": "/plugin install datadog@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 22,
    "license": "Apache-2.0"
   },
@@ -1149,6 +1339,8 @@
    "url": "https://github.com/datahub-project/datahub-skills",
    "homepage": "https://datahub.com",
    "install": "/plugin install datahub-skills@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 46,
    "license": "Apache-2.0"
   },
@@ -1161,6 +1353,8 @@
    "url": "https://github.com/gemini-cli-extensions/dataproc",
    "homepage": "https://github.com/gemini-cli-extensions/dataproc",
    "install": "/plugin install dataproc@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 1,
    "license": "Apache-2.0"
   },
@@ -1173,6 +1367,8 @@
    "url": "https://github.com/datarobot-oss/datarobot-agent-skills",
    "homepage": "https://datarobot.com",
    "install": "/plugin install datarobot-agent-skills@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 34,
    "license": "Apache-2.0"
   },
@@ -1185,6 +1381,8 @@
    "url": "https://github.com/microsoft/Dataverse-skills/tree/main/.github/plugins/dataverse",
    "homepage": "https://github.com/microsoft/Dataverse-skills",
    "install": "/plugin install dataverse@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 270,
    "license": "MIT"
   },
@@ -1197,7 +1395,9 @@
    "url": "https://github.com/confident-ai/deepeval",
    "homepage": "https://github.com/confident-ai/deepeval",
    "install": "/plugin install deepeval@claude-plugins-official",
-   "stars": 19920,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 19933,
    "license": "Apache-2.0"
   },
   {
@@ -1209,6 +1409,8 @@
    "url": "https://github.com/awslabs/agent-plugins/tree/main/plugins/deploy-on-aws",
    "homepage": "https://github.com/awslabs/agent-plugins",
    "install": "/plugin install deploy-on-aws@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 959,
    "license": "Apache-2.0"
   },
@@ -1221,7 +1423,9 @@
    "url": "https://github.com/wonderwhy-er/DesktopCommanderMCP/tree/main/plugins/claude",
    "homepage": "https://desktopcommander.app",
    "install": "/plugin install desktop-commander@claude-plugins-official",
-   "stars": 10547,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 10553,
    "license": "MIT"
   },
   {
@@ -1233,7 +1437,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/external_plugins/discord",
    "homepage": "",
    "install": "/plugin install discord@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -1245,6 +1451,8 @@
    "url": "https://github.com/dominodatalab/domino-claude-plugin",
    "homepage": "https://www.domino.ai",
    "install": "/plugin install dominodatalab@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 7,
    "license": "MIT"
   },
@@ -1257,6 +1465,8 @@
    "url": "https://github.com/dropbox/dropbox-ai-plugins/tree/main/claude",
    "homepage": "https://www.dropbox.com",
    "install": "/plugin install dropbox@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 14,
    "license": "Apache-2.0"
   },
@@ -1269,6 +1479,8 @@
    "url": "https://github.com/duckdb/duckdb-skills",
    "homepage": "https://duckdb.org",
    "install": "/plugin install duckdb-skills@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 628,
    "license": "MIT"
   },
@@ -1281,6 +1493,8 @@
    "url": "https://github.com/DuendeSoftware/duende-skills",
    "homepage": "https://duendesoftware.com",
    "install": "/plugin install duende-skills@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 9,
    "license": ""
   },
@@ -1293,6 +1507,8 @@
    "url": "https://github.com/Dynatrace/dynatrace-for-ai",
    "homepage": "https://www.dynatrace.com/hub/detail/claude-code-cli/",
    "install": "/plugin install dynatrace@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 191,
    "license": "Apache-2.0"
   },
@@ -1305,7 +1521,9 @@
    "url": "https://github.com/exa-labs/exa-mcp-server",
    "homepage": "https://exa.ai/docs/reference/exa-mcp",
    "install": "/plugin install exa@claude-plugins-official",
-   "stars": 5304,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 5307,
    "license": "MIT"
   },
   {
@@ -1317,7 +1535,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/explanatory-output-style",
    "homepage": "https://github.com/anthropics/claude-plugins-public/tree/main/plugins/explanatory-output-style",
    "install": "/plugin install explanatory-output-style@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -1329,7 +1549,9 @@
    "url": "https://github.com/expo/skills/tree/main/plugins/expo",
    "homepage": "https://github.com/expo/skills/blob/main/plugins/expo/README.md",
    "install": "/plugin install expo@claude-plugins-official",
-   "stars": 4309,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 4327,
    "license": "MIT"
   },
   {
@@ -1341,7 +1563,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/external_plugins/fakechat",
    "homepage": "",
    "install": "/plugin install fakechat@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -1353,6 +1577,8 @@
    "url": "https://github.com/fastly/fastly-agent-toolkit",
    "homepage": "https://github.com/fastly/fastly-agent-toolkit/blob/main/README.md",
    "install": "/plugin install fastly-agent-toolkit@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 38,
    "license": "MIT"
   },
@@ -1365,7 +1591,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/feature-dev",
    "homepage": "https://github.com/anthropics/claude-plugins-public/tree/main/plugins/feature-dev",
    "install": "/plugin install feature-dev@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -1377,6 +1605,8 @@
    "url": "https://github.com/voxel51/fiftyone-skills",
    "homepage": "https://docs.voxel51.com/",
    "install": "/plugin install fiftyone@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 49,
    "license": "Apache-2.0"
   },
@@ -1389,7 +1619,9 @@
    "url": "https://github.com/figma/mcp-server-guide",
    "homepage": "https://github.com/figma/mcp-server-guide",
    "install": "/plugin install figma@claude-plugins-official",
-   "stars": 2476,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 2483,
    "license": ""
   },
   {
@@ -1401,7 +1633,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/external_plugins/firebase",
    "homepage": "https://github.com/anthropics/claude-plugins-public/tree/main/external_plugins/firebase",
    "install": "/plugin install firebase@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -1413,6 +1647,8 @@
    "url": "https://github.com/firecrawl/firecrawl-claude-plugin",
    "homepage": "https://github.com/firecrawl/firecrawl-claude-plugin.git",
    "install": "/plugin install firecrawl@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 277,
    "license": "MIT"
   },
@@ -1425,6 +1661,8 @@
    "url": "https://github.com/gemini-cli-extensions/firestore-native",
    "homepage": "https://github.com/gemini-cli-extensions/firestore-native",
    "install": "/plugin install firestore-native@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 31,
    "license": "Apache-2.0"
   },
@@ -1437,6 +1675,8 @@
    "url": "https://github.com/atlassian/forge-skills",
    "homepage": "https://developer.atlassian.com/platform/forge/",
    "install": "/plugin install forge-skills@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 39,
    "license": "Apache-2.0"
   },
@@ -1449,7 +1689,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/frontend-design",
    "homepage": "https://github.com/anthropics/claude-plugins-public/tree/main/plugins/frontend-design",
    "install": "/plugin install frontend-design@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -1461,6 +1703,8 @@
    "url": "https://github.com/fullstorydev/fullstory-skills",
    "homepage": "https://www.fullstory.com",
    "install": "/plugin install fullstory@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 11,
    "license": "MIT"
   },
@@ -1473,6 +1717,8 @@
    "url": "https://github.com/GC-AI-Inc/gc-ai-claude-plugin",
    "homepage": "https://docs.gc.ai/api-reference/mcp/overview",
    "install": "/plugin install gc-ai@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 0,
    "license": "MIT"
   },
@@ -1485,7 +1731,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/external_plugins/github",
    "homepage": "https://github.com/anthropics/claude-plugins-public/tree/main/external_plugins/github",
    "install": "/plugin install github@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -1497,6 +1745,8 @@
    "url": "https://github.com/gitkraken/claude-plugin",
    "homepage": "https://www.gitkraken.com",
    "install": "/plugin install gitkraken@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 0,
    "license": "MIT"
   },
@@ -1509,7 +1759,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/external_plugins/gitlab",
    "homepage": "https://github.com/anthropics/claude-plugins-public/tree/main/external_plugins/gitlab",
    "install": "/plugin install gitlab@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -1521,6 +1773,8 @@
    "url": "https://github.com/gemini-cli-extensions/google-cloud-storage",
    "homepage": "https://cloud.google.com/storage",
    "install": "/plugin install google-cloud-storage@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 36,
    "license": "Apache-2.0"
   },
@@ -1533,7 +1787,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/gopls-lsp",
    "homepage": "",
    "install": "/plugin install gopls-lsp@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -1545,6 +1801,8 @@
    "url": "https://github.com/GovTribe/claude-plugin",
    "homepage": "https://govtribe.com",
    "install": "/plugin install govtribe@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 0,
    "license": "Apache-2.0"
   },
@@ -1557,6 +1815,8 @@
    "url": "https://github.com/grafana/ai-marketplace/tree/main/plugins/grafana-assistant",
    "homepage": "https://grafana.com",
    "install": "/plugin install grafana-assistant@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 21,
    "license": "Apache-2.0"
   },
@@ -1569,6 +1829,8 @@
    "url": "https://github.com/grafana/ai-marketplace/tree/main/plugins/grafana-cloud-mcp",
    "homepage": "https://grafana.com",
    "install": "/plugin install grafana-cloud-mcp@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 21,
    "license": "Apache-2.0"
   },
@@ -1581,6 +1843,8 @@
    "url": "https://github.com/grafana/ai-marketplace/tree/main/plugins/grafana-mcp",
    "homepage": "https://grafana.com",
    "install": "/plugin install grafana-mcp@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 21,
    "license": "Apache-2.0"
   },
@@ -1593,6 +1857,8 @@
    "url": "https://github.com/greptileai/skills/tree/greptile--v1.3.1/plugins/greptile",
    "homepage": "https://www.greptile.com/docs/mcp-v2/overview",
    "install": "/plugin install greptile@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 451,
    "license": "MIT"
   },
@@ -1605,6 +1871,8 @@
    "url": "https://github.com/growthbook/skills",
    "homepage": "https://growthbook.io",
    "install": "/plugin install growthbook@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 31,
    "license": "MIT"
   },
@@ -1617,6 +1885,8 @@
    "url": "https://github.com/honeycombio/agent-skill/tree/main/honeycomb",
    "homepage": "https://www.honeycomb.io",
    "install": "/plugin install honeycomb@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 28,
    "license": "MIT"
   },
@@ -1629,7 +1899,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/hookify",
    "homepage": "https://github.com/anthropics/claude-plugins-public/tree/main/plugins/hookify",
    "install": "/plugin install hookify@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -1641,7 +1913,9 @@
    "url": "https://github.com/hostinger/claude-plugin",
    "homepage": "https://www.hostinger.com",
    "install": "/plugin install hostinger@claude-plugins-official",
-   "stars": 13,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 14,
    "license": ""
   },
   {
@@ -1653,6 +1927,8 @@
    "url": "https://github.com/HubSpot/hubspot-mcp-plugins/tree/main/HubSpot-Sales",
    "homepage": "https://www.hubspot.com",
    "install": "/plugin install hubspot-sales@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 5,
    "license": "Apache-2.0"
   },
@@ -1665,7 +1941,9 @@
    "url": "https://github.com/huggingface/skills",
    "homepage": "https://github.com/huggingface/skills.git",
    "install": "/plugin install huggingface-skills@claude-plugins-official",
-   "stars": 11477,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 11480,
    "license": "Apache-2.0"
   },
   {
@@ -1677,6 +1955,8 @@
    "url": "https://github.com/hunter-io/claude-plugin",
    "homepage": "https://hunter.io",
    "install": "/plugin install hunter@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 10,
    "license": "MIT"
   },
@@ -1689,7 +1969,9 @@
    "url": "https://github.com/heygen-com/hyperframes",
    "homepage": "https://hyperframes.heygen.com",
    "install": "/plugin install hyperframes@claude-plugins-official",
-   "stars": 96585,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 96763,
    "license": "Apache-2.0"
   },
   {
@@ -1701,6 +1983,8 @@
    "url": "https://github.com/taosdata/agent-skills/tree/main/plugins/idmp-plugin",
    "homepage": "https://github.com/taosdata/agent-skills",
    "install": "/plugin install idmp-plugin@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 2,
    "license": "MIT"
   },
@@ -1713,7 +1997,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/external_plugins/imessage",
    "homepage": "",
    "install": "/plugin install imessage@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -1725,6 +2011,8 @@
    "url": "https://github.com/incident-io/skills/tree/main/plugins/incident-io",
    "homepage": "https://incident.io",
    "install": "/plugin install incident-io@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 3,
    "license": "MIT"
   },
@@ -1737,6 +2025,8 @@
    "url": "https://github.com/forcedotcom/informatica-claude-plugins/tree/main/informatica-for-claude-platform",
    "homepage": "https://github.com/forcedotcom/informatica-claude-plugins/tree/main/informatica-for-claude-platform",
    "install": "/plugin install informatica-for-claude-platform@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 1,
    "license": "Apache-2.0"
   },
@@ -1749,6 +2039,8 @@
    "url": "https://github.com/intercom/claude-plugin-external",
    "homepage": "https://github.com/intercom/claude-plugin-external",
    "install": "/plugin install intercom@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 3,
    "license": "MIT"
   },
@@ -1761,6 +2053,8 @@
    "url": "https://github.com/intuit/quickbooks-claude-plugin",
    "homepage": "https://github.com/intuit/quickbooks-claude-plugin",
    "install": "/plugin install intuit-quickbooks@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 2,
    "license": "Apache-2.0"
   },
@@ -1773,7 +2067,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/jdtls-lsp",
    "homepage": "",
    "install": "/plugin install jdtls-lsp@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -1785,6 +2081,8 @@
    "url": "https://github.com/jfrog/claude-plugin",
    "homepage": "https://jfrog.com",
    "install": "/plugin install jfrog@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 6,
    "license": "Apache-2.0"
   },
@@ -1797,6 +2095,8 @@
    "url": "https://github.com/gemini-cli-extensions/knowledge-catalog",
    "homepage": "https://github.com/gemini-cli-extensions/knowledge-catalog",
    "install": "/plugin install knowledge-catalog@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 36,
    "license": "Apache-2.0"
   },
@@ -1809,7 +2109,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/kotlin-lsp",
    "homepage": "",
    "install": "/plugin install kotlin-lsp@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -1821,7 +2123,9 @@
    "url": "https://github.com/langfuse/skills",
    "homepage": "https://langfuse.com",
    "install": "/plugin install langfuse@claude-plugins-official",
-   "stars": 352,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 353,
    "license": "MIT"
   },
   {
@@ -1833,6 +2137,8 @@
    "url": "https://github.com/langfuse/claude-observability-plugin",
    "homepage": "https://langfuse.com/integrations/other/claude-code",
    "install": "/plugin install langfuse-observability@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 32,
    "license": "MIT"
   },
@@ -1845,7 +2151,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/external_plugins/laravel-boost",
    "homepage": "https://github.com/anthropics/claude-plugins-public/tree/main/external_plugins/laravel-boost",
    "install": "/plugin install laravel-boost@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -1857,6 +2165,8 @@
    "url": "https://github.com/Leadfeeder/leadfeeder-mcp-plugin",
    "homepage": "https://www.leadfeeder.com",
    "install": "/plugin install leadfeeder@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 0,
    "license": "Apache-2.0"
   },
@@ -1869,6 +2179,8 @@
    "url": "https://github.com/coursera/skills/tree/main/skills",
    "homepage": "https://github.com/coursera/skills",
    "install": "/plugin install learn-with-coursera@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 2,
    "license": ""
   },
@@ -1881,7 +2193,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/learning-output-style",
    "homepage": "https://github.com/anthropics/claude-plugins-public/tree/main/plugins/learning-output-style",
    "install": "/plugin install learning-output-style@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -1893,6 +2207,8 @@
    "url": "https://github.com/legalzoom/claude-plugins/tree/main/plugins/legalzoom",
    "homepage": "https://www.legalzoom.com/",
    "install": "/plugin install legalzoom@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 1,
    "license": ""
   },
@@ -1905,7 +2221,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/external_plugins/linear",
    "homepage": "https://github.com/anthropics/claude-plugins-public/tree/main/external_plugins/linear",
    "install": "/plugin install linear@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -1917,6 +2235,8 @@
    "url": "https://github.com/linq-lab/linq-alpha-plugin/tree/main/plugins/linq-alpha",
    "homepage": "https://www.linqalpha.com",
    "install": "/plugin install linq-alpha@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 0,
    "license": "Apache-2.0"
   },
@@ -1929,6 +2249,8 @@
    "url": "https://github.com/Shopify/liquid-skills/tree/main/plugins/liquid-lsp",
    "homepage": "https://github.com/Shopify/liquid-skills/tree/main/plugins/liquid-lsp",
    "install": "/plugin install liquid-lsp@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 38,
    "license": ""
   },
@@ -1941,6 +2263,8 @@
    "url": "https://github.com/Shopify/liquid-skills/tree/main/plugins/liquid-skills",
    "homepage": "https://github.com/Shopify/liquid-skills/tree/main/plugins/liquid-skills",
    "install": "/plugin install liquid-skills@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 38,
    "license": ""
   },
@@ -1953,6 +2277,8 @@
    "url": "https://github.com/pydantic/skills/tree/main/plugins/logfire",
    "homepage": "https://github.com/pydantic/skills/tree/main/plugins/logfire",
    "install": "/plugin install logfire@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 163,
    "license": "MIT"
   },
@@ -1965,6 +2291,8 @@
    "url": "https://github.com/LogRocket/logrocket-claude-plugin/tree/main/plugins/logrocket",
    "homepage": "https://logrocket.com",
    "install": "/plugin install logrocket@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 2,
    "license": ""
   },
@@ -1977,6 +2305,8 @@
    "url": "https://github.com/gemini-cli-extensions/looker",
    "homepage": "https://github.com/gemini-cli-extensions/looker",
    "install": "/plugin install looker@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 59,
    "license": "Apache-2.0"
   },
@@ -1989,6 +2319,8 @@
    "url": "https://github.com/lovablelabs/mcp",
    "homepage": "https://lovable.dev",
    "install": "/plugin install lovable@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 16,
    "license": "Apache-2.0"
   },
@@ -2001,7 +2333,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/lua-lsp",
    "homepage": "",
    "install": "/plugin install lua-lsp@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -2013,6 +2347,8 @@
    "url": "https://github.com/ory/lumen",
    "homepage": "https://www.ory.sh",
    "install": "/plugin install lumen@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 320,
    "license": ""
   },
@@ -2025,6 +2361,8 @@
    "url": "https://github.com/lusha-oss/lusha-mcp-plugin",
    "homepage": "https://www.lusha.com",
    "install": "/plugin install lusha@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 4,
    "license": "MIT"
   },
@@ -2037,6 +2375,8 @@
    "url": "https://github.com/mapbox/mapbox-agent-skills",
    "homepage": "https://www.mapbox.com",
    "install": "/plugin install mapbox@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 92,
    "license": "MIT"
   },
@@ -2049,7 +2389,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/math-olympiad",
    "homepage": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/math-olympiad",
    "install": "/plugin install math-olympiad@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -2061,7 +2403,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/math-proof",
    "homepage": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/math-proof",
    "install": "/plugin install math-proof@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -2073,7 +2417,9 @@
    "url": "https://github.com/mattpocock/skills",
    "homepage": "https://github.com/mattpocock/skills",
    "install": "/plugin install mattpocock-skills@claude-plugins-official",
-   "stars": 341075,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 341416,
    "license": "MIT"
   },
   {
@@ -2085,7 +2431,9 @@
    "url": "https://github.com/modelcontextprotocol/ext-apps/tree/main/plugins/mcp-apps",
    "homepage": "https://modelcontextprotocol.io",
    "install": "/plugin install mcp-apps@claude-plugins-official",
-   "stars": 3205,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 3206,
    "license": ""
   },
   {
@@ -2097,7 +2445,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/mcp-server-dev",
    "homepage": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/mcp-server-dev",
    "install": "/plugin install mcp-server-dev@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -2109,7 +2459,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/mcp-tunnels",
    "homepage": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/mcp-tunnels",
    "install": "/plugin install mcp-tunnels@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -2121,6 +2473,8 @@
    "url": "https://github.com/mercadopago/mercadopago-claude-marketplace/tree/main/plugins/mercadopago",
    "homepage": "https://github.com/mercadopago/mercadopago-claude-marketplace/tree/main/plugins/mercadopago",
    "install": "/plugin install mercadopago@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 35,
    "license": "Apache-2.0"
   },
@@ -2133,6 +2487,8 @@
    "url": "https://github.com/mergifyio/mergify-cli",
    "homepage": "https://mergify.com",
    "install": "/plugin install mergify@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 32,
    "license": ""
   },
@@ -2145,6 +2501,8 @@
    "url": "https://github.com/MicrosoftDocs/mcp",
    "homepage": "https://github.com/microsoftdocs/mcp",
    "install": "/plugin install microsoft-docs@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 2034,
    "license": "CC-BY-4.0"
   },
@@ -2157,6 +2515,8 @@
    "url": "https://github.com/awslabs/startups/tree/main/migrate/plugins/migration-to-aws",
    "homepage": "https://github.com/awslabs/startups",
    "install": "/plugin install migration-to-aws@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 32,
    "license": "Apache-2.0"
   },
@@ -2169,6 +2529,8 @@
    "url": "https://github.com/mintlify/mintlify-claude-plugin",
    "homepage": "https://www.mintlify.com/",
    "install": "/plugin install mintlify@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 7,
    "license": "MIT"
   },
@@ -2181,6 +2543,8 @@
    "url": "https://github.com/miroapp/miro-ai/tree/main/claude-plugins/miro",
    "homepage": "https://miro.com",
    "install": "/plugin install miro@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 175,
    "license": "MIT"
   },
@@ -2193,6 +2557,8 @@
    "url": "https://github.com/mlflow/skills",
    "homepage": "https://mlflow.org/",
    "install": "/plugin install mlflow@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 93,
    "license": "Apache-2.0"
   },
@@ -2205,7 +2571,9 @@
    "url": "https://github.com/GoogleChrome/modern-web-guidance",
    "homepage": "https://goo.gle/modern-web-guidance",
    "install": "/plugin install modern-web-guidance@claude-plugins-official",
-   "stars": 29372,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 29453,
    "license": "Apache-2.0"
   },
   {
@@ -2217,6 +2585,8 @@
    "url": "https://github.com/mondaycom/mcp/tree/master/plugins/monday-crm",
    "homepage": "https://monday.com",
    "install": "/plugin install monday-crm@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 442,
    "license": "MIT"
   },
@@ -2229,6 +2599,8 @@
    "url": "https://github.com/mongodb/agent-skills/tree/main/plugins/mongodb",
    "homepage": "https://www.mongodb.com/docs/mcp-server/overview/",
    "install": "/plugin install mongodb@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 212,
    "license": "Apache-2.0"
   },
@@ -2241,6 +2613,8 @@
    "url": "https://github.com/mongodb/agent-skills/tree/main/plugins/mongodb-atlas",
    "homepage": "https://www.mongodb.com/docs/mcp-server/get-started/",
    "install": "/plugin install mongodb-atlas@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 212,
    "license": "Apache-2.0"
   },
@@ -2253,6 +2627,8 @@
    "url": "https://github.com/neondatabase/agent-skills/tree/main/plugins/neon-postgres",
    "homepage": "https://github.com/neondatabase/agent-skills/tree/main/plugins/neon-postgres",
    "install": "/plugin install neon@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 122,
    "license": "Apache-2.0"
   },
@@ -2265,7 +2641,9 @@
    "url": "https://github.com/netlify/context-and-tools",
    "homepage": "https://github.com/netlify/context-and-tools",
    "install": "/plugin install netlify-skills@claude-plugins-official",
-   "stars": 59,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 60,
    "license": "MIT"
   },
   {
@@ -2277,6 +2655,8 @@
    "url": "https://github.com/oracle/netsuite-suitecloud-sdk/tree/ai-plugins-dist/anthropic/netsuite-ai-companion",
    "homepage": "https://github.com/oracle/netsuite-suitecloud-sdk/tree/ai-plugins-dist/anthropic/netsuite-ai-companion",
    "install": "/plugin install netsuite-ai-companion@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 390,
    "license": "UPL-1.0"
   },
@@ -2289,6 +2669,8 @@
    "url": "https://github.com/oracle/netsuite-suitecloud-sdk/tree/ai-plugins-dist/anthropic/netsuite-finance-analyst",
    "homepage": "https://github.com/oracle/netsuite-suitecloud-sdk/tree/ai-plugins-dist/anthropic/netsuite-finance-analyst",
    "install": "/plugin install netsuite-finance-analyst@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 390,
    "license": "UPL-1.0"
   },
@@ -2301,6 +2683,8 @@
    "url": "https://github.com/oracle/netsuite-suitecloud-sdk/tree/ai-plugins-dist/anthropic/netsuite-suitecloud",
    "homepage": "https://github.com/oracle/netsuite-suitecloud-sdk/tree/ai-plugins-dist/anthropic/netsuite-suitecloud",
    "install": "/plugin install netsuite-suitecloud@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 390,
    "license": "UPL-1.0"
   },
@@ -2313,6 +2697,8 @@
    "url": "https://github.com/newrelic/claude-code-plugin",
    "homepage": "https://newrelic.com",
    "install": "/plugin install newrelic@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 7,
    "license": ""
   },
@@ -2325,6 +2711,8 @@
    "url": "https://github.com/nvsecurity/nightvision-skills",
    "homepage": "https://github.com/nvsecurity/nightvision-skills",
    "install": "/plugin install nightvision@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 3,
    "license": "Apache-2.0"
   },
@@ -2337,6 +2725,8 @@
    "url": "https://github.com/Nimbleway/agent-skills",
    "homepage": "https://docs.nimbleway.com/integrations/agent-skills/plugin-installation",
    "install": "/plugin install nimble@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 77,
    "license": "MIT"
   },
@@ -2349,6 +2739,8 @@
    "url": "https://github.com/Noibu/ai-plugin/tree/main/src",
    "homepage": "https://help.noibu.com/articles/3918362002-overview-of-the-noibu-plugin-for-claude",
    "install": "/plugin install noibu@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 5,
    "license": "MIT"
   },
@@ -2361,8 +2753,52 @@
    "url": "https://github.com/makenotion/claude-code-notion-plugin",
    "homepage": "https://github.com/makenotion/claude-code-notion-plugin",
    "install": "/plugin install notion@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 517,
    "license": ""
+  },
+  {
+   "slug": "nvidia-bionemo",
+   "name": "nvidia-bionemo",
+   "by": "NVIDIA",
+   "desc": "NVIDIA BioNeMo skills for biomolecular research: structure prediction, docking, generative chemistry, genomics, protein design, and workflow validation.",
+   "category": "other",
+   "url": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo",
+   "homepage": "",
+   "install": "/plugin install nvidia-bionemo@nvidia-official",
+   "marketplace": "nvidia-official",
+   "addMarketplace": "/plugin marketplace add NVIDIA/skills",
+   "stars": 4374,
+   "license": "Apache-2.0"
+  },
+  {
+   "slug": "nvidia-doca",
+   "name": "nvidia-doca",
+   "by": "NVIDIA",
+   "desc": "NVIDIA DOCA skills for developing, deploying, operating, and debugging applications on BlueField DPUs and ConnectX networking devices.",
+   "category": "other",
+   "url": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-doca",
+   "homepage": "",
+   "install": "/plugin install nvidia-doca@nvidia-official",
+   "marketplace": "nvidia-official",
+   "addMarketplace": "/plugin marketplace add NVIDIA/skills",
+   "stars": 4374,
+   "license": "Apache-2.0"
+  },
+  {
+   "slug": "nvidia-nvflare",
+   "name": "nvidia-nvflare",
+   "by": "NVIDIA",
+   "desc": "NVIDIA FLARE skills for federated learning conversion, job diagnosis, federated statistics, and Auto-FL optimization and reporting.",
+   "category": "other",
+   "url": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-nvflare",
+   "homepage": "",
+   "install": "/plugin install nvidia-nvflare@nvidia-official",
+   "marketplace": "nvidia-official",
+   "addMarketplace": "/plugin marketplace add NVIDIA/skills",
+   "stars": 4374,
+   "license": "Apache-2.0"
   },
   {
    "slug": "nvidia-skills",
@@ -2373,7 +2809,37 @@
    "url": "https://github.com/NVIDIA/skills/tree/main/plugins/nvidia-skills",
    "homepage": "https://build.nvidia.com/skills/",
    "install": "/plugin install nvidia-skills@claude-plugins-official",
-   "stars": 4366,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 4374,
+   "license": "Apache-2.0"
+  },
+  {
+   "slug": "nvidia-skills-2",
+   "name": "nvidia-skills",
+   "by": "NVIDIA",
+   "desc": "Find the right NVIDIA skill for GPU acceleration, CUDA, AI agents, data loading, training, inference, robotics, Physical AI, Omniverse, simulation, and other NVIDIA-powered workflows.",
+   "category": "other",
+   "url": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-skills",
+   "homepage": "",
+   "install": "/plugin install nvidia-skills@nvidia-official",
+   "marketplace": "nvidia-official",
+   "addMarketplace": "/plugin marketplace add NVIDIA/skills",
+   "stars": 4374,
+   "license": "Apache-2.0"
+  },
+  {
+   "slug": "nvidia-tao-toolkit",
+   "name": "nvidia-tao-toolkit",
+   "by": "NVIDIA",
+   "desc": "NVIDIA TAO skill bank with generated capability discovery for model training, data processing, application workflows, AutoML, and platform execution.",
+   "category": "other",
+   "url": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-tao-toolkit",
+   "homepage": "",
+   "install": "/plugin install nvidia-tao-toolkit@nvidia-official",
+   "marketplace": "nvidia-official",
+   "addMarketplace": "/plugin marketplace add NVIDIA/skills",
+   "stars": 4374,
    "license": "Apache-2.0"
   },
   {
@@ -2385,6 +2851,8 @@
    "url": "https://github.com/oracle-samples/oracle-aidp-samples/tree/main/ai/claude-code-plugins/oracle-ai-data-platform-workbench-databricks-migrator",
    "homepage": "https://docs.oracle.com/en/cloud/paas/ai-data-platform/index.html",
    "install": "/plugin install oracle-ai-data-platform-workbench-databricks-migrator@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 63,
    "license": "UPL-1.0"
   },
@@ -2397,6 +2865,8 @@
    "url": "https://github.com/oracle-samples/oracle-aidp-samples/tree/main/ai/claude-code-plugins/oracle-ai-data-platform-workbench-engineer-agent",
    "homepage": "https://docs.oracle.com/en/cloud/paas/ai-data-platform/index.html",
    "install": "/plugin install oracle-ai-data-platform-workbench-engineer-agent@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 63,
    "license": "UPL-1.0"
   },
@@ -2409,6 +2879,8 @@
    "url": "https://github.com/oracle-samples/oracle-aidp-samples/tree/main/ai/claude-code-plugins/oracle-ai-data-platform-workbench-spark-connectors",
    "homepage": "https://docs.oracle.com/en/cloud/paas/ai-data-platform/index.html",
    "install": "/plugin install oracle-ai-data-platform-workbench-spark-connectors@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 63,
    "license": "UPL-1.0"
   },
@@ -2421,6 +2893,8 @@
    "url": "https://github.com/gemini-cli-extensions/oracledb",
    "homepage": "https://github.com/gemini-cli-extensions/oracledb",
    "install": "/plugin install oracledb@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 12,
    "license": "Apache-2.0"
   },
@@ -2433,6 +2907,8 @@
    "url": "https://github.com/growthxai/output/tree/main/coding_assistants/claude/plugins/outputai",
    "homepage": "https://output.ai",
    "install": "/plugin install outputai@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 444,
    "license": "Apache-2.0"
   },
@@ -2445,6 +2921,8 @@
    "url": "https://github.com/PagerDuty/claude-code-plugins",
    "homepage": "https://github.com/PagerDuty/claude-code-plugins",
    "install": "/plugin install pagerduty@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 7,
    "license": "Apache-2.0"
   },
@@ -2457,6 +2935,8 @@
    "url": "https://github.com/paypal/AI-Toolkit",
    "homepage": "https://developer.paypal.com/",
    "install": "/plugin install paypal@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 47,
    "license": "Apache-2.0"
   },
@@ -2469,6 +2949,8 @@
    "url": "https://github.com/pendo-io/claude-pendo-plugin/tree/main/plugins/pendo-analytics",
    "homepage": "https://github.com/pendo-io/claude-pendo-plugin/tree/main/plugins/pendo-analytics",
    "install": "/plugin install pendo-analytics@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 2,
    "license": "MIT"
   },
@@ -2481,6 +2963,8 @@
    "url": "https://github.com/pendo-io/claude-pendo-plugin/tree/main/plugins/pendo-guides",
    "homepage": "https://github.com/pendo-io/claude-pendo-plugin/tree/main/plugins/pendo-guides",
    "install": "/plugin install pendo-guides@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 2,
    "license": "MIT"
   },
@@ -2493,6 +2977,8 @@
    "url": "https://github.com/pendo-io/claude-pendo-plugin/tree/main/plugins/pendo-orchestrate",
    "homepage": "https://github.com/pendo-io/claude-pendo-plugin/tree/main/plugins/pendo-orchestrate",
    "install": "/plugin install pendo-orchestrate@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 2,
    "license": "MIT"
   },
@@ -2505,7 +2991,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/php-lsp",
    "homepage": "",
    "install": "/plugin install php-lsp@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -2517,6 +3005,8 @@
    "url": "https://github.com/gopigment/ai-plugins",
    "homepage": "https://www.pigment.com",
    "install": "/plugin install pigment@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 23,
    "license": ""
   },
@@ -2529,6 +3019,8 @@
    "url": "https://github.com/pinecone-io/pinecone-claude-code-plugin",
    "homepage": "https://github.com/pinecone-io/pinecone-claude-code-plugin",
    "install": "/plugin install pinecone@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 69,
    "license": "MIT"
   },
@@ -2541,6 +3033,8 @@
    "url": "https://github.com/pixeltable/pixeltable-skill",
    "homepage": "https://docs.pixeltable.com",
    "install": "/plugin install pixeltable@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 6,
    "license": "Apache-2.0"
   },
@@ -2553,6 +3047,8 @@
    "url": "https://github.com/planetscale/claude-plugin",
    "homepage": "https://planetscale.com/",
    "install": "/plugin install planetscale@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 5,
    "license": "Apache-2.0"
   },
@@ -2565,7 +3061,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/playground",
    "homepage": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/playground",
    "install": "/plugin install playground@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -2577,7 +3075,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/external_plugins/playwright",
    "homepage": "https://github.com/anthropics/claude-plugins-public/tree/main/external_plugins/playwright",
    "install": "/plugin install playwright@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -2589,7 +3089,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/plugin-dev",
    "homepage": "https://github.com/anthropics/claude-plugins-public/tree/main/plugins/plugin-dev",
    "install": "/plugin install plugin-dev@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -2601,6 +3103,8 @@
    "url": "https://github.com/PostHog/ai-plugin",
    "homepage": "https://posthog.com/docs/model-context-protocol",
    "install": "/plugin install posthog@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 105,
    "license": "MIT"
   },
@@ -2613,7 +3117,9 @@
    "url": "https://github.com/gitroomhq/postiz-agent",
    "homepage": "https://postiz.com/agent",
    "install": "/plugin install postiz@claude-plugins-official",
-   "stars": 607,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 609,
    "license": ""
   },
   {
@@ -2625,6 +3131,8 @@
    "url": "https://github.com/postmanlabs/postman-plugin",
    "homepage": "https://github.com/postmanlabs/postman-plugin",
    "install": "/plugin install postman@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 51,
    "license": "Apache-2.0"
   },
@@ -2637,7 +3145,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/pr-review-toolkit",
    "homepage": "https://github.com/anthropics/claude-plugins-public/tree/main/plugins/pr-review-toolkit",
    "install": "/plugin install pr-review-toolkit@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -2649,6 +3159,8 @@
    "url": "https://github.com/preset-io/agent-skills/tree/master/plugins/preset-cli-skills",
    "homepage": "https://www.preset.io",
    "install": "/plugin install preset-cli-skills@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 15,
    "license": "Apache-2.0"
   },
@@ -2661,6 +3173,8 @@
    "url": "https://github.com/prisma/claude-plugin",
    "homepage": "https://prisma.io",
    "install": "/plugin install prisma@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 0,
    "license": ""
   },
@@ -2673,7 +3187,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/project-artifact",
    "homepage": "https://github.com/anthropics/claude-plugins-public/tree/main/plugins/project-artifact",
    "install": "/plugin install project-artifact@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -2685,6 +3201,8 @@
    "url": "https://github.com/pydantic/skills/tree/main/plugins/ai",
    "homepage": "https://github.com/pydantic/skills/tree/main/plugins/ai",
    "install": "/plugin install pydantic-ai@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 163,
    "license": "MIT"
   },
@@ -2697,7 +3215,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/pyright-lsp",
    "homepage": "",
    "install": "/plugin install pyright-lsp@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -2709,6 +3229,8 @@
    "url": "https://github.com/qdrant/skills",
    "homepage": "https://skills.qdrant.tech",
    "install": "/plugin install qdrant-skills@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 271,
    "license": "Apache-2.0"
   },
@@ -2721,6 +3243,8 @@
    "url": "https://github.com/qodo-ai/qodo-skills/tree/main/packages/qodo",
    "homepage": "https://github.com/qodo-ai/qodo-skills.git",
    "install": "/plugin install qodo@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 60,
    "license": "MIT"
   },
@@ -2733,6 +3257,8 @@
    "url": "https://github.com/qodo-ai/qodo-skills/tree/main/packages/qodo-standards",
    "homepage": "https://github.com/qodo-ai/qodo-skills.git",
    "install": "/plugin install qodo-standards@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 60,
    "license": "MIT"
   },
@@ -2745,6 +3271,8 @@
    "url": "https://github.com/TheQtCompanyRnD/agent-skills",
    "homepage": "https://www.qt.io/",
    "install": "/plugin install qt-development-skills@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 586,
    "license": ""
   },
@@ -2757,6 +3285,8 @@
    "url": "https://github.com/quarkusio/quarkus-agent-mcp",
    "homepage": "https://quarkus.io",
    "install": "/plugin install quarkus-agent@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 61,
    "license": "Apache-2.0"
   },
@@ -2769,6 +3299,8 @@
    "url": "https://github.com/railwayapp/railway-skills/tree/main/plugins/railway",
    "homepage": "https://docs.railway.com/ai/claude-code-plugin",
    "install": "/plugin install railway@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 347,
    "license": "MIT"
   },
@@ -2781,7 +3313,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/ralph-loop",
    "homepage": "https://github.com/anthropics/claude-plugins-public/tree/main/plugins/ralph-loop",
    "install": "/plugin install ralph-loop@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -2793,6 +3327,8 @@
    "url": "https://github.com/RevenueCat/rc-claude-code-plugin/tree/HEAD/revenuecat",
    "homepage": "https://www.revenuecat.com",
    "install": "/plugin install rc@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 82,
    "license": "MIT"
   },
@@ -2805,7 +3341,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/receipts",
    "homepage": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/receipts",
    "install": "/plugin install receipts@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -2817,6 +3355,8 @@
    "url": "https://github.com/redis/agent-skills/tree/main/plugins/redis-development",
    "homepage": "https://redis.io",
    "install": "/plugin install redis-development@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 178,
    "license": "MIT"
   },
@@ -2829,6 +3369,8 @@
    "url": "https://github.com/Digital-Process-Tools/claude-remember",
    "homepage": "https://github.com/Digital-Process-Tools/claude-remember",
    "install": "/plugin install remember@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 221,
    "license": ""
   },
@@ -2841,6 +3383,8 @@
    "url": "https://github.com/render-oss/render-plugin-claude-code",
    "homepage": "https://render.com",
    "install": "/plugin install render@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 1,
    "license": "MIT"
   },
@@ -2853,6 +3397,8 @@
    "url": "https://github.com/resend/resend-skills",
    "homepage": "https://resend.com",
    "install": "/plugin install resend@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 220,
    "license": "MIT"
   },
@@ -2865,6 +3411,8 @@
    "url": "https://github.com/RevenueCat/rc-claude-code-plugin/tree/HEAD/revenuecat",
    "homepage": "https://www.revenuecat.com",
    "install": "/plugin install revenuecat@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 82,
    "license": "MIT"
   },
@@ -2877,6 +3425,8 @@
    "url": "https://github.com/rilldata/agent-skills",
    "homepage": "https://docs.rilldata.com/developers/build/ai-configuration",
    "install": "/plugin install rill@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 0,
    "license": "Apache-2.0"
   },
@@ -2889,6 +3439,8 @@
    "url": "https://github.com/Rootly-AI-Labs/rootly-claude-plugin",
    "homepage": "https://rootly.com",
    "install": "/plugin install rootly@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 1,
    "license": "Apache-2.0"
   },
@@ -2901,7 +3453,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/ruby-lsp",
    "homepage": "",
    "install": "/plugin install ruby-lsp@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -2913,6 +3467,8 @@
    "url": "https://github.com/runwayml/skills/tree/main/claude",
    "homepage": "https://runwayml.com",
    "install": "/plugin install runway-api@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 80,
    "license": "MIT"
   },
@@ -2925,7 +3481,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/rust-analyzer-lsp",
    "homepage": "",
    "install": "/plugin install rust-analyzer-lsp@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -2937,6 +3495,8 @@
    "url": "https://github.com/awslabs/agent-plugins/tree/main/plugins/sagemaker-ai",
    "homepage": "https://github.com/awslabs/agent-plugins",
    "install": "/plugin install sagemaker-ai@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 959,
    "license": "Apache-2.0"
   },
@@ -2949,6 +3509,8 @@
    "url": "https://github.com/forcedotcom/sf-skills/tree/main/plugins/builder/salesforce-development",
    "homepage": "https://github.com/forcedotcom/sf-skills/tree/main/plugins/builder/salesforce-development",
    "install": "/plugin install salesforce-development@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 1213,
    "license": "Apache-2.0"
   },
@@ -2961,6 +3523,8 @@
    "url": "https://github.com/sanity-io/agent-toolkit",
    "homepage": "https://www.sanity.io",
    "install": "/plugin install sanity@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 203,
    "license": "MIT"
   },
@@ -2973,6 +3537,8 @@
    "url": "https://github.com/cap-js/mcp-server",
    "homepage": "https://cap.cloud.sap/",
    "install": "/plugin install sap-cds-mcp@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 120,
    "license": "Apache-2.0"
   },
@@ -2985,6 +3551,8 @@
    "url": "https://github.com/SAP-samples/hana-cli-claude-plugin",
    "homepage": "https://github.com/SAP-samples/hana-cli-claude-plugin",
    "install": "/plugin install sap-hana-cli@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 6,
    "license": ""
   },
@@ -2997,6 +3565,8 @@
    "url": "https://github.com/SAP/mdk-mcp-server",
    "homepage": "https://help.sap.com/docs/MDK",
    "install": "/plugin install sap-mdk-server@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 38,
    "license": "Apache-2.0"
   },
@@ -3009,6 +3579,8 @@
    "url": "https://github.com/SAP/open-ux-tools/tree/main/plugins-coding-agents/fiori",
    "homepage": "https://github.com/SAP/open-ux-tools/tree/main/plugins-coding-agents/fiori",
    "install": "/plugin install sap-ux-fiori-tools@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 162,
    "license": "Apache-2.0"
   },
@@ -3021,6 +3593,8 @@
    "url": "https://github.com/spotify/save-to-spotify/tree/main/plugin",
    "homepage": "https://github.com/spotify/save-to-spotify",
    "install": "/plugin install save-to-spotify@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 412,
    "license": "Apache-2.0"
   },
@@ -3033,6 +3607,8 @@
    "url": "https://github.com/Scandit/skills",
    "homepage": "https://www.scandit.com",
    "install": "/plugin install scandit-sdk@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 22,
    "license": "Apache-2.0"
   },
@@ -3045,7 +3621,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/security-guidance",
    "homepage": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/security-guidance",
    "install": "/plugin install security-guidance@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -3057,6 +3635,8 @@
    "url": "https://github.com/semgrep/mcp-marketplace/tree/HEAD/plugin",
    "homepage": "https://github.com/semgrep/mcp-marketplace.git",
    "install": "/plugin install semgrep@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 24,
    "license": ""
   },
@@ -3069,6 +3649,8 @@
    "url": "https://github.com/getsentry/plugin-claude",
    "homepage": "https://github.com/getsentry/plugin-claude",
    "install": "/plugin install sentry@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 4,
    "license": "MIT"
   },
@@ -3081,6 +3663,8 @@
    "url": "https://github.com/getsentry/cli/tree/main/packages/cli/plugins/sentry-cli",
    "homepage": "https://sentry.io",
    "install": "/plugin install sentry-cli@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 124,
    "license": ""
   },
@@ -3093,7 +3677,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/external_plugins/serena",
    "homepage": "https://github.com/anthropics/claude-plugins-public/tree/main/external_plugins/serena",
    "install": "/plugin install serena@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -3105,6 +3691,8 @@
    "url": "https://github.com/ServiceNow/sdk/tree/master/providers/claude/plugin",
    "homepage": "https://servicenow.github.io/sdk/",
    "install": "/plugin install servicenow-sdk@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 149,
    "license": ""
   },
@@ -3117,7 +3705,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/session-report",
    "homepage": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/session-report",
    "install": "/plugin install session-report@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -3129,6 +3719,8 @@
    "url": "https://github.com/pendo-io/claude-pendo-plugin/tree/main/plugins/setup-agent-analytics",
    "homepage": "https://github.com/pendo-io/claude-pendo-plugin/tree/main/plugins/setup-agent-analytics",
    "install": "/plugin install setup-agent-analytics@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 2,
    "license": "MIT"
   },
@@ -3141,6 +3733,8 @@
    "url": "https://github.com/pendo-io/claude-pendo-plugin/tree/main/plugins/setup-mcp-agent-analytics",
    "homepage": "https://github.com/pendo-io/claude-pendo-plugin/tree/main/plugins/setup-mcp-agent-analytics",
    "install": "/plugin install setup-mcp-agent-analytics@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 2,
    "license": "MIT"
   },
@@ -3153,6 +3747,8 @@
    "url": "https://github.com/goshippo/ai/tree/main/providers/claude/plugin",
    "homepage": "https://docs.goshippo.com",
    "install": "/plugin install shippo@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 3,
    "license": "MIT"
   },
@@ -3165,6 +3761,8 @@
    "url": "https://github.com/Shopify/Shopify-AI-Toolkit",
    "homepage": "https://shopify.dev",
    "install": "/plugin install shopify-ai-toolkit@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 662,
    "license": "MIT"
   },
@@ -3177,7 +3775,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/skill-creator",
    "homepage": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/skill-creator",
    "install": "/plugin install skill-creator@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -3189,6 +3789,8 @@
    "url": "https://github.com/slackapi/slack-mcp-plugin",
    "homepage": "https://github.com/slackapi/slack-mcp-plugin/tree/main",
    "install": "/plugin install slack@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 177,
    "license": "MIT"
   },
@@ -3201,6 +3803,8 @@
    "url": "https://github.com/Snowflake-Labs/snowflake-ai-kit/tree/main/plugins/cortex-code",
    "homepage": "https://docs.snowflake.com/en/user-guide/cortex-code",
    "install": "/plugin install snowflake-cortex-code@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 50,
    "license": "Apache-2.0"
   },
@@ -3213,6 +3817,8 @@
    "url": "https://github.com/SonarSource/sonarqube-agent-plugins",
    "homepage": "https://www.sonarsource.com",
    "install": "/plugin install sonarqube@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 119,
    "license": ""
   },
@@ -3225,6 +3831,8 @@
    "url": "https://github.com/sonatype/sonatype-guide-claude-plugin",
    "homepage": "https://github.com/sonatype/sonatype-guide-claude-plugin.git",
    "install": "/plugin install sonatype-guide@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 4,
    "license": ""
   },
@@ -3237,6 +3845,8 @@
    "url": "https://github.com/sourcegraph-community/sourcegraph-claudecode-plugin",
    "homepage": "https://sourcegraph.com",
    "install": "/plugin install sourcegraph@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 4,
    "license": ""
   },
@@ -3249,6 +3859,8 @@
    "url": "https://github.com/gemini-cli-extensions/spanner",
    "homepage": "https://github.com/gemini-cli-extensions/spanner",
    "install": "/plugin install spanner@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 20,
    "license": "Apache-2.0"
   },
@@ -3261,6 +3873,8 @@
    "url": "https://github.com/spotify/ads-claude-plugin",
    "homepage": "https://github.com/spotify/ads-claude-plugin",
    "install": "/plugin install spotify-ads-api@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 21,
    "license": ""
   },
@@ -3273,6 +3887,8 @@
    "url": "https://github.com/stackhawk/agent-skills/tree/main/plugins/api",
    "homepage": "https://docs.stackhawk.com/ai-security/",
    "install": "/plugin install stackhawk-api@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 17,
    "license": "MIT"
   },
@@ -3285,6 +3901,8 @@
    "url": "https://github.com/stackhawk/agent-skills/tree/main/plugins/hawkscan",
    "homepage": "https://docs.stackhawk.com/ai-security/",
    "install": "/plugin install stackhawk-hawkscan@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 17,
    "license": "MIT"
   },
@@ -3297,6 +3915,8 @@
    "url": "https://github.com/confluentinc/agent-skills",
    "homepage": "https://www.confluent.io",
    "install": "/plugin install streaming-skills-plugin@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 67,
    "license": "Apache-2.0"
   },
@@ -3309,6 +3929,8 @@
    "url": "https://github.com/stripe/ai/tree/main/providers/claude/plugin",
    "homepage": "https://github.com/stripe/ai/tree/main/providers/claude/plugin",
    "install": "/plugin install stripe@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 2115,
    "license": "MIT"
   },
@@ -3321,6 +3943,8 @@
    "url": "https://github.com/sumup/sumup-skills",
    "homepage": "https://www.sumup.com/",
    "install": "/plugin install sumup@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 0,
    "license": ""
   },
@@ -3333,6 +3957,8 @@
    "url": "https://github.com/supabase-community/supabase-plugin",
    "homepage": "https://github.com/supabase-community/supabase-plugin",
    "install": "/plugin install supabase@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 66,
    "license": ""
   },
@@ -3345,6 +3971,8 @@
    "url": "https://github.com/superdesigndev/superdesign-skill",
    "homepage": "https://superdesign.dev",
    "install": "/plugin install superdesign@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 1121,
    "license": "MIT"
   },
@@ -3357,7 +3985,9 @@
    "url": "https://github.com/obra/superpowers",
    "homepage": "https://github.com/obra/superpowers.git",
    "install": "/plugin install superpowers@claude-plugins-official",
-   "stars": 333758,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 334038,
    "license": "MIT"
   },
   {
@@ -3369,7 +3999,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/swift-lsp",
    "homepage": "",
    "install": "/plugin install swift-lsp@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -3381,6 +4013,8 @@
    "url": "https://github.com/SynthFlowAI/AnthropicPlugin/tree/main/plugins/synthflow",
    "homepage": "https://synthflow.ai",
    "install": "/plugin install synthflow@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 0,
    "license": "MIT"
   },
@@ -3393,6 +4027,8 @@
    "url": "https://github.com/tavily-ai/skills",
    "homepage": "https://www.tavily.com/",
    "install": "/plugin install tavily@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 500,
    "license": "MIT"
   },
@@ -3405,6 +4041,8 @@
    "url": "https://github.com/JetBrains/teamcity-cli",
    "homepage": "https://www.jetbrains.com/teamcity/",
    "install": "/plugin install teamcity-cli@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 134,
    "license": "Apache-2.0"
   },
@@ -3417,7 +4055,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/external_plugins/telegram",
    "homepage": "",
    "install": "/plugin install telegram@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -3429,7 +4069,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/external_plugins/terraform",
    "homepage": "https://github.com/anthropics/claude-plugins-public/tree/main/external_plugins/terraform",
    "install": "/plugin install terraform@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -3441,7 +4083,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/theme-examples",
    "homepage": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/theme-examples",
    "install": "/plugin install theme-examples@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -3453,6 +4097,8 @@
    "url": "https://github.com/togethercomputer/skills",
    "homepage": "https://www.together.ai",
    "install": "/plugin install togetherai-skills@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 43,
    "license": "MIT"
   },
@@ -3465,6 +4111,8 @@
    "url": "https://github.com/twilio/ai",
    "homepage": "https://www.twilio.com",
    "install": "/plugin install twilio-developer-kit@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 44,
    "license": "MIT"
   },
@@ -3477,7 +4125,9 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/typescript-lsp",
    "homepage": "",
    "install": "/plugin install typescript-lsp@claude-plugins-official",
-   "stars": 49284,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 49333,
    "license": "Apache-2.0"
   },
   {
@@ -3489,6 +4139,8 @@
    "url": "https://github.com/SAP/ui-theme-designer-plugins-for-coding-agents/tree/main/plugins/ui-theme-designer",
    "homepage": "https://github.com/SAP/ui-theme-designer-plugins-for-coding-agents",
    "install": "/plugin install ui-theme-designer@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 10,
    "license": "Apache-2.0"
   },
@@ -3501,6 +4153,8 @@
    "url": "https://github.com/UI5/plugins-coding-agents/tree/main/plugins/ui5",
    "homepage": "https://github.com/UI5/plugins-coding-agents",
    "install": "/plugin install ui5@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 48,
    "license": "Apache-2.0"
   },
@@ -3513,6 +4167,8 @@
    "url": "https://github.com/UI5/plugins-coding-agents/tree/main/plugins/ui5-modernization",
    "homepage": "https://github.com/UI5/plugins-coding-agents",
    "install": "/plugin install ui5-modernization@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 48,
    "license": "Apache-2.0"
   },
@@ -3525,6 +4181,8 @@
    "url": "https://github.com/UI5/plugins-coding-agents/tree/main/plugins/ui5-typescript-conversion",
    "homepage": "https://github.com/UI5/plugins-coding-agents",
    "install": "/plugin install ui5-typescript-conversion@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 48,
    "license": "Apache-2.0"
   },
@@ -3537,7 +4195,9 @@
    "url": "https://github.com/Unity-Technologies/unity-agent-plugin",
    "homepage": "https://unity.com",
    "install": "/plugin install unity@claude-plugins-official",
-   "stars": 706,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 709,
    "license": ""
   },
   {
@@ -3549,7 +4209,9 @@
    "url": "https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin",
    "homepage": "https://dev.epicgames.com/documentation/unreal-engine/unreal-mcp-in-unreal-editor",
    "install": "/plugin install unreal-engine-skills-for-claude-code@claude-plugins-official",
-   "stars": 2105,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 2109,
    "license": "MIT"
   },
   {
@@ -3561,6 +4223,8 @@
    "url": "https://github.com/val-town/plugins/tree/main/plugin",
    "homepage": "https://val.town",
    "install": "/plugin install valtown@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 11,
    "license": "MIT"
   },
@@ -3573,6 +4237,8 @@
    "url": "https://github.com/Vanguard-oss/vanguard-advisor-tools",
    "homepage": "https://advisors.vanguard.com",
    "install": "/plugin install vanguard-advisor-tools@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 0,
    "license": ""
   },
@@ -3585,6 +4251,8 @@
    "url": "https://github.com/VantaInc/vanta-mcp-plugin",
    "homepage": "https://help.vanta.com/en/articles/14094979-connecting-to-vanta-mcp#h_887ce3f337",
    "install": "/plugin install vanta@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 6,
    "license": "MIT"
   },
@@ -3597,6 +4265,8 @@
    "url": "https://github.com/VantaInc/vanta-mcp-plugin",
    "homepage": "https://help.vanta.com/en/articles/14094979-connecting-to-vanta-mcp#h_887ce3f337",
    "install": "/plugin install vanta-mcp-plugin@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 6,
    "license": "MIT"
   },
@@ -3609,6 +4279,8 @@
    "url": "https://github.com/vercel/vercel-plugin",
    "homepage": "https://github.com/vercel/vercel-plugin",
    "install": "/plugin install vercel@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 362,
    "license": ""
   },
@@ -3621,6 +4293,8 @@
    "url": "https://github.com/explorium-ai/vibeprospecting-plugin",
    "homepage": "https://www.vibeprospecting.ai/product/claude-plugin",
    "install": "/plugin install vibe-prospecting@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 302,
    "license": "MIT"
   },
@@ -3633,6 +4307,8 @@
    "url": "https://github.com/villagesql/villagesql-skills",
    "homepage": "https://villagesql.com",
    "install": "/plugin install vsql-extension-builder@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 5,
    "license": ""
   },
@@ -3645,6 +4321,8 @@
    "url": "https://github.com/windsor-ai/claude-windsor-ai-plugin",
    "homepage": "https://windsor.ai",
    "install": "/plugin install windsor-ai@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 2,
    "license": "MIT"
   },
@@ -3657,6 +4335,8 @@
    "url": "https://github.com/wingspanHQ/mcp-claude-plugin",
    "homepage": "https://github.com/wingspanHQ/mcp-claude-plugin",
    "install": "/plugin install wingspan@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 0,
    "license": "MIT"
   },
@@ -3669,6 +4349,8 @@
    "url": "https://github.com/wix/skills",
    "homepage": "https://dev.wix.com/docs/wix-cli/guides/development/about-wix-skills",
    "install": "/plugin install wix@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 40,
    "license": "MIT"
   },
@@ -3681,6 +4363,8 @@
    "url": "https://github.com/workos/skills/tree/main/plugins/workos",
    "homepage": "https://workos.com",
    "install": "/plugin install workos@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 48,
    "license": "MIT"
   },
@@ -3693,6 +4377,8 @@
    "url": "https://github.com/youdotcom-oss/agent-skills",
    "homepage": "https://you.com",
    "install": "/plugin install youdotcom-agent-skills@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 113,
    "license": "MIT"
   },
@@ -3705,7 +4391,9 @@
    "url": "https://github.com/zapier/zapier-mcp/tree/main/plugins/zapier",
    "homepage": "https://github.com/zapier/zapier-mcp/tree/main/plugins/zapier",
    "install": "/plugin install zapier@claude-plugins-official",
-   "stars": 467,
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
+   "stars": 468,
    "license": "MIT"
   },
   {
@@ -3717,6 +4405,8 @@
    "url": "https://github.com/zilliztech/zilliz-plugin/tree/HEAD/plugins/zilliz",
    "homepage": "https://docs.zilliz.com",
    "install": "/plugin install zilliz@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 3,
    "license": "Apache-2.0"
   },
@@ -3729,6 +4419,8 @@
    "url": "https://github.com/zocks-communications/zocks-agent-plugins",
    "homepage": "https://github.com/zocks-communications/zocks-agent-plugins",
    "install": "/plugin install zocks-advisor@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 0,
    "license": ""
   },
@@ -3741,6 +4433,8 @@
    "url": "https://github.com/zoom/zoom-plugin",
    "homepage": "https://developers.zoom.us/",
    "install": "/plugin install zoom-plugin@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 9,
    "license": "MIT"
   },
@@ -3753,6 +4447,8 @@
    "url": "https://github.com/Zoominfo/zoominfo-mcp-plugin",
    "homepage": "https://www.zoominfo.com",
    "install": "/plugin install zoominfo@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 10,
    "license": "MIT"
   },
@@ -3765,6 +4461,8 @@
    "url": "https://github.com/zscaler/zscaler-mcp-server",
    "homepage": "https://github.com/zscaler/zscaler-mcp-server",
    "install": "/plugin install zscaler@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 56,
    "license": "MIT"
   },
@@ -3777,6 +4475,8 @@
    "url": "https://github.com/zytedata/claude-skills",
    "homepage": "https://www.zyte.com",
    "install": "/plugin install zyte-web-data@claude-plugins-official",
+   "marketplace": "claude-plugins-official",
+   "addMarketplace": "",
    "stars": 34,
    "license": ""
   }

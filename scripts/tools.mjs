@@ -1,7 +1,9 @@
 // Collect MCP servers and Claude Code plugins into src/data/mcp-servers.json and src/data/plugins.json.
 // Every entry links to its own repository; nothing is copied, and each keeps its license.
 // - MCP servers: punkpeye/awesome-mcp-servers (MIT), with its categories, enriched with GitHub stars and license.
-// - Plugins: anthropics/claude-plugins-official (Apache-2.0), the official Claude Code plugin marketplace.
+// - Plugins: anthropics/claude-plugins-official (Apache-2.0), the official Claude Code plugin marketplace,
+//   and company marketplaces listed in MARKETS (NVIDIA/skills, Apache-2.0).
+// - A few official MCP servers that awesome-mcp-servers does not list yet (EXTRA_MCP).
 // Needs a GitHub token: GITHUB_TOKEN, else the one `gh auth token` prints.
 // Usage: node scripts/tools.mjs
 import { writeFile } from 'node:fs/promises';
@@ -89,6 +91,18 @@ const LANGS = [
   ['🌊', 'C/C++'],
   ['💎', 'Ruby'],
 ];
+// Official servers from companies that awesome-mcp-servers does not list yet: [repo, category, description].
+// The description is used only when the repository has none.
+// They go through the same license, stars and description checks as the rest.
+const EXTRA_MCP = [
+  ['googleapis/mcp-toolbox', 'Databases', ''],
+  ['googleapis/gcloud-mcp', 'Cloud Platforms', ''],
+  ['GoogleCloudPlatform/cloud-run-mcp', 'Cloud Platforms', ''],
+  ['GoogleCloudPlatform/gke-mcp', 'Cloud Platforms', 'Official Google Kubernetes Engine (GKE) MCP server: manage clusters, workloads and logs.'],
+  ['GoogleCloudPlatform/gemini-cloud-assist-mcp', 'Cloud Platforms', ''],
+  ['google/mcp-security', 'Security', 'Official MCP servers for Google Security Operations, Threat Intelligence and Security Command Center.'],
+];
+
 // Headings in the list that are not a kind of server.
 const SKIP_SECTIONS = /^(official prompt|end to end rag)/i;
 
@@ -130,6 +144,15 @@ async function mcpServers() {
       categories: [category],
     });
   }
+  for (const [repo, category, desc] of EXTRA_MCP) {
+    const url = `https://github.com/${repo}`;
+    const prev = found.get(url.toLowerCase());
+    if (prev) {
+      prev.official = true;
+      continue;
+    }
+    found.set(url.toLowerCase(), { label: repo.split('/')[1], url, repo, desc, install: '', official: true, lang: '', cloud: false, local: false, categories: [category] });
+  }
   const list = [...found.values()];
   console.log(`mcp: ${list.length} servers listed`);
   const details = await repos([...new Set(list.map((x) => x.repo))]);
@@ -166,11 +189,14 @@ async function mcpServers() {
 }
 
 // ---------- Claude Code plugins ----------
-async function plugins() {
-  const mkt = await (await fetch(`${RAW}/anthropics/claude-plugins-official/main/.claude-plugin/marketplace.json`)).json();
+// Marketplaces to list, the official one first. A plugin from another marketplace needs that marketplace added first.
+const MARKETS = ['anthropics/claude-plugins-official', 'NVIDIA/skills'];
+
+async function marketplace(repo) {
+  const mkt = await (await fetch(`${RAW}/${repo}/main/.claude-plugin/marketplace.json`)).json();
   const MARKET = mkt.name;
-  const list = mkt.plugins.map((p) => {
-    const src = typeof p.source === 'string' ? { url: `https://github.com/anthropics/claude-plugins-official`, path: p.source.replace(/^\.\//, '') } : p.source;
+  return mkt.plugins.map((p) => {
+    const src = typeof p.source === 'string' ? { url: `https://github.com/${repo}`, path: p.source.replace(/^\.\//, '') } : p.source;
     const url = (src.url || src.repo ? src.url || `https://github.com/${src.repo}` : '').replace(/\.git$/, '');
     const code = url && src.path ? `${url}/tree/${src.ref || 'HEAD'}/${src.path}` : url;
     return {
@@ -181,9 +207,19 @@ async function plugins() {
       url: code,
       homepage: p.homepage || '',
       install: `/plugin install ${p.name}@${MARKET}`,
+      marketplace: MARKET,
+      /** Only for marketplaces other than the official one: the command that adds it. */
+      addMarketplace: repo === MARKETS[0] ? '' : `/plugin marketplace add ${repo}`,
       repo: (url.match(/github\.com\/([^/]+\/[^/]+)/) || [])[1] || '',
     };
   });
+}
+
+async function plugins() {
+  const lists = [];
+  for (const repo of MARKETS) lists.push(await marketplace(repo));
+  const MARKET = lists[0][0].marketplace;
+  const list = lists.flat();
   const details = await repos([...new Set(list.map((p) => p.repo).filter(Boolean))]);
   const out = list
     .filter((p) => p.desc && p.url)
@@ -192,7 +228,7 @@ async function plugins() {
       return { ...p, stars: r?.stargazerCount || 0, license: r?.licenseInfo?.spdxId && r.licenseInfo.spdxId !== 'NOASSERTION' ? r.licenseInfo.spdxId : '' };
     })
     .sort((a, b) => a.name.localeCompare(b.name));
-  console.log(`plugins: ${out.length} in ${MARKET}`);
+  console.log(`plugins: ${out.length} from ${MARKETS.length} marketplaces`);
   return { plugins: uniqueSlugs(out, (p) => p.name), marketplace: MARKET };
 }
 
