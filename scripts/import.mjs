@@ -1015,8 +1015,9 @@ const ATLAS_CUT_TITLE = /\b(for|because|a|an|the|on|and|of|to|with|in|i|my|is|th
 const ROMANCE = /\b(el|los|las|una|une|des|avec|pour|est|sur|dans|und|der|die|mit|uma|com|para|del|con)\b/gi;
 const ENGLISH = /\b(the|and|with|of|in|a|on|is)\b/gi;
 const latinEnglish = (s) => (s.match(ROMANCE) || []).length * 2 < Math.max(4, (s.match(ENGLISH) || []).length);
+// &amp; goes last, so "&amp;lt;" becomes "&lt;" and not "<".
 const decodeEntities = (s) =>
-  s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
+  s.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
 
 function importAtlas(raw, { kind, model, source, prefix }) {
   // Atlas Cloud collects prompts from X and from the model makers' own pages, each with what it made.
@@ -1262,7 +1263,8 @@ async function importSkills() {
     const md = (await readFile(file, 'utf8')).replace(/\r\n/g, '\n');
     const fm = (md.match(/^---\r?\n([\s\S]*?)\r?\n---/) || [])[1] || '';
     // description may be a plain scalar or a block scalar (> or |)
-    const m = fm.match(/^description:\s*(?:[>|][-+]?\s*\n((?:[ \t]+.*\n?)+)|(.*))$/m);
+    // Each block line starts with one space or tab and runs to its newline, so the match can't backtrack.
+    const m = fm.match(/^description:[ \t]*(?:[>|][-+]?[ \t]*\n((?:[ \t][^\n]*(?:\n|$))+)|([^\n]*))$/m);
     const description = (m?.[1] || m?.[2] || '').replace(/\s+/g, ' ').replace(/^["']|["']$/g, '').trim();
     const licFile = path.join(dir, name, 'LICENSE.txt');
     const lic = (await exists(licFile)) ? await readFile(licFile, 'utf8') : '';
