@@ -152,7 +152,9 @@ const ld = graphs.map((g) => JSON.stringify(g).replace(/</g, '\\u003c'));
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"></path></svg>
         </button>
         <a href={href(lang, '/')} aria-label={`fillprompt.com, ${t.home}`}><Logo /></a>
-        <form action={href(lang, '/search')} class="ml-auto hidden items-center sm:flex" role="search">
+        {/* The home page has its own big search in the hero, so the header one is left out there. */}
+        {bare === '/' && <span class="ml-auto hidden sm:block" aria-hidden="true" />}
+        <form action={href(lang, '/search')} class:list={['ml-auto hidden items-center', bare !== '/' && 'sm:flex']} role="search">
           <input
             type="search"
             name="q"
@@ -332,6 +334,8 @@ const ld = graphs.map((g) => JSON.stringify(g).replace(/</g, '\\u003c'));
         const collapse = document.getElementById('side-collapse');
         const syncSide = () => {
           const mini = root.dataset.side === 'mini';
+          // Icons only: the folded Claude Code group has no heading to open it by, so open it.
+          if (mini) document.querySelectorAll('.site-aside .side-fold').forEach((d) => (d.open = true));
           const label = mini ? collapse.dataset.expand : collapse.dataset.collapse;
           collapse.setAttribute('aria-label', label);
           collapse.title = label;
