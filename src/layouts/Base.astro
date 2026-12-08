@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import Logo from '../components/Logo.astro';
 import SideNav from '../components/SideNav.astro';
+import SisterBar from '../components/SisterBar.astro';
 import { ui, href, barePath, type Lang } from '../i18n';
 import { SITE, url } from '../lib/seo';
 
@@ -139,6 +140,7 @@ const ld = graphs.map((g) => JSON.stringify(g).replace(/</g, '\\u003c'));
   </head>
   <body class="flex min-h-screen flex-col" data-repo={REPO_SLUG}>
     <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:bg-mark focus:px-3 focus:py-2 focus:text-sm focus:font-bold">{t.skip}</a>
+    <SisterBar />
     <header class="sticky top-0 z-20 border-b border-ink bg-paper">
       <div class="wrap flex h-14 items-center gap-4 sm:gap-6">
         <button
