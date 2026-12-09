@@ -86,7 +86,8 @@ const ld = graphs.map((g) => JSON.stringify(g).replace(/</g, '\\u003c'));
         try {
           theme = localStorage.getItem('theme');
         } catch {}
-        if (theme !== 'dark' && theme !== 'light') theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        // Light unless the visitor picked dark with the theme button.
+        if (theme !== 'dark' && theme !== 'light') theme = 'light';
         document.documentElement.dataset.theme = theme;
         // Sidebar collapsed to icons, if the visitor chose that.
         try {
