@@ -142,22 +142,22 @@ const ld = graphs.map((g) => JSON.stringify(g).replace(/</g, '\\u003c'));
     <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:bg-mark focus:px-3 focus:py-2 focus:text-sm focus:font-bold">{t.skip}</a>
     <SisterBar />
     <header class="sticky top-0 z-20 border-b border-ink bg-paper">
-      {/* Full width, as on mykit.my: the logo on the left, the tools on the right as cells split by rules. */}
-      <div class="flex h-14 items-stretch">
+      {/* Full width, as on mykit.my: the logo lines up with the sites strip above; the tools sit on the right as boxed buttons. */}
+      <div class="flex h-14 items-center gap-3 px-5 sm:gap-4 sm:px-6">
         <button
           type="button"
           id="menu-open"
-          class="grid w-14 shrink-0 cursor-pointer place-items-center border-r border-ink transition-colors hover:bg-mark lg:hidden"
+          class="grid h-9 w-9 shrink-0 cursor-pointer place-items-center border border-ink transition-colors hover:bg-mark lg:hidden"
           aria-label={t.side.menu}
           aria-controls="site-drawer"
           aria-expanded="false"
         >
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"></path></svg>
         </button>
-        <a href={href(lang, '/')} class="flex items-center px-4 sm:px-6" aria-label={`fillprompt.com, ${t.home}`}><Logo /></a>
+        <a href={href(lang, '/')} class="flex items-center" aria-label={`fillprompt.com, ${t.home}`}><Logo /></a>
         {/* The home page has its own big search in the hero, so the header one is left out there. */}
         <span class="ml-auto" aria-hidden="true"></span>
-        <form action={href(lang, '/search')} class:list={['hidden items-center border-l border-ink px-4', bare !== '/' && 'sm:flex']} role="search">
+        <form action={href(lang, '/search')} class:list={['hidden items-center', bare !== '/' && 'sm:flex']} role="search">
           <input
             type="search"
             name="q"
@@ -174,7 +174,7 @@ const ld = graphs.map((g) => JSON.stringify(g).replace(/</g, '\\u003c'));
           href={REPO}
           target="_blank"
           rel="noopener"
-          class="gh-only hidden shrink-0 items-stretch border-l border-ink px-3 text-sm font-semibold transition-colors hover:bg-mark sm:flex"
+          class="gh-only hidden h-9 shrink-0 items-stretch border border-ink text-sm font-semibold transition-colors hover:bg-mark sm:flex"
           data-label={t.github.starLabel('{n}')}
           hidden
         >
@@ -190,7 +190,7 @@ const ld = graphs.map((g) => JSON.stringify(g).replace(/</g, '\\u003c'));
         <button
           type="button"
           id="theme-toggle"
-          class="grid w-14 shrink-0 cursor-pointer place-items-center border-l border-ink transition-colors hover:bg-mark"
+          class="grid h-9 w-9 shrink-0 cursor-pointer place-items-center border border-ink transition-colors hover:bg-mark"
           data-to-dark={t.theme.toDark}
           data-to-light={t.theme.toLight}
           aria-label={t.theme.toDark}
