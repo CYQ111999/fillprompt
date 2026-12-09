@@ -96,6 +96,27 @@ mark {
   padding: 0 0.15em;
 }
 
+/*
+  The hero's rotating word: each new word gets the highlighter drawn under it from the left, as a pen would.
+  The word reads in the page's own ink until the mark is under it, so it shows in the dark theme too.
+*/
+#rot {
+  background: linear-gradient(var(--color-mark), var(--color-mark)) no-repeat left / 100% 100%;
+}
+#rot.rot-draw {
+  animation: rot-draw 0.45s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+@keyframes rot-draw {
+  from {
+    background-size: 0% 100%;
+    color: var(--color-ink);
+  }
+  to {
+    background-size: 100% 100%;
+    color: var(--on-mark);
+  }
+}
+
 @layer components {
   .wrap {
     @apply mx-auto w-full max-w-7xl px-5 sm:px-8;

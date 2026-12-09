@@ -109,6 +109,15 @@ const en = {
     privacy: 'Privacy',
     donate: 'Support this site',
     strip: 'Free · no account · open source',
+    moreSites: 'More free sites',
+    sites: [
+      { label: 'PDF tools', domain: 'mypdf.my', url: 'https://mypdf.my' },
+      { label: 'Image tools', domain: 'myimage.my', url: 'https://myimage.my' },
+      { label: 'AI photo, audio & video', domain: 'mystudio.my', url: 'https://mystudio.my' },
+      { label: 'Word, Excel & PowerPoint', domain: 'mykit.my', url: 'https://mykit.my' },
+      { label: 'Every site', domain: 'myislebox.com', url: 'https://myislebox.com' },
+    ],
+    rights: (year: number) => `© ${year} fillprompt.com`,
   },
 
   homeTitle: 'fillprompt.com · Ready-made AI prompts, free',
