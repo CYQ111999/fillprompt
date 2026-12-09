@@ -672,18 +672,26 @@ const no = () => pad(++sec);
     document.addEventListener('visibilitychange', load);
   }
 
-  // Rotate the highlighted word in the headline: the blank being filled.
+  // Rotate the highlighted word in the headline: the blank being filled. The old word fades,
+  // then the new one arrives and the highlighter is drawn under it (global.css, #rot).
   const el = document.getElementById('rot');
   if (el && !calm) {
     let i = 0;
-    el.style.transition = 'opacity .18s';
+    el.style.transition = 'opacity .15s';
+    const draw = () => {
+      el.classList.remove('rot-draw');
+      void el.offsetWidth; // restart the animation
+      el.classList.add('rot-draw');
+    };
+    draw();
     setInterval(() => {
       el.style.opacity = '0';
       setTimeout(() => {
         i = (i + 1) % words.length;
         el.textContent = words[i];
         el.style.opacity = '1';
-      }, 180);
+        draw();
+      }, 150);
     }, 2400);
   }
 
