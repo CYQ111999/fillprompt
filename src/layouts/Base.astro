@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import Logo from '../components/Logo.astro';
 import SideNav from '../components/SideNav.astro';
+import SisterBar from '../components/SisterBar.astro';
 import { ui, href, barePath, type Lang } from '../i18n';
 import { SITE, url } from '../lib/seo';
 
@@ -139,8 +140,10 @@ const ld = graphs.map((g) => JSON.stringify(g).replace(/</g, '\\u003c'));
   </head>
   <body class="flex min-h-screen flex-col" data-repo={REPO_SLUG}>
     <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:bg-mark focus:px-3 focus:py-2 focus:text-sm focus:font-bold">{t.skip}</a>
+    <SisterBar />
     <header class="sticky top-0 z-20 border-b border-ink bg-paper">
-      <div class="wrap flex h-14 items-center gap-4 sm:gap-6">
+      {/* Full width, as on mykit.my: the logo lines up with the sites strip above; the tools sit on the right as boxed buttons. */}
+      <div class="flex h-14 items-center gap-3 px-5 sm:gap-4 sm:px-6">
         <button
           type="button"
           id="menu-open"
@@ -151,8 +154,10 @@ const ld = graphs.map((g) => JSON.stringify(g).replace(/</g, '\\u003c'));
         >
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"></path></svg>
         </button>
-        <a href={href(lang, '/')} aria-label={`fillprompt.com, ${t.home}`}><Logo /></a>
-        <form action={href(lang, '/search')} class="ml-auto hidden items-center sm:flex" role="search">
+        <a href={href(lang, '/')} class="flex items-center" aria-label={`fillprompt.com, ${t.home}`}><Logo /></a>
+        {/* The home page has its own big search in the hero, so the header one is left out there. */}
+        <span class="ml-auto" aria-hidden="true"></span>
+        <form action={href(lang, '/search')} class:list={['hidden items-center', bare !== '/' && 'sm:flex']} role="search">
           <input
             type="search"
             name="q"
@@ -185,7 +190,7 @@ const ld = graphs.map((g) => JSON.stringify(g).replace(/</g, '\\u003c'));
         <button
           type="button"
           id="theme-toggle"
-          class="ml-auto grid h-9 w-9 shrink-0 cursor-pointer place-items-center border border-ink transition-colors hover:bg-mark sm:ml-0"
+          class="grid h-9 w-9 shrink-0 cursor-pointer place-items-center border border-ink transition-colors hover:bg-mark"
           data-to-dark={t.theme.toDark}
           data-to-light={t.theme.toLight}
           aria-label={t.theme.toDark}
@@ -332,6 +337,8 @@ const ld = graphs.map((g) => JSON.stringify(g).replace(/</g, '\\u003c'));
         const collapse = document.getElementById('side-collapse');
         const syncSide = () => {
           const mini = root.dataset.side === 'mini';
+          // Icons only: the folded Claude Code group has no heading to open it by, so open it.
+          if (mini) document.querySelectorAll('.site-aside .side-fold').forEach((d) => (d.open = true));
           const label = mini ? collapse.dataset.expand : collapse.dataset.collapse;
           collapse.setAttribute('aria-label', label);
           collapse.title = label;

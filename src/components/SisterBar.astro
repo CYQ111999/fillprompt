@@ -1,0 +1,127 @@
+---
+// A thin strip above the header naming the other free sites from the same maker (myislebox.com lists them all).
+// Each name is written as its two parts, the second in bold; pointing at a site puts that part on the site's own
+// marker colour, and FillPrompt, the site you are on, always has it. On phones the row scrolls sideways.
+const SITES: { pre: string; word: string; url: string; color: string; here?: boolean }[] = [
+  { pre: 'My', word: 'PDF', url: 'https://mypdf.my', color: '#ff9897' },
+  { pre: 'My', word: 'Image', url: 'https://myimage.my', color: '#93d1cf' },
+  { pre: 'My', word: 'Studio', url: 'https://mystudio.my', color: '#c693e6' },
+  { pre: 'Fill', word: 'Prompt', url: '/', color: '#ffd34d', here: true },
+  { pre: 'My', word: 'Kit', url: 'https://mykit.my', color: '#7fe36f' },
+  { pre: 'My', word: 'Words', url: 'https://mykit.my/word', color: '#69a9ff' },
+  { pre: 'My', word: 'Sheets', url: 'https://mykit.my/excel', color: '#c8ec58' },
+  { pre: 'My', word: 'Slide', url: 'https://mykit.my/powerpoint', color: '#fcb058' },
+];
+---
+
+<nav class="sister-bar" aria-label="Free sites from MYISLEBOX">
+  <div class="sister-in">
+    <a href="https://myislebox.com/" class="sister-home">MYISLEBOX</a>
+    <span class="sister-sep" aria-hidden="true"></span>
+    <ul class="sister-list">
+      {
+        SITES.map((s) => (
+          <li>
+            <a href={s.url} class="sister-link" style={`--c:${s.color}`} aria-current={s.here ? 'page' : undefined}>
+              {s.pre}
+              <b>{s.word}</b>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</nav>
+
+<script is:inline>
+  // On a narrow screen, scroll the row so the site you are on is in view.
+  (() => {
+    const list = document.querySelector('.sister-list');
+    const on = list?.querySelector('[aria-current]');
+    if (list && on && list.scrollWidth > list.clientWidth) list.scrollLeft = on.offsetLeft - list.offsetLeft - 8;
+  })();
+</script>
+
+<style>
+  .sister-bar {
+    border-bottom: 1px solid var(--color-line);
+    background: color-mix(in oklab, var(--color-paper) 94%, var(--color-ink));
+    color: var(--color-muted);
+    font: 500 13px/1 var(--font-sans);
+  }
+  .sister-in {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    height: 34px;
+    padding: 0 1.25rem;
+  }
+  @media (min-width: 640px) {
+    .sister-in {
+      padding: 0 1.5rem;
+    }
+  }
+  .sister-home {
+    flex: none;
+    color: var(--color-ink);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.09em;
+  }
+  .sister-home:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+  .sister-sep {
+    flex: none;
+    width: 1px;
+    height: 14px;
+    background: var(--color-line);
+  }
+  .sister-list {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    min-width: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+    mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent);
+  }
+  .sister-list::-webkit-scrollbar {
+    display: none;
+  }
+  .sister-list li {
+    flex: none;
+  }
+  .sister-link {
+    display: block;
+    padding: 4px 6px;
+    white-space: nowrap;
+    color: var(--color-muted);
+    transition: color 0.15s;
+  }
+  .sister-link b {
+    font-weight: 700;
+    border-radius: 3px;
+    transition:
+      background-color 0.15s,
+      box-shadow 0.15s,
+      color 0.15s;
+  }
+  .sister-link:hover,
+  .sister-link[aria-current] {
+    color: var(--color-ink);
+  }
+  /* dark type on the marker in both themes, as on every marker */
+  .sister-link:hover b,
+  .sister-link[aria-current] b {
+    background: var(--c);
+    box-shadow: 0 0 0 2px var(--c);
+    color: #151412;
+  }
+  @media (min-width: 1000px) {
+    .sister-list {
+      mask-image: none;
+    }
+  }
+</style>

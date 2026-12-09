@@ -10,6 +10,11 @@
   },
   "redirects": [
     {
+      "source": "/sponsor",
+      "destination": "/donate",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {

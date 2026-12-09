@@ -1,6 +1,5 @@
 ---
 import ModelLogo from '../components/ModelLogo.astro';
-import SponsorStrip from '../components/SponsorStrip.astro';
 import Base from '../layouts/Base.astro';
 import ImageCard from '../components/ImageCard.astro';
 import VideoCard from '../components/VideoCard.astro';
@@ -345,7 +344,7 @@ const no = () => pad(++sec);
     <div class="mt-6 grid gap-6 lg:grid-cols-2">
       {
         toolCards.map((c) => (
-          <div class="flex flex-col border border-ink bg-surface">
+          <div class="flex min-w-0 flex-col border border-ink bg-surface">
             <a href={href(lang, c.path)} class="group block border-b border-ink p-5 transition-colors hover:bg-mark/60 sm:p-6">
               <span class="label">{c.label}</span>
               <span class="display mt-2 block text-2xl sm:text-3xl">
@@ -513,10 +512,6 @@ const no = () => pad(++sec);
         ))
       }
     </div>
-  </section>
-
-  <section class="wrap pt-16">
-    <SponsorStrip lang={lang} />
   </section>
 
   <section class="wrap pt-6">

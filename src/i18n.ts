@@ -62,7 +62,6 @@ const en = {
     mcp: 'fillprompt MCP',
     credits: 'Credits',
     donate: 'Donate',
-    sponsor: 'Sponsor',
     menu: 'Menu',
     close: 'Close menu',
     collapse: 'Collapse sidebar',
@@ -661,61 +660,8 @@ const en = {
     paypalBody: 'Send any amount straight to the owner through PayPal. Pay with your PayPal balance or a card, in your own currency.',
     paypalCta: 'Donate with PayPal',
     optional: 'Donations are optional and unlock nothing: every prompt stays free for everyone.',
-    company: 'Representing a company?',
-    companyCta: 'Sponsor fillprompt and get your logo on the site',
   },
 
-  sponsor: {
-    label: 'Sponsorship',
-    crumb: 'Sponsor',
-    metaTitle: 'Sponsor fillprompt.com · Put your AI product in front of prompt users',
-    metaDesc: 'Sponsor fillprompt.com, a free open-source AI prompt library: your logo on the home page, the sponsor page and the GitHub README, in front of people who use AI tools every day.',
-    h1a: 'Sponsor',
-    h1b: 'fillprompt.com',
-    intro: 'fillprompt is a free, open-source library for people who use AI every day: image, video and text prompts, MCP servers, agent skills and templates. Sponsors keep it free and ad-free, and get their name in front of that audience.',
-    reachPrompts: 'AI prompts',
-    reachMcp: 'MCP servers',
-    reachSkills: 'Agent skills',
-    reachTemplates: 'Templates',
-    audience: 'The site is read by people who use ChatGPT, Claude, Gemini, image and video models, and by AI assistants through its MCP server and Claude Code plugin. The source is public on GitHub.',
-    tiersTitle: 'Monthly tiers',
-    perMonth: ' / month',
-    tiers: {
-      featured: {
-        name: 'Featured sponsor',
-        perks: [
-          'Large logo at the top of the sponsor row on the home page',
-          'Large logo at the top of the GitHub README',
-          'Logo and link on this page',
-          'Up to 3 featured sponsors at a time',
-        ],
-      },
-      sponsor: {
-        name: 'Sponsor',
-        perks: ['Logo and link on the home page', 'Logo in the GitHub README', 'Logo and link on this page'],
-      },
-      backer: {
-        name: 'Backer',
-        perks: ['Your name and link on this page', 'Thanks in the release notes'],
-      },
-    } as Record<string, { name: string; perks: string[] }>,
-    tierCta: 'Get in touch',
-    how: 'To start, email the tier you want, your logo and the link to show. Invoices and yearly terms are available. Contact:',
-    currentTitle: 'Current sponsors',
-    backers: 'Backers:',
-    rulesTitle: 'The rules',
-    rules: [
-      'Sponsors never change which prompts are shown, how they are ranked, or what the MCP server returns.',
-      'Logos link to the sponsor with rel="sponsored", and are marked as sponsors.',
-      'No adult content, gambling, crypto trading, weapons or misleading products, to keep the site family-friendly.',
-      'Cancel any month; the logo comes down at the end of the paid month.',
-    ],
-    individual: 'Want to give as a person instead? A one-time tip helps too.',
-    individualCta: 'Donate with Ko-fi or PayPal',
-    stripLabel: 'Sponsored by',
-    stripEmpty: 'Your logo here · put your AI product in front of prompt users',
-    stripCta: 'Become a sponsor',
-  },
 
   notFound: {
     title: 'Page not found',
@@ -748,7 +694,7 @@ const en = {
       {
         h: 'Free, with no account',
         p: [
-          'There is no sign-up, no paid tier and no paywall. Prompts are ranked the same way for everyone. Companies can sponsor the site, which puts their logo on the home page and the sponsor page, but sponsors never change which prompts are shown or how they are ranked.',
+          'There is no sign-up, no paid tier and no paywall. Prompts are ranked the same way for everyone.',
           `What the site measures, and what it does not, is on the ${a('/privacy', 'privacy page')}.`,
         ],
       },
@@ -761,7 +707,7 @@ const en = {
       {
         h: 'How to help',
         p: [
-          `Pick an issue from ${a('https://github.com/haritel97/fillprompt/discussions/70', 'Help wanted')}, from first contributions to hard problems. Know an open-source prompt collection that fits? ${a('https://github.com/haritel97/fillprompt/issues/new?template=collection.yml', 'Suggest it')}. Hosting and development are paid for by ${a('/donate', 'donations')} and ${a('/sponsor', 'sponsors')}.`,
+          `Pick an issue from ${a('https://github.com/haritel97/fillprompt/discussions/70', 'Help wanted')}, from first contributions to hard problems. Know an open-source prompt collection that fits? ${a('https://github.com/haritel97/fillprompt/issues/new?template=collection.yml', 'Suggest it')}. Hosting and development are paid for by ${a('/donate', 'donations')}.`,
           `Questions and ideas are welcome in ${a('https://github.com/haritel97/fillprompt/discussions', 'GitHub Discussions')}; bugs go in ${a('https://github.com/haritel97/fillprompt/issues/new?template=bug.yml', 'an issue')}.`,
         ],
       },
