@@ -1,36 +1,31 @@
 ---
 // A thin strip above the header naming the other free sites from the same maker (myislebox.com lists them all).
-// Drawn in fillprompt's own style: paper, hairline rules, mono type, the yellow marker on the site you are on.
-// On phones the row scrolls sideways.
-const SITES: [string, string][] = [
-  ['MyPDF', 'https://mypdf.my'],
-  ['MyImage', 'https://myimage.my'],
-  ['MyStudio', 'https://mystudio.my'],
-  ['FillPrompt', ''],
-  ['MyKit', 'https://mykit.my'],
-  ['MyWords', 'https://mykit.my/word'],
-  ['MySheets', 'https://mykit.my/excel'],
-  ['MySlide', 'https://mykit.my/powerpoint'],
+// Each name is written as its two parts, the second in bold; pointing at a site puts that part on the site's own
+// marker colour, and FillPrompt, the site you are on, always has it. On phones the row scrolls sideways.
+const SITES: { pre: string; word: string; url: string; color: string; here?: boolean }[] = [
+  { pre: 'My', word: 'PDF', url: 'https://mypdf.my', color: '#ff9897' },
+  { pre: 'My', word: 'Image', url: 'https://myimage.my', color: '#93d1cf' },
+  { pre: 'My', word: 'Studio', url: 'https://mystudio.my', color: '#c693e6' },
+  { pre: 'Fill', word: 'Prompt', url: '/', color: '#ffd34d', here: true },
+  { pre: 'My', word: 'Kit', url: 'https://mykit.my', color: '#7fe36f' },
+  { pre: 'My', word: 'Words', url: 'https://mykit.my/word', color: '#69a9ff' },
+  { pre: 'My', word: 'Sheets', url: 'https://mykit.my/excel', color: '#c8ec58' },
+  { pre: 'My', word: 'Slide', url: 'https://mykit.my/powerpoint', color: '#fcb058' },
 ];
 ---
 
-<nav class="sister-bar border-b border-line bg-paper" aria-label="Free sites from MYISLEBOX">
-  <div class="wrap flex h-8 items-center gap-3 font-mono text-[12px]">
-    <a href="https://myislebox.com/" class="shrink-0 text-[11px] font-bold uppercase tracking-[0.14em] text-ink hover:underline">Myislebox</a>
-    <span class="h-3.5 w-px shrink-0 bg-line" aria-hidden="true"></span>
-    <ul class="sister-list flex min-w-0 flex-1 items-center gap-1 overflow-x-auto">
+<nav class="sister-bar" aria-label="Free sites from MYISLEBOX">
+  <div class="sister-in">
+    <a href="https://myislebox.com/" class="sister-home">MYISLEBOX</a>
+    <span class="sister-sep" aria-hidden="true"></span>
+    <ul class="sister-list">
       {
-        SITES.map(([name, link]) => (
-          <li class="shrink-0">
-            {link ? (
-              <a href={link} class="sister-link">
-                {name}
-              </a>
-            ) : (
-              <span class="sister-link is-on" aria-current="page">
-                {name}
-              </span>
-            )}
+        SITES.map((s) => (
+          <li>
+            <a href={s.url} class="sister-link" style={`--c:${s.color}`} aria-current={s.here ? 'page' : undefined}>
+              {s.pre}
+              <b>{s.word}</b>
+            </a>
           </li>
         ))
       }
@@ -48,33 +43,83 @@ const SITES: [string, string][] = [
 </script>
 
 <style>
-  .sister-link {
-    display: block;
-    padding: 0.125rem 0.375rem;
-    border: 1px solid transparent;
+  .sister-bar {
+    border-bottom: 1px solid var(--color-line);
+    background: color-mix(in oklab, var(--color-paper) 94%, var(--color-ink));
     color: var(--color-muted);
-    white-space: nowrap;
-    transition: color 0.15s, border-color 0.15s;
+    font: 500 13px/1 var(--font-sans);
   }
-  a.sister-link:hover {
+  .sister-in {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    height: 34px;
+    padding: 0 1.25rem;
+  }
+  @media (min-width: 640px) {
+    .sister-in {
+      padding: 0 1.5rem;
+    }
+  }
+  .sister-home {
+    flex: none;
     color: var(--color-ink);
-    border-color: var(--color-line);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.09em;
   }
-  .sister-link.is-on {
-    border-color: var(--color-ink);
-    background: var(--color-mark);
-    color: var(--on-mark);
-    font-weight: 700;
+  .sister-home:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
   }
-  /* the row scrolls on narrow screens: no scrollbar, and a fade at the right edge says there is more */
+  .sister-sep {
+    flex: none;
+    width: 1px;
+    height: 14px;
+    background: var(--color-line);
+  }
   .sister-list {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    min-width: 0;
+    overflow-x: auto;
     scrollbar-width: none;
-    mask-image: linear-gradient(to right, #000 calc(100% - 2rem), transparent);
+    mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent);
   }
   .sister-list::-webkit-scrollbar {
     display: none;
   }
-  @media (min-width: 900px) {
+  .sister-list li {
+    flex: none;
+  }
+  .sister-link {
+    display: block;
+    padding: 4px 6px;
+    white-space: nowrap;
+    color: var(--color-muted);
+    transition: color 0.15s;
+  }
+  .sister-link b {
+    font-weight: 700;
+    border-radius: 3px;
+    transition:
+      background-color 0.15s,
+      box-shadow 0.15s,
+      color 0.15s;
+  }
+  .sister-link:hover,
+  .sister-link[aria-current] {
+    color: var(--color-ink);
+  }
+  /* dark type on the marker in both themes, as on every marker */
+  .sister-link:hover b,
+  .sister-link[aria-current] b {
+    background: var(--c);
+    box-shadow: 0 0 0 2px var(--c);
+    color: #151412;
+  }
+  @media (min-width: 1000px) {
     .sister-list {
       mask-image: none;
     }
